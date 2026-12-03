@@ -1282,6 +1282,12 @@
 			}
 		}
 	],
+	"notes": [
+		{
+			"id": "nMRlx3-6zN0DO4Joq",
+			"markdown": "Sometimes called *kobolds*, these small creatures are born from special scales on dragons called *broodscales*. These scales are easily shed and are shaped in a way to make it easy for them to bury into dirt (or any other loose, cool area) and gestate into these imp-like creatures.\n\nAll Dragonbrood are *technically* female, but their culture has never had any ideal of gender. Due to this, and the parthenogenesis that they reproduce with when there is no dragon around, they are typically regarded as genderless."
+		}
+	],
 	"body_type": {
 		"name": "Humanoid",
 		"roll": "3d",

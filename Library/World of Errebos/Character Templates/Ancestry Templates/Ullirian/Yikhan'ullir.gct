@@ -9,30 +9,562 @@
 	"traits": [
 		{
 			"id": "Tt2tUiSBTi0NdukrB",
-			"name": "General",
+			"name": "Yikhan'ullir",
 			"ancestry": "Human",
 			"container_type": "ancestry",
 			"children": [
 				{
 					"id": "Te4VvaIreQQNCM9WC",
 					"name": "Advantages",
+					"children": [
+						{
+							"id": "t3rODl0EgnipMOlbE",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tRBGNZTHk6KJgxsCi"
+							},
+							"name": "Weapon Master (@Specialty@)",
+							"reference": "B99,MA48",
+							"tags": [
+								"Advantage",
+								"Mental"
+							],
+							"modifiers": [
+								{
+									"id": "mGGHt25P0B857VZDj",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mq-5B6sqac0eWpN9C"
+									},
+									"name": "One weapon",
+									"reference": "B99",
+									"cost_adj": "20"
+								},
+								{
+									"id": "m5zmOT4GwzEC28taO",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m5ZomN8Gqjg5FbDdl"
+									},
+									"name": "Two weapons",
+									"reference": "B99",
+									"cost_adj": "25",
+									"disabled": true
+								},
+								{
+									"id": "mmJDJQheY73ghowc9",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m1vdexRqQTDHoaYrU"
+									},
+									"name": "Small class",
+									"reference": "B99",
+									"cost_adj": "30",
+									"disabled": true
+								},
+								{
+									"id": "mRHt-mX_mKvnv_74N",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mUBZVCGGKcVBtkSy5"
+									},
+									"name": "Medium class",
+									"reference": "B99",
+									"cost_adj": "35",
+									"disabled": true
+								},
+								{
+									"id": "mZHcktspcPaAGJETX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mOYHv5ojPchv_1BpH"
+									},
+									"name": "Large class",
+									"reference": "B99",
+									"cost_adj": "40",
+									"disabled": true
+								}
+							],
+							"calc": {
+								"points": 20
+							}
+						},
+						{
+							"id": "teuI6_OrG1Uxfd_LF",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tpnv8EEpAS6Er2pwK"
+							},
+							"name": "Magery",
+							"reference": "B66",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "m2NdVO8PA9q75WeSW",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mtwqU3fcOaem8bFIH"
+									},
+									"name": "Dance",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mWtwCxDLFIb6CHBdc",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mG_rA5DrXWcLN8dZF"
+									},
+									"name": "Dark-Aspected",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mIwl7T4Ff_Ew__fWz",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "meoXcTrcKPP1HMolT"
+									},
+									"name": "Day-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mOC2PkVgeF6lWCZHa",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJoCDS10Dkj6fKZT-"
+									},
+									"name": "Musical",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m5KBBXBaLUtRxM5LO",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwfZ4hw25U-iVWCdM"
+									},
+									"name": "Night-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mauXj0w92sEHLIoSi",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mN8R9OfbWfzCzuG3Z"
+									},
+									"name": "One College",
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mZxONSgqU-o7nv--1",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPWIeUq0LCgtchmGn"
+									},
+									"name": "Solitary",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mzRKrmI8Iye1TmUyK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9blqDrTqxaidYCW2"
+									},
+									"name": "Song",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "thaumatology"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"calc": {
+								"points": 5,
+								"level": 0,
+								"current_level": 0
+							}
+						}
+					],
 					"calc": {
-						"points": 0
+						"points": 25
 					}
 				},
 				{
 					"id": "TNpQtfEhjpg4hE6mV",
 					"name": "Attributes",
 					"container_type": "attributes",
+					"children": [
+						{
+							"id": "thpDnMjJdufbL6EyH",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t1w1RFcFceKR2T9_e"
+							},
+							"name": "Increased Intelligence",
+							"reference": "B15",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Mental"
+							],
+							"points_per_level": 20,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "iq",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 40,
+								"level": 2,
+								"current_level": 2
+							}
+						},
+						{
+							"id": "taKOns9a8M-WDisse",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Errebos Traits.adq",
+								"id": "tZZP5e6kA82V0GfPS"
+							},
+							"name": "Increased Potential",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Metaphysical"
+							],
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "pt",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 20,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
 					"calc": {
-						"points": 0
+						"points": 60
 					}
 				},
 				{
 					"id": "ThP39_zK9n5ojyQA0",
 					"name": "Disadvantages",
+					"children": [
+						{
+							"id": "tNsl3be_SPUxmrWae",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t0DUjQv4R20iknQwp"
+							},
+							"name": "Low Empathy",
+							"reference": "B142",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "oblivious"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "callous"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "empathy"
+										}
+									}
+								]
+							},
+							"base_points": -20,
+							"features": [
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "acting"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "carousing"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "criminology"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "detect lies"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "diplomacy"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "enthrallment"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "fast-talk"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "interrogation"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "leadership"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "merchant"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "politics"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "contains",
+										"qualifier": "psychology"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "contains",
+										"qualifier": "savoir-faire"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "sex appeal"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "sociology"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "streetwise"
+									},
+									"amount": -3
+								}
+							],
+							"calc": {
+								"points": -20
+							}
+						},
+						{
+							"id": "tqeSy_23czz3FTvQI",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tbB8FlaUVuRanGu-T"
+							},
+							"name": "Absent-Mindedness",
+							"reference": "B122",
+							"local_notes": "Once adrift in your own thoughts, you must roll against Perception-5 in order to notice any event short of personal physical injury",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"base_points": -15,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all IQ and IQ-based skill rolls, save those for the task you are currently concentrating on",
+									"amount": -5
+								}
+							],
+							"calc": {
+								"points": -15
+							}
+						},
+						{
+							"id": "tjNKWxOu_DCh2S-7i",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tYdqy1uPSGI8VqvLV"
+							},
+							"name": "Selfish",
+							"reference": "B153",
+							"local_notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"cr": 12,
+							"base_points": -5,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from others when your Selfishness surfaces",
+									"amount": -3
+								}
+							],
+							"calc": {
+								"points": -5
+							}
+						}
+					],
 					"calc": {
-						"points": 0
+						"points": -40
 					}
 				},
 				{
@@ -60,6 +592,9 @@
 								"Advantage",
 								"Mental"
 							],
+							"replacements": {
+								"Native Culture": "Ullirian"
+							},
 							"modifiers": [
 								{
 									"id": "mS0DsKg5YsrTLIr83",
@@ -118,6 +653,9 @@
 										}
 									}
 								]
+							},
+							"replacements": {
+								"Native Language": "Yihk"
 							},
 							"modifiers": [
 								{
@@ -257,142 +795,14 @@
 				}
 			],
 			"calc": {
-				"points": 0
+				"points": 45
 			}
 		}
 	],
-	"skills": [
+	"notes": [
 		{
-			"id": "S601jInUWjBKSbCuw",
-			"name": "General",
-			"children": [
-				{
-					"id": "SNJ8LprEw7Z-eymL-",
-					"name": "Combat",
-					"children": [
-						{
-							"id": "SXy3RWeWXR5QsLcR2",
-							"name": "Skills"
-						},
-						{
-							"id": "Sul_uRCJE1NeV0lhD",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SfWXvLgyIEqqUiM8F",
-					"name": "Exploration",
-					"children": [
-						{
-							"id": "Sx4OgtN4ohrzQbu-m",
-							"name": "Skills"
-						},
-						{
-							"id": "S4sKk663V91q5vGkn",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SraXOuhTqLsuEAYc7",
-					"name": "Knowledge",
-					"children": [
-						{
-							"id": "SqOOn1JtkgxItYO6v",
-							"name": "Skills"
-						},
-						{
-							"id": "SIf-R6oFeyZhxQTP0",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SOF7WqO96QN62YEWf",
-					"name": "Medical",
-					"children": [
-						{
-							"id": "S66NjYbl6c2Qr5161",
-							"name": "Skills"
-						},
-						{
-							"id": "SRNQdczLgefRLCZGy",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SwX44IZDGJFfpbog3",
-					"name": "Professional",
-					"children": [
-						{
-							"id": "SpZwM4hCW3WRqhKX1",
-							"name": "Skills"
-						},
-						{
-							"id": "Sun5SCdV86JgWzCkl",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SO1p9IHoGrXvgeX64",
-					"name": "Social",
-					"children": [
-						{
-							"id": "SGv4y27BypJyifuwg",
-							"name": "Skills"
-						},
-						{
-							"id": "S34kk0uQEN_cp1B0W",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SFFUjfhYrc5BVBu2h",
-					"name": "Medical",
-					"children": [
-						{
-							"id": "SvboJ4uOrnJKNuCrk",
-							"name": "Skills"
-						},
-						{
-							"id": "SYk2uN2poVY4v37M1",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SXrEAUz88QSc6rlU4",
-					"name": "Utility",
-					"children": [
-						{
-							"id": "Sv9LEXt2ulOvd1eid",
-							"name": "Skills"
-						},
-						{
-							"id": "SruDWc2ADZXViN66q",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "S7seN1jW0hv5Ou6cR",
-					"name": "Vehicle",
-					"children": [
-						{
-							"id": "SSx3QTMn9NlU-5Sc8",
-							"name": "Skills"
-						},
-						{
-							"id": "ShISOcwbqgCpKlj9f",
-							"name": "Techniques"
-						}
-					]
-				}
-			]
+			"id": "ncw89RhQs8PtuEkKG",
+			"markdown": "The Yikhan are the warrior distinction of the Ullir species. They are naturally adept in combat, using both powerful psionics and martial ability to cleave through foes."
 		}
 	],
 	"body_type": {
