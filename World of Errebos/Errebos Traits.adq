@@ -1,0 +1,186 @@
+{
+	"version": 5,
+	"rows": [
+		{
+			"id": "tZZP5e6kA82V0GfPS",
+			"name": "Increased Potential",
+			"tags": [
+				"Advantage",
+				"Attribute",
+				"Metaphysical"
+			],
+			"points_per_level": 10,
+			"features": [
+				{
+					"type": "attribute_bonus",
+					"attribute": "pt",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tzRUW_g9KdZ80YFOu",
+			"name": "@Skill@ Savant",
+			"local_notes": "@Skill@ has its SL cap raised by 3.",
+			"tags": [
+				"Advantage"
+			],
+			"points_per_level": 5,
+			"max_levels": "2",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tXzoPeS1NJgN53mSA",
+			"name": "Gifted in @10-Cost Attribute@",
+			"local_notes": "The chosen attribute has its cap increased by 2.",
+			"tags": [
+				"Advantage"
+			],
+			"nameables": {
+				"10-Cost Attribute": {
+					"label": "10-Cost Attribute",
+					"options": [
+						"ST",
+						"HT",
+						"PT"
+					]
+				}
+			},
+			"points_per_level": 5,
+			"max_levels": "3",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tM8AwHv7YbOSUAAf9",
+			"name": "Gifted in @20-Cost Attribute@",
+			"local_notes": "The chosen attribute has its cap increased by 2.",
+			"tags": [
+				"Advantage"
+			],
+			"nameables": {
+				"20-Cost Attribute": {
+					"label": "20-Cost Attribute",
+					"options": [
+						"IQ",
+						"DX"
+					]
+				}
+			},
+			"points_per_level": 10,
+			"max_levels": "3",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tk34AisToSnQdBnqd",
+			"name": "Extra Mana Points",
+			"tags": [
+				"Advantage",
+				"Attribute",
+				"Metaphysical"
+			],
+			"points_per_level": 3,
+			"features": [
+				{
+					"type": "attribute_bonus",
+					"attribute": "mp",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 3,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tLgFEf6TM3tSS5dQn",
+			"name": "Fewer Mana Points",
+			"tags": [
+				"Attribute",
+				"Disadvantage",
+				"Metaphysical"
+			],
+			"points_per_level": 3,
+			"features": [
+				{
+					"type": "attribute_bonus",
+					"attribute": "mp",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 3,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t9tIny3o3Z1z7dAH5",
+			"name": "Decreased Potential",
+			"tags": [
+				"Attribute",
+				"Disadvantage",
+				"Metaphysical"
+			],
+			"points_per_level": -10,
+			"features": [
+				{
+					"type": "attribute_bonus",
+					"attribute": "pt",
+					"amount": -1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": -10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tuoOD21B6BvbfhZGJ",
+			"name": "Signature Skill @Skill@",
+			"local_notes": "@Skill@ has its SL cap raised by 3.",
+			"tags": [
+				"Feature"
+			],
+			"calc": {
+				"points": 0
+			}
+		}
+	]
+}

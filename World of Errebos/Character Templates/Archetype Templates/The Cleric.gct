@@ -1,0 +1,2224 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BFvL0iRB7Rh_qon5h",
+	"name": "The Cleric",
+	"target_points": {
+		"min": 65,
+		"max": 75
+	},
+	"traits": [
+		{
+			"id": "Tj8DJvod0fYkSs2Tw",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+				"id": "TqAkCPd12rV_FhiuN"
+			},
+			"name": "Cleric Archetype",
+			"children": [
+				{
+					"id": "TSpPRfHtMih00ZJMZ",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "TADmZWzLd8jkbGuxW"
+					},
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "tzMzG2t1DWJuq7S9j",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t3oaIoT1_vzb2IF3a"
+							},
+							"name": "True Faith",
+							"reference": "B94,P84",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "mix2h1VlVlY0mTUyE",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mCbuUK-gw1dezNvre"
+									},
+									"name": "Chosen",
+									"reference": "P84",
+									"local_notes": "@Deity@",
+									"disabled": true
+								},
+								{
+									"id": "m5VSgLdFnlI9u6-gh",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZtHObix9qkiuIx8T"
+									},
+									"name": "Turning",
+									"reference": "P84",
+									"cost_adj": "65%",
+									"disabled": true
+								}
+							],
+							"base_points": 15,
+							"calc": {
+								"points": 15
+							}
+						},
+						{
+							"id": "t0dNphVkgX7HjWt0K",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tMpjw_N1k8SppqRpv"
+							},
+							"name": "Blessed",
+							"reference": "B40,P43",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"base_points": 10,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from followers of your deity",
+									"amount": 1
+								}
+							],
+							"calc": {
+								"points": 10
+							}
+						},
+						{
+							"id": "tfAQXJh6bjzwWrSIO",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tmp8yecgaZq9TOk59"
+							},
+							"name": "@Type@ Rank",
+							"reference": "B29",
+							"tags": [
+								"Advantage",
+								"Social"
+							],
+							"replacements": {
+								"Type": "Religious"
+							},
+							"modifiers": [
+								{
+									"id": "moS3Ld6-EhvUuLXHI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mNe37SgtxC8eULCFo"
+									},
+									"name": "Replaces Status",
+									"reference": "B29",
+									"cost_adj": "5",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m5coP8sOgTsbEb0XG",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mbMcdbaNtxtcYULba"
+									},
+									"name": "Courtesy",
+									"reference": "B29",
+									"cost_adj": "-4",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"points_per_level": 5,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 5,
+								"level": 1,
+								"current_level": 1
+							}
+						},
+						{
+							"id": "t0OeupYyuuyG6qYSa",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t_iKOx_M0gzCIh-Ws"
+							},
+							"name": "Clerical Investment",
+							"reference": "B43",
+							"tags": [
+								"Advantage",
+								"Social"
+							],
+							"base_points": 5,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from members of your religion and those who respect your faith",
+									"amount": 1
+								}
+							],
+							"calc": {
+								"points": 5
+							}
+						},
+						{
+							"id": "tAAhcVv9TZXN2uB5G",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tABjxMAPO3RzcQAhj"
+							},
+							"name": "Claim to Hospitality",
+							"reference": "B41",
+							"tags": [
+								"Advantage",
+								"Social"
+							],
+							"modifiers": [
+								{
+									"id": "mV-bSgRL7KcLR1byo",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mbpOdbvGCWr04e7sa"
+									},
+									"name": "@Friend with crash space@ (crash space)",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mxAtHoj1GokYqZ_oW",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miok4h6tOOp8DkcXV"
+									},
+									"name": "@Group@ - @Services@",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mCS8uCB5dypUpOeau",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mV0X9RjocIGIXkja7"
+									},
+									"name": "@Group@ - Has @Resources@",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "m2kHC-V1GDTz9zsiq",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mUgrgWiXFnPuqusz2"
+									},
+									"name": "@Large Group@ - Has @Lots of Services@",
+									"cost_adj": "5"
+								},
+								{
+									"id": "mMxeEvU-LHY0SzNkJ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mY2avXJFyJzmIVKeI"
+									},
+									"name": "@Vast Group@ - @Complete Services@",
+									"cost_adj": "10",
+									"disabled": true
+								}
+							],
+							"calc": {
+								"points": 5
+							}
+						},
+						{
+							"id": "tSscdGWSUxjgz2V0q",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tA7Kmr7kSEEXGBSQO"
+							},
+							"name": "Status",
+							"reference": "B28, L8, DW37",
+							"local_notes": "@Description@",
+							"tags": [
+								"Advantage",
+								"Social"
+							],
+							"replacements": {
+								"Description": "Religious Figure"
+							},
+							"points_per_level": 5,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 5,
+								"resolved_notes": "Religious Figure",
+								"level": 1,
+								"current_level": 1
+							}
+						},
+						{
+							"id": "tVrTv-1gJ_OIBqxMI",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "teVkdoeyqvv4QStNk"
+							},
+							"name": "Power Investiture",
+							"reference": "B77",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"name": {
+										"compare": "is",
+										"qualifier": "Clerical"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 10,
+								"level": 1,
+								"current_level": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 55
+					}
+				},
+				{
+					"id": "TR4GfdFmoTXwrD7Rl",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "Ta9F5hxjUiUnjd-i8"
+					},
+					"name": "Attributes",
+					"container_type": "attributes",
+					"children": [
+						{
+							"id": "tXyaX-p08N-mtFjmz",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tERWfEKV80M6toQn3"
+							},
+							"name": "Increased Will",
+							"reference": "B16",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Mental"
+							],
+							"points_per_level": 5,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "will",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 10,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
+					"calc": {
+						"points": 10
+					}
+				},
+				{
+					"id": "T-K5R8Y3h2CwOOiIE",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T8yAcHvqVxg--BYX7"
+					},
+					"name": "Disadvantages",
+					"children": [
+						{
+							"id": "TKsrHNskiLFG1SYKi",
+							"name": "Self-Imposed Disadvantages",
+							"template_picker": {
+								"type": "points",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": -20
+								}
+							},
+							"children": [
+								{
+									"id": "tzyIpajfI0Sg4TKyG",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "t9CbY1uCmgSV0FolN"
+									},
+									"name": "Disciplines of Faith (Ritualism)",
+									"reference": "B132",
+									"tags": [
+										"Disadvantage",
+										"Mental"
+									],
+									"base_points": -5,
+									"calc": {
+										"points": -5
+									}
+								},
+								{
+									"id": "t5CWZL9zMyqhgIqaH",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "teAIBPy4-oOSi6HoI"
+									},
+									"name": "Disciplines of Faith (Mysticism)",
+									"reference": "B132",
+									"tags": [
+										"Disadvantage",
+										"Mental"
+									],
+									"base_points": -10,
+									"calc": {
+										"points": -10
+									}
+								},
+								{
+									"id": "tQFLln2reQ9auZ-je",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "t5R0c_iujWXeXusIu"
+									},
+									"name": "Vow",
+									"reference": "B160",
+									"local_notes": "@Subject@",
+									"tags": [
+										"Disadvantage",
+										"Mental"
+									],
+									"modifiers": [
+										{
+											"id": "m-79FVtorFgXZi0L7",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m0GUBY-I98uIWCY1d"
+											},
+											"name": "Minor",
+											"reference": "B161",
+											"cost_adj": "-5"
+										},
+										{
+											"id": "miUV0kk4duGBV0KPh",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mEb2DRVHhD3Z8gKm6"
+											},
+											"name": "Major",
+											"reference": "B161",
+											"cost_adj": "-10",
+											"disabled": true
+										},
+										{
+											"id": "mtl2cau1Mtep9rA_t",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mCjYLlUsYNvjX6CBp"
+											},
+											"name": "Great",
+											"reference": "B161",
+											"cost_adj": "-15",
+											"disabled": true
+										}
+									],
+									"calc": {
+										"points": -5
+									}
+								},
+								{
+									"id": "tCEHYXmUEYYQcuEBu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "t5R0c_iujWXeXusIu"
+									},
+									"name": "Vow",
+									"reference": "B160",
+									"local_notes": "@Subject@",
+									"tags": [
+										"Disadvantage",
+										"Mental"
+									],
+									"modifiers": [
+										{
+											"id": "mKm6sN_dOKeN1xiWZ",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m0GUBY-I98uIWCY1d"
+											},
+											"name": "Minor",
+											"reference": "B161",
+											"cost_adj": "-5",
+											"disabled": true
+										},
+										{
+											"id": "mIJEEvysdw85FmKYQ",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mEb2DRVHhD3Z8gKm6"
+											},
+											"name": "Major",
+											"reference": "B161",
+											"cost_adj": "-10"
+										},
+										{
+											"id": "m8KanzHlzx_kZpbPd",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mCjYLlUsYNvjX6CBp"
+											},
+											"name": "Great",
+											"reference": "B161",
+											"cost_adj": "-15",
+											"disabled": true
+										}
+									],
+									"calc": {
+										"points": -10
+									}
+								},
+								{
+									"id": "t4uBE2b5Tog8l98EF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "t04cLZ44QvEYdsP3F"
+									},
+									"name": "Sense of Duty",
+									"reference": "B153",
+									"tags": [
+										"Disadvantage",
+										"Mental"
+									],
+									"modifiers": [
+										{
+											"id": "mdFKluVxE2NvdHaji",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mPXh9bViF7QwKSzYw"
+											},
+											"name": "Friends and Companions",
+											"reference": "B153",
+											"cost_adj": "-5"
+										},
+										{
+											"id": "mVoWcNgWQJE6fBH-i",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mwxvgnBkfhBxJ4-dh"
+											},
+											"name": "@Small Group@",
+											"reference": "B153",
+											"cost_adj": "-5",
+											"disabled": true
+										},
+										{
+											"id": "mmYHkf2UrV6gqEQHs",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mE5uHMzBSZxeKzf7e"
+											},
+											"name": "@Individual@",
+											"reference": "B153",
+											"cost_adj": "-2",
+											"disabled": true
+										},
+										{
+											"id": "mpagfkIW1ZtuVKUWM",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mLr731HZyjfGK5JH-"
+											},
+											"name": "@Large Group@",
+											"reference": "B153",
+											"cost_adj": "-10",
+											"disabled": true
+										},
+										{
+											"id": "mNxeqVoyZzJmO8QFU",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "moAVEJ7So3XqB24fR"
+											},
+											"name": "@Entire Race@",
+											"reference": "B153",
+											"cost_adj": "-15",
+											"disabled": true
+										},
+										{
+											"id": "mCy7DmSlj3KGtOjkO",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mFLQKSoN1m_9Im9U_"
+											},
+											"name": "Every Living Being",
+											"reference": "B153",
+											"cost_adj": "-20",
+											"disabled": true
+										}
+									],
+									"calc": {
+										"points": -5
+									}
+								},
+								{
+									"id": "te3Q7--abDGjul8Sq",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "t7pCgXTVkswkTjOZO"
+									},
+									"name": "Honesty",
+									"reference": "B138",
+									"local_notes": "Make a self-control roll when faced with the “need” to break unreasonable laws; if you fail, you must obey the law, whatever the consequences. If you manage to resist your urges and break the law, make a second self-control roll afterward. If you fail, you must turn yourself in to the authorities!",
+									"tags": [
+										"Disadvantage",
+										"Mental"
+									],
+									"cr": 12,
+									"base_points": -10,
+									"calc": {
+										"points": -10
+									}
+								},
+								{
+									"id": "tVaYfWOOmUxwXvY60",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "trgleL6LZZ7FUDMEB"
+									},
+									"name": "Struggling",
+									"reference": "B25, L8, DFA67, DW33",
+									"local_notes": "Starting wealth is ½ normal",
+									"tags": [
+										"Disadvantage",
+										"Social",
+										"Wealth"
+									],
+									"prereqs": {
+										"type": "prereq_list",
+										"all": true,
+										"prereqs": [
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Average Wealth"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Dead Broke"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Poor"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Comfortable Wealth"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Wealthy"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Very Wealthy"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Filthy Rich"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Multimillionaire"
+												}
+											}
+										]
+									},
+									"base_points": -10,
+									"calc": {
+										"points": -10
+									}
+								},
+								{
+									"id": "tfQ8l_B_vE6rNn_Ls",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "t-X2ObErkLG1c_UzW"
+									},
+									"name": "Poor",
+									"reference": "B25, L8, DFA67, DW33",
+									"local_notes": "Starting wealth is 1/5 normal",
+									"tags": [
+										"Disadvantage",
+										"Social",
+										"Wealth"
+									],
+									"prereqs": {
+										"type": "prereq_list",
+										"all": true,
+										"prereqs": [
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Average Wealth"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Dead Broke"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Struggling"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Comfortable Wealth"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Wealthy"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Very Wealthy"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Filthy Rich"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Multimillionaire"
+												}
+											}
+										]
+									},
+									"base_points": -15,
+									"calc": {
+										"points": -15
+									}
+								},
+								{
+									"id": "t_nEVdP6wxYX9qzCl",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "tfH5wLK63v1I9hTlq"
+									},
+									"name": "Disciplines of Faith (Monasticism)",
+									"reference": "B132",
+									"tags": [
+										"Disadvantage",
+										"Mental"
+									],
+									"base_points": -10,
+									"calc": {
+										"points": -10
+									}
+								},
+								{
+									"id": "tFaui6lthIhCHeoT0",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "t9CbY1uCmgSV0FolN"
+									},
+									"name": "Disciplines of Faith (Ritualism)",
+									"reference": "B132",
+									"tags": [
+										"Disadvantage",
+										"Mental"
+									],
+									"base_points": -5,
+									"calc": {
+										"points": -5
+									}
+								}
+							],
+							"calc": {
+								"points": -20
+							}
+						}
+					],
+					"calc": {
+						"points": -20
+					}
+				}
+			],
+			"calc": {
+				"points": 45
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "SjRL29jOKic0nhKII",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+				"id": "SFIwCNzZ297bS-LQ7"
+			},
+			"name": "Cleric Archetype Skills",
+			"children": [
+				{
+					"id": "S1AL-PSquwkliKKj6",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SaiskfijpP8uGWH3o"
+					},
+					"name": "Combat",
+					"children": [
+						{
+							"id": "SDz25uNLOOZa7BACz",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SnQw3v2lxW0H4WqM5"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "SwmD_0VrCD2lCdsD5",
+									"name": "Weaponry Choice",
+									"template_picker": {
+										"type": "count",
+										"qualifier": {
+											"compare": "is",
+											"qualifier": 1
+										}
+									},
+									"children": [
+										{
+											"id": "s9_-nopsklAWFYruQ",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sy28RZa8MDBQXru82"
+											},
+											"name": "Flail",
+											"reference": "B208",
+											"tags": [
+												"Combat",
+												"Melee Combat",
+												"Weapon"
+											],
+											"difficulty": "dx/h",
+											"defaults": [
+												{
+													"type": "dx",
+													"modifier": -6
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Axe/Mace"
+													},
+													"modifier": -4
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Flail"
+													},
+													"modifier": -3
+												}
+											],
+											"points": 5
+										},
+										{
+											"id": "sWxeh7YLfXkGuZFHB",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sCrVXzblht0cVVzWN"
+											},
+											"name": "Axe/Mace",
+											"reference": "B208",
+											"tags": [
+												"Combat",
+												"Melee Combat",
+												"Weapon"
+											],
+											"difficulty": "dx/a",
+											"defaults": [
+												{
+													"type": "dx",
+													"modifier": -5
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
+													"modifier": -3
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Flail"
+													},
+													"modifier": -4
+												}
+											],
+											"points": 5
+										},
+										{
+											"id": "s_Em_JTioqmeWsE4n",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "soc41LpDsc6ewYxuO"
+											},
+											"name": "Two-Handed Axe/Mace",
+											"reference": "B208",
+											"tags": [
+												"Combat",
+												"Melee Combat",
+												"Weapon"
+											],
+											"difficulty": "dx/a",
+											"defaults": [
+												{
+													"type": "dx",
+													"modifier": -5
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Axe/Mace"
+													},
+													"modifier": -3
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Polearm"
+													},
+													"modifier": -4
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Flail"
+													},
+													"modifier": -4
+												}
+											],
+											"points": 5
+										},
+										{
+											"id": "sStyhgOllBtYO0_Zv",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sn1Fy1fi0cXPnwhst"
+											},
+											"name": "Two-Handed Flail",
+											"reference": "B208",
+											"tags": [
+												"Combat",
+												"Melee Combat",
+												"Weapon"
+											],
+											"difficulty": "dx/h",
+											"defaults": [
+												{
+													"type": "dx",
+													"modifier": -6
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Flail"
+													},
+													"modifier": -3
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Kusari"
+													},
+													"modifier": -4
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
+													"modifier": -4
+												}
+											],
+											"points": 5
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "SejNC-ip0BTddgPIh",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S385F3SqFVir1mkuw"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "Szjhb4ViNCWCisWF2",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SRkl4pz1Ak7vT5j5l"
+					},
+					"name": "Knowledge",
+					"children": [
+						{
+							"id": "SMn5gjtGqkftkusHr",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SgUaxHhqH51XNKy1-"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sbqV25cegEBJVpINI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sDWD-D17CLWj-4iaZ"
+									},
+									"name": "Exorcism",
+									"reference": "B193",
+									"tags": [
+										"Magical",
+										"Occult"
+									],
+									"difficulty": "will/h",
+									"defaults": [
+										{
+											"type": "will",
+											"modifier": -6
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Religious Ritual"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Ritual Magic"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Theology"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 3
+								},
+								{
+									"id": "spaIf5PwfkdVHArIV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sMIRD7ORV8Bmze6Af"
+									},
+									"name": "Theology",
+									"reference": "B226",
+									"tags": [
+										"Humanities",
+										"Social Sciences"
+									],
+									"specialization": "@Specialty@",
+									"difficulty": "iq/h",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -6
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Religious Ritual"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
+											"modifier": -4
+										}
+									],
+									"points": 6
+								},
+								{
+									"id": "s2oZyHEAPSvp3Kli2",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s0OrRdzDLyXnfmwj9"
+									},
+									"name": "Religious Ritual",
+									"reference": "B217",
+									"tags": [
+										"Magical",
+										"Occult"
+									],
+									"specialization": "@Specialty@",
+									"difficulty": "iq/h",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Ritual Magic"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
+											"modifier": -6
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Theology"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
+											"modifier": -4
+										}
+									],
+									"points": 6
+								}
+							]
+						},
+						{
+							"id": "S3Yp7h96cYjwH0CNy",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S6jVuLQgaGChjp3q9"
+							},
+							"name": "Techniques"
+						}
+					]
+				}
+			]
+		}
+	],
+	"equipment": [
+		{
+			"id": "E1B4JTdZy-gXaO7g7",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Medical Package, Small.gct",
+				"id": "E3CisoBZxHheDHSEv"
+			},
+			"description": "Pouch",
+			"reference": "DFA111",
+			"tags": [
+				"Camping and Survival Gear"
+			],
+			"base_value": "10",
+			"base_weight": "0.2 lb",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "contained_weight_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_most",
+							"qualifier": "3 lb"
+						}
+					}
+				]
+			},
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "eKrC6xCwy_Ag9S_4F",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Medical Package, Small.gct",
+						"id": "eqhJX1Ci-uBrVAeVu"
+					},
+					"description": "Bandages",
+					"reference": "DFA111",
+					"local_notes": "Basic equipment for First Aid",
+					"tags": [
+						"Medical Gear"
+					],
+					"base_value": "10",
+					"base_weight": "1 lb",
+					"max_uses": 6,
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 10,
+						"extended_value": 10,
+						"weight": "1 lb",
+						"extended_weight": "1 lb"
+					}
+				},
+				{
+					"id": "ecJ7sraGXt5RLc_mC",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Medical Package, Small.gct",
+						"id": "ecG6P8PJK-sG-Yb0V"
+					},
+					"description": "First Aid Kit",
+					"reference": "DFA111",
+					"tags": [
+						"Medical Gear"
+					],
+					"base_value": "50",
+					"base_weight": "2 lb",
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "First Aid"
+							},
+							"amount": 1
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 50,
+						"extended_value": 50,
+						"weight": "2 lb",
+						"extended_weight": "2 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 10,
+				"extended_value": 70,
+				"weight": "0.2 lb",
+				"extended_weight": "3.2 lb"
+			}
+		},
+		{
+			"id": "eioh-RbJbhM3hVAb2",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+				"id": "eFzP9JD9-OG9V7oxp"
+			},
+			"description": "Clothing",
+			"reference": "DFA110",
+			"local_notes": "Starting clothes (free)",
+			"tags": [
+				"Clothes"
+			],
+			"base_weight": "2 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "2 lb",
+				"extended_weight": "2 lb"
+			}
+		},
+		{
+			"id": "EKGnPWFWTt43JDPyB",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+				"id": "EWhoTmrnOhFXUcaep"
+			},
+			"description": "Backpack, Small",
+			"reference": "DFA111",
+			"tags": [
+				"Camping and Survival Gear"
+			],
+			"base_value": "60",
+			"base_weight": "3 lb",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "contained_weight_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_most",
+							"qualifier": "40 lb"
+						}
+					}
+				]
+			},
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "eSYPkpG0nStuOB25P",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "eHASnaoJysc9mRpYv"
+					},
+					"description": "Torch",
+					"reference": "DFA111",
+					"local_notes": "Eliminates darkness penalties in a 2 yard radius; Requires a hand; Burns for 1 hour",
+					"tags": [
+						"Light Sources"
+					],
+					"base_value": "3",
+					"base_weight": "1 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 3,
+						"extended_value": 3,
+						"weight": "1 lb",
+						"extended_weight": "1 lb"
+					}
+				},
+				{
+					"id": "eub6yX0vpnWtH83k5",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Basic Delver Package.gct",
+						"id": "eO8bTIB7ktWJaeoJv"
+					},
+					"description": "Blanket",
+					"reference": "DFA111",
+					"tags": [
+						"Camping and Survival Gear"
+					],
+					"base_value": "20",
+					"base_weight": "4 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 20,
+						"extended_value": 20,
+						"weight": "4 lb",
+						"extended_weight": "4 lb"
+					}
+				},
+				{
+					"id": "e99V6Og-SkU1AONE2",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "ea73dWpKBYSar80nD"
+					},
+					"description": "Rations",
+					"reference": "DFA111",
+					"local_notes": "One meal",
+					"tags": [
+						"Camping and Survival Gear"
+					],
+					"base_value": "2",
+					"base_weight": "0.5 lb",
+					"quantity": 6,
+					"equipped": true,
+					"calc": {
+						"value": 2,
+						"extended_value": 12,
+						"weight": "0.5 lb",
+						"extended_weight": "3 lb"
+					}
+				},
+				{
+					"id": "e9hp7sLlw2eKXLtsm",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "eyWictamhA0BjDyHO"
+					},
+					"description": "Personal Basics",
+					"reference": "DFA111",
+					"local_notes": "Basic equipment for camping; -2 to Survival rolls without it",
+					"tags": [
+						"Camping and Survival Gear"
+					],
+					"base_value": "5",
+					"base_weight": "1 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 5,
+						"extended_value": 5,
+						"weight": "1 lb",
+						"extended_weight": "1 lb"
+					}
+				},
+				{
+					"id": "elpqUJ3VPPERv1ccV",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "e14Vl6T0462d5fUfl"
+					},
+					"description": "Rope, 3/8”",
+					"reference": "DFA111",
+					"local_notes": "10 yards; Supports 300 lb",
+					"tags": [
+						"Miscellaneous Hardware"
+					],
+					"base_value": "5",
+					"base_weight": "1.5 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 5,
+						"extended_value": 5,
+						"weight": "1.5 lb",
+						"extended_weight": "1.5 lb"
+					}
+				},
+				{
+					"id": "EjUWKqMshNAf1VbpG",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "Eix6finKqIDx7_vuM"
+					},
+					"description": "Canteen",
+					"reference": "DFA111",
+					"local_notes": "Holds 1 quart of liquid",
+					"tags": [
+						"Camping and Survival Gear"
+					],
+					"base_value": "10",
+					"base_weight": "1 lb",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "contained_weight_prereq",
+								"has": true,
+								"qualifier": {
+									"compare": "at_most",
+									"qualifier": "2 lb"
+								}
+							}
+						]
+					},
+					"quantity": 1,
+					"equipped": true,
+					"children": [
+						{
+							"id": "ePTpWsKsD5-KKVTXf",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+								"id": "enmknU1mnMHCMGJ53"
+							},
+							"description": "Water",
+							"reference": "DFA111",
+							"local_notes": "1 Quart",
+							"tags": [
+								"Camping and Survival Gear"
+							],
+							"base_weight": "2 lb",
+							"quantity": 1,
+							"equipped": true,
+							"calc": {
+								"value": 0,
+								"extended_value": 0,
+								"weight": "2 lb",
+								"extended_weight": "2 lb"
+							}
+						}
+					],
+					"calc": {
+						"value": 10,
+						"extended_value": 10,
+						"weight": "1 lb",
+						"extended_weight": "3 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 60,
+				"extended_value": 115,
+				"weight": "3 lb",
+				"extended_weight": "16.5 lb"
+			}
+		},
+		{
+			"id": "E9Sbb2cNzFJotKF6A",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+				"id": "EAkPqWrbb6xrGnPal"
+			},
+			"description": "Pouch",
+			"reference": "DFA111",
+			"tags": [
+				"Camping and Survival Gear"
+			],
+			"base_value": "10",
+			"base_weight": "0.2 lb",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "contained_weight_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_most",
+							"qualifier": "3 lb"
+						}
+					}
+				]
+			},
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "eseX54I5Htj9DH0yo",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "e89XOqyLsI3tZlbKA"
+					},
+					"description": "Holy Symbol",
+					"reference": "DFA114",
+					"local_notes": "@Deity@",
+					"tags": [
+						"Esoteric Supplies"
+					],
+					"base_value": "50",
+					"base_weight": "1 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 50,
+						"extended_value": 50,
+						"weight": "1 lb",
+						"extended_weight": "1 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 10,
+				"extended_value": 60,
+				"weight": "0.2 lb",
+				"extended_weight": "1.2 lb"
+			}
+		},
+		{
+			"id": "e3rjbFH1Zw1ihNII1",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Basic Delver Package.gct",
+				"id": "eKTHTzc3n3QpJtzDh"
+			},
+			"description": "Small Belt Knife",
+			"reference": "PY106:11",
+			"tags": [
+				"Melee Weapon",
+				"Missile Weapon"
+			],
+			"base_value": "15",
+			"base_weight": "0.25 lb",
+			"weapons": [
+				{
+					"id": "wab8o2bI237B8TgPj",
+					"sv": 1,
+					"damage": {
+						"type": "cut",
+						"st": "sw",
+						"base": "-3"
+					},
+					"strength": "5",
+					"usage": "Swung",
+					"reach": "C,1",
+					"parry": "-1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Knife"
+							},
+							"modifier": -1
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sword!"
+							},
+							"modifier": -1
+						}
+					],
+					"calc": {
+						"damage": "sw-3 cut"
+					}
+				},
+				{
+					"id": "wmeJTEhLCh1zNEM2h",
+					"sv": 1,
+					"damage": {
+						"type": "imp",
+						"st": "thr",
+						"base": "-1"
+					},
+					"strength": "5",
+					"usage": "Thrust",
+					"reach": "C",
+					"parry": "-1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Knife"
+							},
+							"modifier": -1
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sword!"
+							},
+							"modifier": -1
+						}
+					],
+					"calc": {
+						"damage": "thr-1 imp"
+					}
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 15,
+				"extended_value": 15,
+				"weight": "0.25 lb",
+				"extended_weight": "0.25 lb"
+			}
+		},
+		{
+			"id": "EeFGVqhReR3MBsaMS",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+				"id": "EgtUwjGuzGvkiPWg4"
+			},
+			"description": "Light Scale Suit",
+			"reference": "DFA108",
+			"tags": [
+				"Armor"
+			],
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "eiiv7Uku1CLsiNtc_",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "ey8C3drZCrMYlg2wM"
+					},
+					"description": "Light Scale Body Armor",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Body Armor"
+					],
+					"base_value": "336",
+					"base_weight": "16.8 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"groin",
+								"neck",
+								"torso",
+								"vitals"
+							],
+							"specialization": "crushing",
+							"amount": -1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"groin",
+								"neck",
+								"torso",
+								"vitals"
+							],
+							"amount": 3
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 336,
+						"extended_value": 336,
+						"weight": "16.8 lb",
+						"extended_weight": "16.8 lb"
+					}
+				},
+				{
+					"id": "eboSew-dnGVvFfqF6",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "ex9LwtAxhH7H6Nf0J"
+					},
+					"description": "Light Scale Boots",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Footwear"
+					],
+					"base_value": "112",
+					"base_weight": "5.6 lb",
+					"features": [
+						{
+							"type": "weapon_bonus",
+							"selection_type": "weapons_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Natural Attacks"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Kick"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"foot"
+							],
+							"specialization": "crushing",
+							"amount": -1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"foot"
+							],
+							"amount": 3
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 112,
+						"extended_value": 112,
+						"weight": "5.6 lb",
+						"extended_weight": "5.6 lb"
+					}
+				},
+				{
+					"id": "eQ5BZfnPN1jMkdkr-",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "e_NNZkxfMjbvT8ly8"
+					},
+					"description": "Light Scale Gauntlets",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Gloves"
+					],
+					"base_value": "32",
+					"base_weight": "1.6 lb",
+					"features": [
+						{
+							"type": "weapon_bonus",
+							"selection_type": "weapons_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Natural Attacks"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Punch"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"hand"
+							],
+							"amount": 3
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"hand"
+							],
+							"specialization": "crushing",
+							"amount": -1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Traps"
+							},
+							"amount": -3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sleight of Hand"
+							},
+							"amount": -3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Pickpocket"
+							},
+							"amount": -3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Lockpicking"
+							},
+							"amount": -3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Knot-Tying"
+							},
+							"amount": -3
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 32,
+						"extended_value": 32,
+						"weight": "1.6 lb",
+						"extended_weight": "1.6 lb"
+					}
+				},
+				{
+					"id": "etobY3gYwmLgg6Poe",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "esAK76elqCVVKUtzr"
+					},
+					"description": "Light Scale Helmet",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Headgear"
+					],
+					"base_value": "80",
+					"base_weight": "4 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"skull"
+							],
+							"specialization": "crushing",
+							"amount": -1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"skull"
+							],
+							"amount": 3
+						}
+					],
+					"modifiers": [
+						{
+							"id": "f3J5OCM7uF0yY0cFc",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+								"id": "fDYR4Fpwt7RLOxCnb"
+							},
+							"name": "Full Face Coverage",
+							"reference": "DFA108",
+							"local_notes": "Can't see your side hexes, even if you have Peripheral Vision",
+							"cost": "+32",
+							"weight": "+1.6 lb",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"eye"
+									],
+									"specialization": "crushing",
+									"amount": -1
+								},
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"eye"
+									],
+									"amount": 3
+								},
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"face"
+									],
+									"specialization": "crushing",
+									"amount": -1
+								},
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"face"
+									],
+									"amount": 3
+								},
+								{
+									"type": "attribute_bonus",
+									"attribute": "hearing",
+									"amount": -4
+								}
+							],
+							"disabled": true
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 80,
+						"extended_value": 80,
+						"weight": "4 lb",
+						"extended_weight": "4 lb"
+					}
+				},
+				{
+					"id": "edpvdcs-EZVvrF__-",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "e2macTKBN_iNhUMQj"
+					},
+					"description": "Light Scale Leggings",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Limb Armor"
+					],
+					"base_value": "240",
+					"base_weight": "12 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"leg"
+							],
+							"specialization": "crushing",
+							"amount": -1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"leg"
+							],
+							"amount": 3
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 240,
+						"extended_value": 240,
+						"weight": "12 lb",
+						"extended_weight": "12 lb"
+					}
+				},
+				{
+					"id": "ec5eq9ZZW3xvkARy8",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "eSHNozUB8BCTiv2u0"
+					},
+					"description": "Light Scale Sleeves",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Limb Armor"
+					],
+					"base_value": "160",
+					"base_weight": "8 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"arm"
+							],
+							"specialization": "crushing",
+							"amount": -1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"arm"
+							],
+							"amount": 3
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 160,
+						"extended_value": 160,
+						"weight": "8 lb",
+						"extended_weight": "8 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 0,
+				"extended_value": 960,
+				"weight": "0 lb",
+				"extended_weight": "48 lb"
+			}
+		}
+	],
+	"notes": [
+		{
+			"id": "n1D4ys2V8udK2Ooje",
+			"markdown": "Spend 10 points on spells from your god."
+		}
+	]
+}

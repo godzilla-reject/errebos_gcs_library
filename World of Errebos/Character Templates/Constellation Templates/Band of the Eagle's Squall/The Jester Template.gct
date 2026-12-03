@@ -1,0 +1,122 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BzYysdGp_9m9eal_i",
+	"name": "The Jester Template",
+	"local_notes": "Birth-range: Emperor's Dusk to War's Peace",
+	"target_points": {
+		"max": 25
+	},
+	"traits": [
+		{
+			"id": "T40PHZRfo4fFwU5ka",
+			"name": "The Jester Constellation",
+			"children": [
+				{
+					"id": "tD2g0pt1vdRjVz4pO",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tpqxCsRu8W1w0NZPS"
+					},
+					"name": "Extraordinary Luck",
+					"reference": "B66",
+					"local_notes": "Usable once per 30 minutes of play",
+					"tags": [
+						"Advantage",
+						"Mental"
+					],
+					"modifiers": [
+						{
+							"id": "m3QXWuqPKECMDS2_m",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mkKn8_C6Wn1YuT0A2"
+							},
+							"name": "Active",
+							"reference": "B66",
+							"cost_adj": "-40%",
+							"disabled": true
+						},
+						{
+							"id": "mFSBccJLDqPCM3s0R",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mmj9HGnD_2zqmB5hM"
+							},
+							"name": "Aspected",
+							"reference": "B66",
+							"local_notes": "@Aspect@",
+							"cost_adj": "-20%",
+							"disabled": true
+						},
+						{
+							"id": "mr-e82jx07A7DyGbF",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mc_SvhkLFHDKlrb73"
+							},
+							"name": "Defensive",
+							"reference": "B66",
+							"cost_adj": "-20%",
+							"disabled": true
+						},
+						{
+							"id": "mhpavsAmX2Xd6KTD1",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m4-nH_2eKSaOMJDlV"
+							},
+							"name": "Wishing",
+							"reference": "P59",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "mGg2bH5mipdDBntar",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m-pdnEt9Bqj6y2sD8"
+							},
+							"name": "Game Time",
+							"reference": "P108",
+							"local_notes": "Uses per game day equal to its maximum possible uses per real hour",
+							"disabled": true
+						}
+					],
+					"base_points": 30,
+					"calc": {
+						"points": 30
+					}
+				},
+				{
+					"id": "tMZD1ziXTh8ywtCni",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "t9lxfCn84bo3idpX9"
+					},
+					"name": "Unluckiness",
+					"reference": "B160",
+					"local_notes": "Once per play session, the GM will arbitrarily and maliciously make something go wrong for you.",
+					"tags": [
+						"Disadvantage",
+						"Mental"
+					],
+					"base_points": -10,
+					"calc": {
+						"points": -10
+					}
+				}
+			],
+			"calc": {
+				"points": 20
+			}
+		}
+	]
+}

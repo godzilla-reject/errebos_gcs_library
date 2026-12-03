@@ -1,0 +1,1578 @@
+{
+	"version": 5,
+	"id": "BtEy37OLSEow-ZifR",
+	"name": "Errebos General Character Template",
+	"target_points": {
+		"min": 25,
+		"max": 25
+	},
+	"traits": [
+		{
+			"id": "TqAkCPd12rV_FhiuN",
+			"name": "General",
+			"children": [
+				{
+					"id": "TADmZWzLd8jkbGuxW",
+					"name": "Advantages",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "Ta9F5hxjUiUnjd-i8",
+					"name": "Attributes",
+					"container_type": "attributes",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T8yAcHvqVxg--BYX7",
+					"name": "Disadvantages",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "THcVSlwgUPxYA_UXl",
+					"name": "Features",
+					"children": [
+						{
+							"id": "tWjiCvo-wGKZQuy43",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Errebos Traits.adq",
+								"id": "tuoOD21B6BvbfhZGJ"
+							},
+							"name": "Signature Skill @Skill@",
+							"local_notes": "@Skill@ has its SL cap raised by 3.",
+							"tags": [
+								"Feature"
+							],
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T_kI1uJ7xcuzvPfid",
+					"name": "Languages and Culture",
+					"children": [
+						{
+							"id": "tSOoz8RoI3I6yeRe9",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "toXBQ8q4Nek5lsLPF"
+							},
+							"name": "Cultural Familiarity (Common)",
+							"reference": "B23",
+							"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+							"tags": [
+								"Advantage",
+								"Mental"
+							],
+							"modifiers": [
+								{
+									"id": "m2NchOqhS7uI1eNRx",
+									"name": "Alien",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mgnNtq3ZgVTuwYN_S",
+									"name": "Native",
+									"cost_adj": "-1"
+								}
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "t9eUDLJaVeHzXMsbz",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tw1Ad0oSMw2ATM4X1"
+							},
+							"name": "Language: Common",
+							"reference": "B24",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										},
+										"level": {
+											"compare": "at_least"
+										}
+									}
+								]
+							},
+							"modifiers": [
+								{
+									"id": "mV63Dck2I2wOKX_p7",
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-6"
+								},
+								{
+									"id": "mIBYOqhLaft504czt",
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mNZGhDJ2TwbycuhR5",
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "m3lmFOfj6clz8tTG-",
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mKoqpVF_xjeufXg9Y",
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								},
+								{
+									"id": "mRo0AcD8wxuNwUSBB",
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mfwoP1n10PvXvv3qE",
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "muhrighhZefzOnVbU",
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mZfp6UZcSefbQ7dDS",
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T4kYa7cmcDbGJQLrI",
+					"name": "Perks",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TuiNaNbsfUw7ChyMx",
+					"name": "Quirks",
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "SFIwCNzZ297bS-LQ7",
+			"name": "General",
+			"children": [
+				{
+					"id": "SaiskfijpP8uGWH3o",
+					"name": "Combat",
+					"children": [
+						{
+							"id": "SnQw3v2lxW0H4WqM5",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "srV0LOJhyp4VmmQpu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "shtDdl5thrvKSnJHf"
+									},
+									"name": "Brawling",
+									"reference": "B182,MA55",
+									"tags": [
+										"Combat",
+										"Melee Combat",
+										"Weapon"
+									],
+									"difficulty": "dx/e",
+									"features": [
+										{
+											"type": "weapon_bonus",
+											"selection_type": "weapons_with_required_skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											},
+											"level": {
+												"compare": "at_least",
+												"qualifier": 2
+											},
+											"amount": 1,
+											"per_die": true
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sA1cJwuVt9n16uj8K",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "slOONrK6jDHvcRoGx"
+									},
+									"name": "Knife",
+									"reference": "B208",
+									"tags": [
+										"Combat",
+										"Melee Combat",
+										"Weapon"
+									],
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Force Sword"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Main-Gauche"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Shortsword"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "dx",
+											"modifier": -4
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sG9YmrbOz3xjjp94Y",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s64oJ-8i-8xecRu4a"
+									},
+									"name": "Throwing",
+									"reference": "B226",
+									"tags": [
+										"Athletic",
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"difficulty": "dx/a",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Dropping"
+											},
+											"modifier": -4
+										}
+									],
+									"points": 1
+								}
+							]
+						},
+						{
+							"id": "S385F3SqFVir1mkuw",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "Sx3F_R24g-6Btoylm",
+					"name": "Exploration",
+					"children": [
+						{
+							"id": "SjFKOlVt1oM0gcSCD",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sZ-TCo1AG_L4ViygS",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sENfGTCKokQN0N4PF"
+									},
+									"name": "Climbing",
+									"reference": "B183",
+									"tags": [
+										"Athletic",
+										"Criminal",
+										"Exploration",
+										"Outdoor",
+										"Street"
+									],
+									"difficulty": "dx/a",
+									"encumbrance_penalty_multiplier": 1,
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -5
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "s7BioRS8fittqEFR8",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s9b5e-6c-ljOeUtt5"
+									},
+									"name": "Hiking",
+									"reference": "B200",
+									"tags": [
+										"Athletic",
+										"Exploration",
+										"Outdoor"
+									],
+									"difficulty": "ht/a",
+									"defaults": [
+										{
+											"type": "ht",
+											"modifier": -5
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sEVv--w8MJBG6Dz31",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "so2Ldnofc7ZvAhwh_"
+									},
+									"name": "Navigation",
+									"reference": "B211",
+									"tags": [
+										"Exploration",
+										"Outdoor",
+										"Technical",
+										"Vehicle"
+									],
+									"specialization": "Land",
+									"difficulty": "iq/a",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Cartography"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Surveying"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Air"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Sea"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Underground"
+											},
+											"modifier": -2
+										}
+									],
+									"tech_level": "",
+									"points": 1
+								},
+								{
+									"id": "sXKJQJj78c66-OD13",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sBfcjUxryr4iVknLt"
+									},
+									"name": "Survival",
+									"reference": "B223",
+									"tags": [
+										"Exploration",
+										"Outdoor"
+									],
+									"specialization": "Woodlands",
+									"difficulty": "per/a",
+									"defaults": [
+										{
+											"type": "per",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Arctic"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Desert"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Island/Beach"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Jungle"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Mountain"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Plains"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Swampland"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sbdlxl01wQpPihdRl",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sYEI9Qk3NtuKsXkTQ"
+									},
+									"name": "Swimming",
+									"reference": "B224",
+									"tags": [
+										"Athletic",
+										"Exploration",
+										"Outdoor"
+									],
+									"difficulty": "ht/e",
+									"encumbrance_penalty_multiplier": 2,
+									"defaults": [
+										{
+											"type": "ht",
+											"modifier": -4
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sBVRfPRyjTmZdkQH7",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sZ7oOvV6nD6kNxovk"
+									},
+									"name": "Weather Sense",
+									"reference": "B209",
+									"tags": [
+										"Everyman",
+										"Exploration",
+										"Outdoor"
+									],
+									"difficulty": "iq/a",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -5
+										}
+									],
+									"tech_level": "",
+									"points": 1
+								}
+							]
+						},
+						{
+							"id": "S_27ga2XsCtxUdj3F",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SRkl4pz1Ak7vT5j5l",
+					"name": "Knowledge",
+					"children": [
+						{
+							"id": "SgUaxHhqH51XNKy1-",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "syoDXfowZrPfSeGDR",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sx_fhl-__9h3W-Sai"
+									},
+									"name": "Area Knowledge",
+									"reference": "B176",
+									"local_notes": "General nature of its settlements and towns, political allegiances, leaders, and most citizens of Status 5+",
+									"tags": [
+										"Everyman",
+										"Knowledge"
+									],
+									"specialization": "@Barony, County, Duchy, or Small Nation@; Lived there",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Geography"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "swNJ6_Imtf-3UrjTu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sPVKx0V_AAgtQHZkd"
+									},
+									"name": "Current Affairs",
+									"reference": "B186",
+									"tags": [
+										"Everyman",
+										"Knowledge",
+										"Social"
+									],
+									"specialization": "People",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
+											"modifier": -4
+										}
+									],
+									"tech_level": "",
+									"points": 1
+								},
+								{
+									"id": "sJT124yjClTdIz2rF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s10aGuDru_p7ABhKW"
+									},
+									"name": "Current Affairs",
+									"reference": "B186",
+									"tags": [
+										"Everyman",
+										"Knowledge",
+										"Social"
+									],
+									"specialization": "Politics",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
+											"modifier": -4
+										}
+									],
+									"tech_level": "",
+									"points": 1
+								},
+								{
+									"id": "sIwpQEDi2WuS6zn43",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sBx1tiUNiX5AvQpIz"
+									},
+									"name": "Current Affairs",
+									"reference": "B186",
+									"tags": [
+										"Everyman",
+										"Knowledge",
+										"Social"
+									],
+									"specialization": "Regional",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
+											"modifier": -4
+										}
+									],
+									"tech_level": "",
+									"points": 1
+								},
+								{
+									"id": "SyzGtW3txTRvMtHif",
+									"name": "One Of",
+									"template_picker": {
+										"type": "count",
+										"qualifier": {
+											"compare": "is",
+											"qualifier": 1
+										}
+									},
+									"children": [
+										{
+											"id": "skxeAq8gNJBbU54AX",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sOtPessbzkRjGaQPR"
+											},
+											"name": "Hobby Skill",
+											"reference": "B200,MA57",
+											"tags": [
+												"Knowledge"
+											],
+											"specialization": "@Mental Hobby@",
+											"difficulty": "iq/e",
+											"defaults": [
+												{
+													"type": "iq",
+													"modifier": -4
+												}
+											],
+											"points": 1
+										},
+										{
+											"id": "slAJwb7b53E8OWFi8",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sDLf4crz0sGRjVDFi"
+											},
+											"name": "Hobby Skill",
+											"reference": "B200,MA57",
+											"tags": [
+												"Knowledge"
+											],
+											"specialization": "@Physical Hobby@",
+											"difficulty": "dx/e",
+											"defaults": [
+												{
+													"type": "dx",
+													"modifier": -4
+												}
+											],
+											"points": 1
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "S6jVuLQgaGChjp3q9",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SjkffYUMCK2WHs3MT",
+					"name": "Medical",
+					"children": [
+						{
+							"id": "S_z55g1c0XoAMKotw",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sn0Q1SQ9qkUkYRa70",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s9mV--3lpIfXO7N6Z"
+									},
+									"name": "First Aid",
+									"reference": "B195",
+									"tags": [
+										"Everyman",
+										"Medical"
+									],
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Esoteric Medicine"
+											}
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											}
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Veterinary"
+											},
+											"modifier": -4
+										}
+									],
+									"tech_level": "",
+									"points": 1
+								}
+							]
+						},
+						{
+							"id": "S4MGLle9Cyyn6SDeo",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "Sosnf0ldI7is0IYRs",
+					"name": "Professional",
+					"children": [
+						{
+							"id": "SPNHMPNkmbsPWI2ys",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "SYcWO0FYSLsUTq0RF",
+									"name": "One Of",
+									"template_picker": {
+										"type": "count",
+										"qualifier": {
+											"compare": "is",
+											"qualifier": 1
+										}
+									},
+									"children": [
+										{
+											"id": "sZHxuS6TnaHJyckhd",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sx1CDkGBR830IZrmz"
+											},
+											"name": "Professional Skill",
+											"reference": "B215",
+											"tags": [
+												"Knowledge"
+											],
+											"specialization": "@Mental Skill@",
+											"difficulty": "iq/a",
+											"defaults": [
+												{
+													"type": "iq",
+													"modifier": -5
+												}
+											],
+											"points": 1
+										},
+										{
+											"id": "sHUsNvYYxea6VHi_p",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sBec-o4Z7gPpbg2f9"
+											},
+											"name": "Professional Skill",
+											"reference": "B215",
+											"tags": [
+												"Knowledge"
+											],
+											"specialization": "@Physical Skill@",
+											"difficulty": "dx/a",
+											"defaults": [
+												{
+													"type": "dx",
+													"modifier": -5
+												}
+											],
+											"points": 1
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "SpW_zbjOTfQfk01Mt",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SkZSNgP1_xkg0yiHj",
+					"name": "Social",
+					"children": [
+						{
+							"id": "SHZo_Oe_lFmkHG042",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "srPz1CS26NDutCj73",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sGz21GskAlJXL1hYP"
+									},
+									"name": "Gesture",
+									"reference": "B198",
+									"tags": [
+										"Social"
+									],
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "SnsMN8PvD5LXVGkgc",
+									"name": "One Of",
+									"template_picker": {
+										"type": "count",
+										"qualifier": {
+											"compare": "is",
+											"qualifier": 1
+										}
+									},
+									"children": [
+										{
+											"id": "spHKbi7-1f3yIxp2-",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sPNoFjMzWUsnwn7Pv"
+											},
+											"name": "Savoir-Faire",
+											"reference": "B218,MA59",
+											"tags": [
+												"Knowledge",
+												"Social"
+											],
+											"specialization": "@Social group@",
+											"difficulty": "iq/e",
+											"defaults": [
+												{
+													"type": "iq",
+													"modifier": -4
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Games"
+													},
+													"modifier": -3
+												}
+											],
+											"points": 1
+										},
+										{
+											"id": "sm3q10KH6SyazDkjo",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "smTUpMWJGqPeT1KER"
+											},
+											"name": "Streetwise",
+											"reference": "B223",
+											"tags": [
+												"Criminal",
+												"Police",
+												"Social",
+												"Street"
+											],
+											"difficulty": "iq/a",
+											"defaults": [
+												{
+													"type": "iq",
+													"modifier": -5
+												}
+											],
+											"points": 1
+										}
+									]
+								},
+								{
+									"id": "SOvsao3T9dHhb4WCc",
+									"name": "One of",
+									"template_picker": {
+										"type": "count",
+										"qualifier": {
+											"compare": "is",
+											"qualifier": 1
+										}
+									},
+									"children": [
+										{
+											"id": "stjJmoHElIcCQ0wY_",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "si-upI7A5RgdO0cjC"
+											},
+											"name": "Carousing",
+											"reference": "B183",
+											"tags": [
+												"Criminal",
+												"Social",
+												"Street"
+											],
+											"difficulty": "ht/e",
+											"defaults": [
+												{
+													"type": "ht",
+													"modifier": -4
+												}
+											],
+											"points": 1
+										},
+										{
+											"id": "sixQn2JVDMvBAxCRs",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "s8j6tcaNxXkF89Xbt"
+											},
+											"name": "Diplomacy",
+											"reference": "B187",
+											"tags": [
+												"Business",
+												"Police",
+												"Social"
+											],
+											"difficulty": "iq/h",
+											"defaults": [
+												{
+													"type": "iq",
+													"modifier": -6
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Politics"
+													},
+													"modifier": -6
+												}
+											],
+											"points": 1
+										},
+										{
+											"id": "s1SGYZeTLH1Fr37Bx",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "s7zUqAO5PEC5JKk_W"
+											},
+											"name": "Fast-Talk",
+											"reference": "B195",
+											"tags": [
+												"Criminal",
+												"Social",
+												"Spy",
+												"Street"
+											],
+											"difficulty": "iq/a",
+											"defaults": [
+												{
+													"type": "iq",
+													"modifier": -5
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Acting"
+													},
+													"modifier": -5
+												}
+											],
+											"points": 1
+										},
+										{
+											"id": "snspl-AE4lxJQA8F9",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sfB-d4kTee0C-BZv0"
+											},
+											"name": "Interrogation",
+											"reference": "B202",
+											"tags": [
+												"Military",
+												"Police",
+												"Spy"
+											],
+											"difficulty": "iq/a",
+											"defaults": [
+												{
+													"type": "iq",
+													"modifier": -5
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Intimidation"
+													},
+													"modifier": -3
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Psychology"
+													},
+													"modifier": -4
+												}
+											],
+											"points": 1
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "STbB64apBZsCMmGFc",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "Sg2nju_t73Mz3oiu4",
+					"name": "Stealth",
+					"children": [
+						{
+							"id": "Smv4Y8IPxdHUWW0T8",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "s9SeS-0crPf41BEzf",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s3hoLmN-a9_mOr2Kh"
+									},
+									"name": "Holdout",
+									"reference": "B200",
+									"tags": [
+										"Criminal",
+										"Spy",
+										"Street"
+									],
+									"difficulty": "iq/a",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Sleight of Hand"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "smDnFnTVEPPYmsFRG",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "svEm7OyeCu_9wJ8Kk"
+									},
+									"name": "Stealth",
+									"reference": "B222",
+									"tags": [
+										"Criminal",
+										"Police",
+										"Spy",
+										"Street"
+									],
+									"difficulty": "dx/a",
+									"encumbrance_penalty_multiplier": 1,
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -5
+										},
+										{
+											"type": "dx",
+											"modifier": -5
+										}
+									],
+									"points": 1
+								}
+							]
+						},
+						{
+							"id": "SCEidHN4E0CLg-X8L",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SAK9rKPW5VjISqWSd",
+					"name": "Utility",
+					"children": [
+						{
+							"id": "SVfbJWiQtNXJKLJiw",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sJZVmipMWkpY82yiv",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sxglmNWmcsR5YcSDw"
+									},
+									"name": "Cooking",
+									"reference": "B185",
+									"tags": [
+										"Everyman"
+									],
+									"difficulty": "iq/a",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Cooking"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "iq",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Housekeeping"
+											},
+											"modifier": -5
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sX5KLzlNH7hpsiYnq",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sfZrwMVUibhbtdssl"
+									},
+									"name": "Housekeeping",
+									"reference": "B200",
+									"tags": [
+										"Everyman"
+									],
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "SaPAZwmu3oGjdyIeb",
+									"name": "One Of",
+									"template_picker": {
+										"type": "count",
+										"qualifier": {
+											"compare": "is",
+											"qualifier": 1
+										}
+									},
+									"children": [
+										{
+											"id": "sbU1bTS_JWZiBRo0w",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "s6Yn2IClGb4i4LgOQ"
+											},
+											"name": "Observation",
+											"reference": "B211",
+											"tags": [
+												"Criminal",
+												"Military",
+												"Police",
+												"Spy",
+												"Street"
+											],
+											"difficulty": "per/a",
+											"defaults": [
+												{
+													"type": "per",
+													"modifier": -5
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Shadowing"
+													},
+													"modifier": -5
+												}
+											],
+											"points": 1
+										},
+										{
+											"id": "sXYqElSqsHpOzIe0L",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sQ2Nj_TqMYKV7skUF"
+											},
+											"name": "Scrounging",
+											"reference": "B218",
+											"tags": [
+												"Criminal",
+												"Street"
+											],
+											"difficulty": "per/e",
+											"defaults": [
+												{
+													"type": "per",
+													"modifier": -4
+												}
+											],
+											"points": 1
+										},
+										{
+											"id": "sbRFqGL1OKt1t7lRy",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Skills.skl",
+												"id": "sW_dr_6QZxz1zrODT"
+											},
+											"name": "Search",
+											"reference": "B219",
+											"tags": [
+												"Police",
+												"Spy"
+											],
+											"difficulty": "per/a",
+											"defaults": [
+												{
+													"type": "per",
+													"modifier": -5
+												},
+												{
+													"type": "skill",
+													"name": {
+														"compare": "is",
+														"qualifier": "Criminology"
+													},
+													"modifier": -5
+												}
+											],
+											"points": 1
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "SDBdCLVKg2IiJHFdA",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SuvLPhD9KcqOGSxtq",
+					"name": "Vehicle",
+					"children": [
+						{
+							"id": "SF91KO5ixuswMZ4yx",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sbCJ6okO4ANbRdfAM",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sw6twMMqbSiWNaKtg"
+									},
+									"name": "Riding",
+									"reference": "B217",
+									"tags": [
+										"Animal"
+									],
+									"specialization": "Equines",
+									"difficulty": "dx/a",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Equines"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 1
+								}
+							]
+						},
+						{
+							"id": "SUe0N8LCtJMZMWJka",
+							"name": "Techniques"
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,2334 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BolcObiTZMw1b0Er5",
+	"name": "Tanuki",
+	"target_points": {
+		"max": 50
+	},
+	"traits": [
+		{
+			"id": "Tt2tUiSBTi0NdukrB",
+			"name": "Tanuki",
+			"ancestry": "Human",
+			"container_type": "ancestry",
+			"children": [
+				{
+					"id": "Te4VvaIreQQNCM9WC",
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "tL6nES_SAMzGQmBCZ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tPn0MAB9RgKaGCCBe"
+							},
+							"name": "Tail Swing",
+							"reference": "B61,P53,MA45",
+							"local_notes": "Innate Attack (Crush)",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Physical"
+							],
+							"replacements": {
+								"Attack Type": "Tail"
+							},
+							"modifiers": [
+								{
+									"id": "mxuMmr3ZjpVkBccqa",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mUndwDparCNoxa9nN"
+									},
+									"name": "Explosion",
+									"reference": "B104",
+									"cost_adj": "50%",
+									"levels": 1,
+									"disabled": true
+								},
+								{
+									"id": "mFBp0hMsoFoLs70e9",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m4Lkn_iRRUHTlEuAe"
+									},
+									"name": "Fragmentation",
+									"reference": "B104",
+									"cost_adj": "15%",
+									"levels": 1,
+									"disabled": true
+								},
+								{
+									"id": "m3QIqN4wqgqtl9Koa",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mhWvagWEAO8LWYqm0"
+									},
+									"name": "Fragmentation",
+									"reference": "B104",
+									"local_notes": "Hot",
+									"cost_adj": "15%",
+									"levels": 1,
+									"disabled": true
+								},
+								{
+									"id": "mp_zdmrPp_I2Fk0HZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mjX8HlyJzs3xJOSlC"
+									},
+									"name": "Surge",
+									"reference": "B104",
+									"cost_adj": "20%",
+									"disabled": true
+								},
+								{
+									"id": "mp8xytgzjR6vNEzNL",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+										"id": "mA3P30XALk8RFhXPu"
+									},
+									"name": "Armor Divisor (2)",
+									"reference": "B102",
+									"cost_adj": "50%",
+									"features": [
+										{
+											"type": "selector_override",
+											"field": "weapon_armor_divisor",
+											"value": "2",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											}
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mx2UgWEa-we6f0vBW",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+										"id": "mQfaGES8eczw5tTm8"
+									},
+									"name": "Armor Divisor (3)",
+									"reference": "B102",
+									"cost_adj": "100%",
+									"features": [
+										{
+											"type": "selector_override",
+											"field": "weapon_armor_divisor",
+											"value": "3",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											}
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mFyzArudxEAQ3Ddtk",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+										"id": "mPgo9nVLD1zpboOGa"
+									},
+									"name": "Armor Divisor (5)",
+									"reference": "B102",
+									"cost_adj": "150%",
+									"features": [
+										{
+											"type": "selector_override",
+											"field": "weapon_armor_divisor",
+											"value": "5",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											}
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "m4BBCjUBJny9iSbP-",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+										"id": "mvK1VHqf6irw2gc9u"
+									},
+									"name": "Armor Divisor (10)",
+									"reference": "B102",
+									"cost_adj": "200%",
+									"features": [
+										{
+											"type": "selector_override",
+											"field": "weapon_armor_divisor",
+											"value": "10",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											}
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mtWdJ9M_dG9JOJaNY",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mDtE2va-9Yq9B4vpE"
+									},
+									"name": "Side Effect",
+									"reference": "B109",
+									"local_notes": "@Effect@",
+									"disabled": true
+								},
+								{
+									"id": "mLvRLHYtQuTPgrxCO",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mxmzb7ick0d4kJK7O"
+									},
+									"name": "Symptoms",
+									"reference": "B109",
+									"local_notes": "@Effect@",
+									"disabled": true
+								},
+								{
+									"id": "mAueUYBGFADQ_1Lcz",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+										"id": "mMxeLBDhFxzj_SAXu"
+									},
+									"name": "Armor Divisor (0.5)",
+									"reference": "B110",
+									"cost_adj": "-30%",
+									"features": [
+										{
+											"type": "selector_override",
+											"field": "weapon_armor_divisor",
+											"value": "0.5",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											}
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mMqRwqMX7gfNS-XFG",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+										"id": "miemwwFj1CggW6Wbg"
+									},
+									"name": "Armor Divisor (0.2)",
+									"reference": "B110",
+									"cost_adj": "-50%",
+									"features": [
+										{
+											"type": "selector_override",
+											"field": "weapon_armor_divisor",
+											"value": "0.2",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											}
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mUDFdKtTaJwY9Ffjr",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+										"id": "mamiwClCwXH9ZrOKV"
+									},
+									"name": "Armor Divisor (0.1)",
+									"reference": "B110",
+									"cost_adj": "-70%",
+									"features": [
+										{
+											"type": "selector_override",
+											"field": "weapon_armor_divisor",
+											"value": "0.1",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											}
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mklnA8ekblasReC2a",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mjcbv6Ckylqn0duaL"
+									},
+									"name": "No Blunt Trauma",
+									"reference": "B111",
+									"cost_adj": "-20%",
+									"disabled": true
+								},
+								{
+									"id": "mpYkV5DVhGVqiW7Dg",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3D5NG3GlNuRgAXV0"
+									},
+									"name": "No Knockback",
+									"reference": "B111",
+									"cost_adj": "-10%",
+									"disabled": true
+								},
+								{
+									"id": "mLaZFwetr57wjYDWQ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mMeqaOmwYKHytmC77"
+									},
+									"name": "No Wounding",
+									"reference": "B111",
+									"cost_adj": "-50%",
+									"disabled": true
+								},
+								{
+									"id": "mTuYOijIIwwuklCjF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m1jVErD-Qc045L_y7"
+									},
+									"name": "Double Knockback",
+									"reference": "B104",
+									"cost_adj": "20%"
+								},
+								{
+									"id": "mpqSIdxFMIOnnOC49",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mhwF4pWq9Pgc_BhIQ"
+									},
+									"name": "Incendiary",
+									"reference": "B104",
+									"cost_adj": "10%",
+									"disabled": true
+								},
+								{
+									"id": "Mn4HPzu8xa9haa_vy",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "McvqdzPh1eHEkNp_1"
+									},
+									"name": "Melee Attack modifiers",
+									"local_notes": "unhide the melee weapon usage and hide the ranged weapon usage",
+									"children": [
+										{
+											"id": "mMb7YEk4Az-lWbALi",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mzTCG61zirdRQGe23"
+											},
+											"name": "Melee Attack, Reach C",
+											"reference": "B112",
+											"reference_highlight": "Melee Attack",
+											"cost_adj": "-30%",
+											"disabled": true
+										},
+										{
+											"id": "mekPcGsiIs5_bR_7z",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mh2hxLFcqwUYnap1W"
+											},
+											"name": "Melee Attack, Reach 1",
+											"reference": "B112",
+											"reference_highlight": "Melee Attack",
+											"cost_adj": "-25%",
+											"features": [
+												{
+													"type": "weapon_max_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												},
+												{
+													"type": "weapon_min_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												},
+												{
+													"type": "weapon_switch",
+													"selection_type": "this_weapon",
+													"switch_type": "close_combat",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												}
+											],
+											"disabled": true
+										},
+										{
+											"id": "mOTQQSwfgSooIKGnW",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mwTi4FiAvxNtE-FGF"
+											},
+											"name": "Melee Attack, Reach 2",
+											"reference": "B112",
+											"reference_highlight": "Melee Attack",
+											"cost_adj": "-25%",
+											"features": [
+												{
+													"type": "weapon_max_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 2
+												},
+												{
+													"type": "weapon_min_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 2
+												},
+												{
+													"type": "weapon_switch",
+													"selection_type": "this_weapon",
+													"switch_type": "close_combat",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												}
+											],
+											"disabled": true
+										},
+										{
+											"id": "mTVDrGavaNMGpBbZp",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mz98gOcS-iRg3EteC"
+											},
+											"name": "Melee Attack, Reach C,1",
+											"reference": "B112",
+											"reference_highlight": "Melee Attack",
+											"cost_adj": "-20%",
+											"features": [
+												{
+													"type": "weapon_max_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												},
+												{
+													"type": "weapon_min_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												}
+											]
+										},
+										{
+											"id": "mqSP4IKpsbN5Lq-2b",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mjepoUNlzuKSmTV9e"
+											},
+											"name": "Melee Attack, Reach 1,2",
+											"reference": "B112",
+											"reference_highlight": "Melee Attack",
+											"cost_adj": "-20%",
+											"features": [
+												{
+													"type": "weapon_max_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 2
+												},
+												{
+													"type": "weapon_min_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												},
+												{
+													"type": "weapon_switch",
+													"selection_type": "this_weapon",
+													"switch_type": "close_combat",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												}
+											],
+											"disabled": true
+										},
+										{
+											"id": "mW9cZ0V1uK2u2iIZA",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mu681jtTkkxta2XvE"
+											},
+											"name": "Melee Attack, Reach 2,3",
+											"reference": "B112",
+											"reference_highlight": "Melee Attack",
+											"cost_adj": "-20%",
+											"features": [
+												{
+													"type": "weapon_max_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 3
+												},
+												{
+													"type": "weapon_min_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 2
+												},
+												{
+													"type": "weapon_switch",
+													"selection_type": "this_weapon",
+													"switch_type": "close_combat",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												}
+											],
+											"disabled": true
+										},
+										{
+											"id": "mFeAu1Tkk8WZDQ1_E",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mCNdweAERgF73QqZi"
+											},
+											"name": "Melee Attack, Reach 1-4",
+											"reference": "B112",
+											"reference_highlight": "Melee Attack",
+											"cost_adj": "-15%",
+											"features": [
+												{
+													"type": "weapon_max_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 4
+												},
+												{
+													"type": "weapon_min_reach_bonus",
+													"selection_type": "this_weapon",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												},
+												{
+													"type": "weapon_switch",
+													"selection_type": "this_weapon",
+													"switch_type": "close_combat",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												}
+											],
+											"disabled": true
+										},
+										{
+											"id": "m7GuoW5CBReDdYoYm",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mKDPd9V12YWXIZk9R"
+											},
+											"name": "Cannot Parry",
+											"reference": "B112",
+											"reference_highlight": "If your attack cannot parry",
+											"cost_adj": "-5%",
+											"features": [
+												{
+													"type": "weapon_switch",
+													"selection_type": "this_weapon",
+													"switch_type": "can_parry",
+													"name": {
+														"compare": "is"
+													},
+													"level": {
+														"compare": "at_least"
+													},
+													"amount": 1
+												}
+											],
+											"disabled": true
+										}
+									]
+								}
+							],
+							"points_per_level": 5,
+							"weapons": [
+								{
+									"id": "wlfEBN-lStq5qQ5TG",
+									"sv": 1,
+									"damage": {
+										"type": "cr",
+										"st": "sw",
+										"leveled": true,
+										"base_leveled": "1"
+									},
+									"usage": "Tail Swing",
+									"reach": "C",
+									"parry": "0",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											}
+										},
+										{
+											"type": "dx"
+										}
+									],
+									"calc": {
+										"damage": "sw (Leveled)+1 per level  cr"
+									}
+								},
+								{
+									"id": "WqW4XUfJZLHOltefO",
+									"sv": 1,
+									"damage": {
+										"type": "cr",
+										"base_leveled": "1d"
+									},
+									"accuracy": "3",
+									"range": "10/100",
+									"rate_of_fire": "1",
+									"recoil": "1",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Attack Type@"
+											}
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "dx",
+											"modifier": -4
+										}
+									],
+									"hide": true,
+									"calc": {
+										"damage": "1d per level  cr"
+									}
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 10,
+								"level": 2,
+								"current_level": 2
+							}
+						},
+						{
+							"id": "tYFpHzqXqVCLVVuIq",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tBmSJ3pNE53c4IRUU"
+							},
+							"name": "Damage Resistance",
+							"reference": "B46,B47,P45,MA43,PSI14",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Physical"
+							],
+							"modifiers": [
+								{
+									"id": "MV4uStyHbfV5qLMVT",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "MNGwNvpoQ0he3h7A7"
+									},
+									"name": "Special Enhancements",
+									"children": [
+										{
+											"id": "m2BwMa0JMEGs9yT2M",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mJxX9ApiNM2Hh9akl"
+											},
+											"name": "Absorption",
+											"reference": "B46",
+											"local_notes": "Enhances @Trait@",
+											"cost_adj": "80%",
+											"disabled": true
+										},
+										{
+											"id": "mDWJHae_RUXd8NA0z",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mHwfpp1_SY3jN-JjF"
+											},
+											"name": "Absorption",
+											"reference": "B46",
+											"local_notes": "Healing only",
+											"cost_adj": "80%",
+											"disabled": true
+										},
+										{
+											"id": "mnZq6fJGT0M9kUbuo",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mvDYFqhwd-tS12G97"
+											},
+											"name": "Absorption",
+											"reference": "B46",
+											"local_notes": "Enhances any trait",
+											"cost_adj": "100%",
+											"disabled": true
+										},
+										{
+											"id": "mecsBtoxzY8Mc94-6",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mKZQfoJhVcaw04aPy"
+											},
+											"name": "Force Field",
+											"reference": "B47",
+											"cost_adj": "20%",
+											"disabled": true
+										},
+										{
+											"id": "mKTw3AICAypmRsx4r",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mTxwPrj2QOL79_Emh"
+											},
+											"name": "Hardened",
+											"reference": "B47",
+											"local_notes": "Reduces armor divisor by <script>self.level === 1 ? \"1 step\" : `${self.level} steps`</script>: \"ignores DR\"→100→10→5→3→2→\"no divisor\"",
+											"cost_adj": "20%",
+											"levels": 1,
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "Reduces armor divisor by 1 step: \"ignores DR\"→100→10→5→3→2→\"no divisor\""
+											}
+										},
+										{
+											"id": "mpJqpD3VNQmjzwntH",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "moRQ906qHeIUxEtDH"
+											},
+											"name": "Laminate",
+											"reference": "RSWL18",
+											"cost_adj": "10%",
+											"disabled": true
+										},
+										{
+											"id": "m8KYhcdYPCJuNbhfx",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mdZamgGXO5wzrri6F"
+											},
+											"name": "Malediction-Proof",
+											"reference": "PSI14",
+											"cost_adj": "50%",
+											"disabled": true
+										},
+										{
+											"id": "mBbxOc9uqC0TXgk8j",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mn4Yj3uRBdathIgxl"
+											},
+											"name": "Maledictions Only",
+											"reference": "PSI14",
+											"disabled": true
+										},
+										{
+											"id": "mX0xTioAvxeAolPy3",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mtRJjmPRbkagvp56y"
+											},
+											"name": "Reflection",
+											"reference": "B47",
+											"cost_adj": "100%",
+											"disabled": true
+										},
+										{
+											"id": "mVHKHl4tD8ZpjEb75",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mLQMHKKsvEZKUR4wq"
+											},
+											"name": "Mental Resilience",
+											"reference": "PY103:8",
+											"tags": [
+												"Mad as Bones"
+											],
+											"cost_adj": "+100%",
+											"disabled": true
+										}
+									]
+								},
+								{
+									"id": "MSie_msbx8llf9_RO",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "MLdtoe0kIczt1CwQK"
+									},
+									"name": "Special Limitations",
+									"children": [
+										{
+											"id": "mFNVfcSthJgCkMx9p",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m5yX0DkbngKxcMk3U"
+											},
+											"name": "Ablative",
+											"reference": "B47",
+											"cost_adj": "-80%",
+											"disabled": true
+										},
+										{
+											"id": "MsnDEz5yb3mEb_NEC",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "MvMp2tCZ2tV5m7tOj"
+											},
+											"name": "Bane",
+											"reference": "H14",
+											"choice": {
+												"type": "count",
+												"qualifier": {
+													"compare": "at_most",
+													"qualifier": 1
+												}
+											},
+											"children": [
+												{
+													"id": "mDn9YhW9SUJ8W6llH",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mriC_suSIQRyOEPIf"
+													},
+													"name": "Very Common",
+													"reference": "H14,B46",
+													"local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+													"nameables": {
+														"Bane": {
+															"label": "Bane",
+															"tooltip": "The attack or material your DR doesn't protect against.",
+															"options": [
+																"Ranged Attacks",
+																"Melee Attacks",
+																"Physical Attacks",
+																"Energy Attacks",
+																"Chi",
+																"Magic",
+																"Psionics"
+															],
+															"free_form": true,
+															"not_blank": true
+														}
+													},
+													"cost_adj": "-15%",
+													"features": [
+														{
+															"type": "title_note",
+															"text": "Bane, @Bane@"
+														}
+													],
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mDNmwLwBpW2wa2vA0",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mGhdjo4vkF4K3wlU4"
+													},
+													"name": "Common",
+													"reference": "H14,B46",
+													"local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+													"nameables": {
+														"Bane": {
+															"label": "Bane",
+															"tooltip": "The attack or material your DR doesn't protect against.",
+															"options": [
+																"Burning",
+																"Corrosion",
+																"Crushing",
+																"Cutting",
+																"Impaling",
+																"Piercing",
+																"Toxic",
+																"Metal",
+																"Stone",
+																"Water",
+																"Wood",
+																"Flesh",
+																"Acid",
+																"Cold",
+																"Electricity",
+																"Heat & Fire",
+																"Magical Energy",
+																"Silver or Wolfsbane"
+															],
+															"free_form": true,
+															"not_blank": true
+														}
+													},
+													"cost_adj": "-10%",
+													"features": [
+														{
+															"type": "title_note",
+															"text": "Bane, @Bane@"
+														}
+													],
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mJj9fs1k6HV_eqRIt",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mKFXBIZdlnqy30umW"
+													},
+													"name": "Occasional",
+													"reference": "H14,B46",
+													"local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+													"nameables": {
+														"Bane": {
+															"label": "Bane",
+															"tooltip": "The attack or material your DR doesn't protect against.",
+															"options": [
+																"Steel",
+																"Lead",
+																"Particle Beams",
+																"Lasers",
+																"Disintegrators",
+																"Shaped Charges",
+																"Magical Electricity",
+																"Piercing Metal"
+															],
+															"free_form": true,
+															"not_blank": true
+														}
+													},
+													"cost_adj": "-5%",
+													"features": [
+														{
+															"type": "title_note",
+															"text": "Bane, @Bane@"
+														}
+													],
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mq_C69glVa__-f695",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "m82EYyrIt9oPcHoUi"
+													},
+													"name": "Rare",
+													"reference": "H14,B46",
+													"local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.; only worth a quirk",
+													"nameables": {
+														"Bane": {
+															"label": "Bane",
+															"tooltip": "The attack or material your DR doesn't protect against.",
+															"options": [
+																"Charged Particle Beams",
+																"Dragon's Fire",
+																"Piercing Lead",
+																"Ultraviolet Lasers",
+																"Silver",
+																"Blessed Weapons",
+																"Wolfsbane"
+															],
+															"free_form": true,
+															"not_blank": true
+														}
+													},
+													"cost_adj": "-1",
+													"features": [
+														{
+															"type": "title_note",
+															"text": "Bane, @Bane@"
+														}
+													],
+													"hide_notes": true,
+													"disabled": true
+												}
+											]
+										},
+										{
+											"id": "mCvNKCuHVzsoYiLUN",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mh0D3QvmBdTb2Fj35"
+											},
+											"name": "Can't wear armor",
+											"reference": "B47",
+											"cost_adj": "-40%",
+											"disabled": true
+										},
+										{
+											"id": "mfgoxNUacE-JsrhH8",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mJOqQDNVieB3BqNZq"
+											},
+											"name": "Directional",
+											"reference": "B47",
+											"local_notes": "Front",
+											"cost_adj": "-20%",
+											"disabled": true
+										},
+										{
+											"id": "mtBBK4ZdqGyelVpeZ",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mJI6krqiiAhykZkqD"
+											},
+											"name": "Directional",
+											"reference": "B47",
+											"local_notes": "@Direction: Back, Right, Left, Top or Underside@",
+											"cost_adj": "-40%",
+											"disabled": true
+										},
+										{
+											"id": "m1GWFvvmSnNTE6DbW",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mdXLyaSji8XL7ogcm"
+											},
+											"name": "Flexible",
+											"reference": "B47",
+											"cost_adj": "-20%",
+											"disabled": true
+										},
+										{
+											"id": "MxcSeQ-e5IkFPhhgu",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "M8CPPzMyBRQQc7zy5"
+											},
+											"name": "Limited",
+											"reference": "B46",
+											"choice": {
+												"type": "count",
+												"qualifier": {
+													"compare": "at_most",
+													"qualifier": 1
+												}
+											},
+											"children": [
+												{
+													"id": "mwnHzsp5TWYmQJic3",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mHX9jNBEFXDMx9Udj"
+													},
+													"name": "Very Common",
+													"reference": "B46",
+													"local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+													"nameables": {
+														"Attack Form": {
+															"label": "Attack Form",
+															"tooltip": "The attack form your DR protects against.",
+															"options": [
+																"Ranged Attacks",
+																"Melee Attacks",
+																"Physical Attacks",
+																"Energy Attacks",
+																"Chi",
+																"Magic",
+																"Psionics"
+															],
+															"free_form": true,
+															"not_blank": true
+														}
+													},
+													"cost_adj": "-20%",
+													"features": [
+														{
+															"type": "title_note",
+															"text": "Limited, @Attack Form@"
+														}
+													],
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mVKPOvOx6nf8jEcqy",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mydbXeU0Gp6_5IXwP"
+													},
+													"name": "Common",
+													"reference": "B46",
+													"local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+													"nameables": {
+														"Attack Form": {
+															"label": "Attack Form",
+															"tooltip": "The attack form your DR protects against.",
+															"options": [
+																"Burning",
+																"Corrosion",
+																"Crushing",
+																"Cutting",
+																"Impaling",
+																"Piercing",
+																"Toxic",
+																"Metal",
+																"Stone",
+																"Water",
+																"Wood",
+																"Flesh",
+																"Acid",
+																"Cold",
+																"Electricity",
+																"Heat & Fire",
+																"Magical Energy"
+															],
+															"free_form": true,
+															"not_blank": true
+														}
+													},
+													"cost_adj": "-40%",
+													"features": [
+														{
+															"type": "title_note",
+															"text": "Limited, @Attack Form@"
+														}
+													],
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mYis6F76r3ExJVrWB",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mEhEeAZtQ31RY7uEQ"
+													},
+													"name": "Occasional",
+													"reference": "B46",
+													"local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+													"nameables": {
+														"Attack Form": {
+															"label": "Attack Form",
+															"tooltip": "The attack form your DR protects against.",
+															"options": [
+																"Steel",
+																"Lead",
+																"Particle Beams",
+																"Lasers",
+																"Disintegrators",
+																"Shaped Charges",
+																"Magical Electricity",
+																"Piercing Metal"
+															],
+															"free_form": true,
+															"not_blank": true
+														}
+													},
+													"cost_adj": "-60%",
+													"features": [
+														{
+															"type": "title_note",
+															"text": "Limited, @Attack Form@"
+														}
+													],
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mk4AUOhRVwjkmCJYu",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mjfZ7ao6KmZfLqHZL"
+													},
+													"name": "Rare",
+													"reference": "B46",
+													"local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.",
+													"nameables": {
+														"Attack Form": {
+															"label": "Attack Form",
+															"tooltip": "The attack form your DR protects against.",
+															"options": [
+																"Charged Particle Beams",
+																"Dragon's Fire",
+																"Piercing Lead",
+																"Ultraviolet Lasers",
+																"Silver",
+																"Blessed Weapons"
+															],
+															"free_form": true,
+															"not_blank": true
+														}
+													},
+													"cost_adj": "-80%",
+													"features": [
+														{
+															"type": "title_note",
+															"text": "Limited, @Attack Form@"
+														}
+													],
+													"hide_notes": true,
+													"disabled": true
+												}
+											]
+										},
+										{
+											"id": "mmrVsAtgezeq2yDBv",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mWmUeD6W1op93mlr8"
+											},
+											"name": "Partial (@Location, 1 level per -1 Per Hit Modifier, Torso is -10% thus level 1@)",
+											"reference": "B47",
+											"cost_adj": "-10%",
+											"disabled": true
+										},
+										{
+											"id": "mSsiXAi8nNVVgJmdC",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mv-FSylFn8Naju4GK"
+											},
+											"name": "Semi-Ablative",
+											"reference": "B47",
+											"cost_adj": "-20%",
+											"disabled": true
+										},
+										{
+											"id": "mgvSPizXY23VS1vuo",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mP4bVdigxz3GIkAfk"
+											},
+											"name": "Tough Skin",
+											"reference": "B47",
+											"local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+											"cost_adj": "-40%"
+										}
+									]
+								},
+								{
+									"id": "mBlohAogjRBQyX23V",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Power Ups/Power Ups 4 Enhancements Enhancement Modifiers.adm",
+										"id": "mpgXdAagogt4zVPtE"
+									},
+									"name": "Switchable",
+									"reference": "PU4:17",
+									"cost_adj": "10%"
+								}
+							],
+							"points_per_level": 5,
+							"features": [
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"all"
+									],
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"eye"
+									],
+									"amount": -1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 3,
+							"calc": {
+								"points": 10,
+								"level": 3,
+								"current_level": 3
+							}
+						},
+						{
+							"id": "tdM7vb9ttkzaUAYTm",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tpnv8EEpAS6Er2pwK"
+							},
+							"name": "Magery",
+							"reference": "B66",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "mw5tW_0OjmmnZnSJ6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mtwqU3fcOaem8bFIH"
+									},
+									"name": "Dance",
+									"cost_adj": "-40%",
+									"affects": "levels_only"
+								},
+								{
+									"id": "m-lWnCJ3TMw47Z1y4",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mG_rA5DrXWcLN8dZF"
+									},
+									"name": "Dark-Aspected",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "moaG9SQnsP9tZWiUu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "meoXcTrcKPP1HMolT"
+									},
+									"name": "Day-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mZjijq04R8bvvTLbK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJoCDS10Dkj6fKZT-"
+									},
+									"name": "Musical",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m_-a-VJBDVpUWk29D",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwfZ4hw25U-iVWCdM"
+									},
+									"name": "Night-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mKFkG-x7QnxuChum8",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mN8R9OfbWfzCzuG3Z"
+									},
+									"name": "One College",
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mQB5SPRgFuLo6DP2s",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPWIeUq0LCgtchmGn"
+									},
+									"name": "Solitary",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m5fc3I7sFeshoeC6M",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9blqDrTqxaidYCW2"
+									},
+									"name": "Song",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "thaumatology"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"calc": {
+								"points": 5,
+								"level": 0,
+								"current_level": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 25
+					}
+				},
+				{
+					"id": "TNpQtfEhjpg4hE6mV",
+					"name": "Attributes",
+					"container_type": "attributes",
+					"children": [
+						{
+							"id": "tT23zsonbjDNB0zLm",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tGWOSEE6SmBHACE6Y"
+							},
+							"name": "Increased Dexterity",
+							"reference": "B15",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Physical"
+							],
+							"modifiers": [
+								{
+									"id": "mzqCVThp26IEFMFXU",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mGNK9-KVdILSggamo"
+									},
+									"name": "No Fine Manipulators",
+									"cost_adj": "-40%",
+									"disabled": true
+								}
+							],
+							"points_per_level": 20,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "dx",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 20,
+								"level": 1,
+								"current_level": 1
+							}
+						},
+						{
+							"id": "tAW2Qc3ogl2M_iEA-",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Errebos Traits.adq",
+								"id": "tZZP5e6kA82V0GfPS"
+							},
+							"name": "Increased Potential",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Metaphysical"
+							],
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "pt",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 3,
+							"calc": {
+								"points": 30,
+								"level": 3,
+								"current_level": 3
+							}
+						}
+					],
+					"calc": {
+						"points": 50
+					}
+				},
+				{
+					"id": "ThP39_zK9n5ojyQA0",
+					"name": "Disadvantages",
+					"children": [
+						{
+							"id": "tpnRGi5vbRE8vH5q2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tgZ_USe8H3_wWhOHm"
+							},
+							"name": "Vulnerability",
+							"reference": "B161",
+							"tags": [
+								"Disadvantage",
+								"Exotic",
+								"Physical"
+							],
+							"replacements": {
+								"Attack Form": "Piercing Lead"
+							},
+							"modifiers": [
+								{
+									"id": "MJvmufcAVpxODey-n",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "MmwqWrfMAqRDdavTi"
+									},
+									"name": "Rarity",
+									"children": [
+										{
+											"id": "m0fzmauRIXNLUL-q3",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mfk6rSJWt4pIzdJ01"
+											},
+											"name": "Rare",
+											"reference": "B161,B46",
+											"local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.",
+											"nameables": {
+												"Attack Form": {
+													"label": "Attack Form",
+													"tooltip": "The attack form that does extra damage to you.",
+													"options": [
+														"Charged Particle Beams",
+														"Dragon's Fire",
+														"Piercing Lead",
+														"Ultraviolet Lasers",
+														"Silver",
+														"Blessed Weapons"
+													],
+													"free_form": true,
+													"not_blank": true
+												}
+											},
+											"cost_adj": "-5",
+											"hide_notes": true
+										},
+										{
+											"id": "m7EYScwqQ3_4j0xdg",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "macTZ6qZnx5YsgWhf"
+											},
+											"name": "Occasional",
+											"reference": "B161,B46",
+											"local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+											"nameables": {
+												"Attack Form": {
+													"label": "Attack Form",
+													"tooltip": "The attack form that does extra damage to you.",
+													"options": [
+														"Steel",
+														"Lead",
+														"Particle Beams",
+														"Lasers",
+														"Disintegrators",
+														"Shaped Charges",
+														"Magical Electricity",
+														"Piercing Metal"
+													],
+													"free_form": true,
+													"not_blank": true
+												}
+											},
+											"cost_adj": "-10",
+											"hide_notes": true,
+											"disabled": true
+										},
+										{
+											"id": "m2RR7oSpEPw2tCB4v",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mVQCV3j1Qd8i0iIic"
+											},
+											"name": "Common",
+											"reference": "B161,B46",
+											"local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+											"nameables": {
+												"Attack Form": {
+													"label": "Attack Form",
+													"tooltip": "The attack form that does extra damage to you.",
+													"options": [
+														"Burning",
+														"Corrosion",
+														"Crushing",
+														"Cutting",
+														"Impaling",
+														"Piercing",
+														"Toxic",
+														"Metal",
+														"Stone",
+														"Water",
+														"Wood",
+														"Flesh",
+														"Acid",
+														"Cold",
+														"Electricity",
+														"Heat & Fire",
+														"Magical Energy"
+													],
+													"free_form": true,
+													"not_blank": true
+												}
+											},
+											"cost_adj": "-15",
+											"hide_notes": true,
+											"disabled": true
+										},
+										{
+											"id": "m-yVF641dJejpNswH",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m0k_B7kxaUb7C7jQ_"
+											},
+											"name": "Very Common",
+											"reference": "B161,B46",
+											"local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+											"nameables": {
+												"Attack Form": {
+													"label": "Attack Form",
+													"tooltip": "The attack form that does extra damage to you.",
+													"options": [
+														"Ranged Attacks",
+														"Melee Attacks",
+														"Physical Attacks",
+														"Energy Attacks",
+														"Chi",
+														"Magic",
+														"Psionics"
+													],
+													"free_form": true,
+													"not_blank": true
+												}
+											},
+											"cost_adj": "-20",
+											"hide_notes": true,
+											"disabled": true
+										}
+									]
+								},
+								{
+									"id": "MHiHteZhRNKcy87K8",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "MamCAhXrCzdeu1OTV"
+									},
+									"name": "Wounding Multiplier",
+									"children": [
+										{
+											"id": "mdcG2mJZZeekyq_83",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mxpugsJd-GlgrAJXL"
+											},
+											"name": "x2",
+											"reference": "B161",
+											"cost_adj": "x2",
+											"show_in_title": true,
+											"disabled": true
+										},
+										{
+											"id": "m2l3yzGl5-MC3SmKd",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m64VC6Q-jCWRXz6m4"
+											},
+											"name": "x3",
+											"reference": "B161",
+											"cost_adj": "x3",
+											"show_in_title": true
+										},
+										{
+											"id": "mg0FkGfSfRGz5fq8k",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mKWWc-wDXwKFD4tb6"
+											},
+											"name": "x4",
+											"reference": "B161",
+											"cost_adj": "x4",
+											"show_in_title": true,
+											"disabled": true
+										}
+									]
+								},
+								{
+									"id": "mvN1Wx2YtA0J5qSPy",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZcBVnYnVWOlrg7X7"
+									},
+									"name": "Fatigue Only",
+									"reference": "B161",
+									"local_notes": "Extra FP loss instead of HP injury, from FP-draining attacks or mundane causes like hot weather",
+									"cost_adj": "-50%",
+									"hide_notes": true,
+									"disabled": true
+								}
+							],
+							"features": [
+								{
+									"type": "title_note",
+									"text": "@Attack Form@",
+									"before_built_in": true
+								}
+							],
+							"calc": {
+								"points": -15
+							}
+						},
+						{
+							"id": "ti_Qw3ck5XDPsu54k",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tu0KYjUBLw84B4gKc"
+							},
+							"name": "Trickster",
+							"reference": "B159",
+							"local_notes": "Make a self-control roll each day. If you fail, you must try to trick a dangerous subject: a skilled warrior, a dangerous monster, a whole group of reasonably competent opponents, etc. If you resist, you get a cumulative -1 per day to your self-control roll until you finally fail a roll!",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"cr": 12,
+							"base_points": -15,
+							"calc": {
+								"points": -15
+							}
+						}
+					],
+					"calc": {
+						"points": -30
+					}
+				},
+				{
+					"id": "T79jFkONDO4hosEVz",
+					"name": "Features",
+					"children": [
+						{
+							"id": "t34UB0NK4zxBMYpKL",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t9JmDbmYS-RXMN3vt"
+							},
+							"name": "Decreased Size Modifier",
+							"reference": "B19",
+							"tags": [
+								"Attribute",
+								"Disadvantage",
+								"Physical"
+							],
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "sm",
+									"amount": -1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 0,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TK_xl6fxB086aOT-I",
+					"name": "Languages and Culture",
+					"children": [
+						{
+							"id": "tAKWjGdAplI6hZXNW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "toXBQ8q4Nek5lsLPF"
+							},
+							"name": "Cultural Familiarity (@Native Culture@)",
+							"reference": "B23",
+							"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+							"tags": [
+								"Advantage",
+								"Mental"
+							],
+							"replacements": {
+								"Native Culture": "Tanuki"
+							},
+							"modifiers": [
+								{
+									"id": "mS0DsKg5YsrTLIr83",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m2NchOqhS7uI1eNRx"
+									},
+									"name": "Alien",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mwISp8OZTetuWJ22t",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgnNtq3ZgVTuwYN_S"
+									},
+									"name": "Native",
+									"cost_adj": "-1"
+								}
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tjdLu8O2VXufBqrbl",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tw1Ad0oSMw2ATM4X1"
+							},
+							"name": "Language: @Native Language@",
+							"reference": "B24",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										},
+										"level": {
+											"compare": "at_least"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Native Language": "Feyvan"
+							},
+							"modifiers": [
+								{
+									"id": "mJ3uuFcLGe7bXifzu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mV63Dck2I2wOKX_p7"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-6"
+								},
+								{
+									"id": "mHES8nsxOGks9oOpo",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mIBYOqhLaft504czt"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mj3pDTJdzZ0V6Lz7c",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mNZGhDJ2TwbycuhR5"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mI4ToI4H7tqpD8iyR",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3lmFOfj6clz8tTG-"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "m4tks37cjsP1HwxH5",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mKoqpVF_xjeufXg9Y"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								},
+								{
+									"id": "m6nQMr6WIl3KhgWFu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mRo0AcD8wxuNwUSBB"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "m6r7TzmZgGJmf6XgA",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfwoP1n10PvXvv3qE"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mJBS2-eg1vPiwYEZt",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "muhrighhZefzOnVbU"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "m5E-p48iuhPd5ZjFK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZfp6UZcSefbQ7dDS"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T7YL-agfO-TRvOMDZ",
+					"name": "Perks",
+					"children": [
+						{
+							"id": "ta514uP_kojZ7-EV-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tJT-1paS1sUzrU_1S"
+							},
+							"name": "Fur",
+							"reference": "PU2:10",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 1
+					}
+				},
+				{
+					"id": "ToIFvncStMpUqI7xg",
+					"name": "Quirks",
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 46
+			}
+		}
+	],
+	"body_type": {
+		"name": "Humanoid",
+		"roll": "3d",
+		"locations": [
+			{
+				"id": "eye",
+				"choice_name": "Eyes",
+				"table_name": "Eyes",
+				"hit_penalty": -9,
+				"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
+				"calc": {
+					"roll_range": "-"
+				}
+			},
+			{
+				"id": "skull",
+				"choice_name": "Skull",
+				"table_name": "Skull",
+				"slots": 2,
+				"hit_penalty": -7,
+				"dr_bonus": 2,
+				"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
+				"calc": {
+					"roll_range": "3-4"
+				}
+			},
+			{
+				"id": "face",
+				"choice_name": "Face",
+				"table_name": "Face",
+				"slots": 1,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
+				"calc": {
+					"roll_range": "5"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Right Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "6-7"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Right Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "8"
+				}
+			},
+			{
+				"id": "torso",
+				"choice_name": "Torso",
+				"table_name": "Torso",
+				"slots": 2,
+				"calc": {
+					"roll_range": "9-10"
+				}
+			},
+			{
+				"id": "groin",
+				"choice_name": "Groin",
+				"table_name": "Groin",
+				"slots": 1,
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
+				"calc": {
+					"roll_range": "11"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Left Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "12"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Left Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "13-14"
+				}
+			},
+			{
+				"id": "hand",
+				"choice_name": "Hand",
+				"table_name": "Hand",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
+				"calc": {
+					"roll_range": "15"
+				}
+			},
+			{
+				"id": "foot",
+				"choice_name": "Foot",
+				"table_name": "Foot",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "16"
+				}
+			},
+			{
+				"id": "neck",
+				"choice_name": "Neck",
+				"table_name": "Neck",
+				"slots": 2,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
+				"calc": {
+					"roll_range": "17-18"
+				}
+			},
+			{
+				"id": "vitals",
+				"choice_name": "Vitals",
+				"table_name": "Vitals",
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
+				"calc": {
+					"roll_range": "-"
+				}
+			}
+		]
+	}
+}
