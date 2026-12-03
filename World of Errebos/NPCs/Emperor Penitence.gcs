@@ -1,0 +1,7632 @@
+{
+	"file_type": "character",
+	"version": 5,
+	"id": "ADTJwfPpImGcINQa1",
+	"total_points": 661,
+	"points_record": [
+		{
+			"when": "2026-11-01T14:09:31-06:00",
+			"points": 661,
+			"reason": "Change me please."
+		}
+	],
+	"profile": {
+		"name": "Emperor Penitence III",
+		"eyes": "Brown",
+		"hair": "Bald",
+		"skin": "Brown",
+		"handedness": "Right",
+		"tech_level": "5"
+	},
+	"settings": {
+		"page": {
+			"paper_size": "letter",
+			"orientation": "portrait",
+			"top_margin": "0.25 in",
+			"left_margin": "0.25 in",
+			"bottom_margin": "0.25 in",
+			"right_margin": "0.25 in"
+		},
+		"layout": {
+			"root": {
+				"type": "column",
+				"weight": 1,
+				"children": [
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "portrait",
+								"weight": 1,
+								"square": true
+							},
+							{
+								"type": "column",
+								"weight": 4.3,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "block",
+												"key": "identity",
+												"weight": 1.6
+											},
+											{
+												"type": "block",
+												"key": "miscellaneous",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "description",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "points",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "column",
+								"weight": 1.6,
+								"children": [
+									{
+										"type": "block",
+										"key": "primary_attributes",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "secondary_attributes",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "column",
+								"weight": 1.3833,
+								"children": [
+									{
+										"type": "block",
+										"key": "point_pools",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "damage",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "column",
+								"weight": 1.3833,
+								"children": [
+									{
+										"type": "block",
+										"key": "encumbrance",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "lifting",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "body",
+								"weight": 1.25
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "reactions",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "conditional_modifiers",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "melee",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "ranged",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "traits",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "skills",
+								"weight": 0.875
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "spells",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "other_equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "notes",
+						"weight": 1
+					}
+				]
+			}
+		},
+		"attributes": [
+			{
+				"id": "physical",
+				"type": "primary_separator",
+				"name": "Physical Attributes"
+			},
+			{
+				"id": "st",
+				"type": "integer",
+				"name": "ST",
+				"full_name": "Strength",
+				"base": "10",
+				"cost_per_point": 10,
+				"cost_adj_percent_per_sm": 10
+			},
+			{
+				"id": "dx",
+				"type": "integer",
+				"name": "DX",
+				"full_name": "Dexterity",
+				"base": "10",
+				"cost_per_point": 20
+			},
+			{
+				"id": "ht",
+				"type": "integer",
+				"name": "HT",
+				"full_name": "Health",
+				"base": "10",
+				"cost_per_point": 10
+			},
+			{
+				"id": "mental",
+				"type": "primary_separator",
+				"name": "Mental Attributes"
+			},
+			{
+				"id": "iq",
+				"type": "integer",
+				"name": "IQ",
+				"full_name": "Intelligence",
+				"base": "10",
+				"cost_per_point": 20
+			},
+			{
+				"id": "will",
+				"type": "integer",
+				"name": "Will",
+				"full_name": "Willpower",
+				"base": "10",
+				"cost_per_point": 5
+			},
+			{
+				"id": "per",
+				"type": "integer",
+				"name": "Per",
+				"full_name": "Perception",
+				"base": "10",
+				"cost_per_point": 5
+			},
+			{
+				"id": "magic",
+				"type": "primary_separator",
+				"name": "Magical Attributes"
+			},
+			{
+				"id": "pt",
+				"type": "integer",
+				"name": "PT",
+				"full_name": "Potential",
+				"base": "10",
+				"cost_per_point": 10
+			},
+			{
+				"id": "fright_check",
+				"type": "integer",
+				"name": "Fright Check",
+				"base": "$will",
+				"cost_per_point": 2
+			},
+			{
+				"id": "vision",
+				"type": "integer",
+				"name": "Vision",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "hearing",
+				"type": "integer",
+				"name": "Hearing",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "taste_smell",
+				"type": "integer",
+				"name": "Taste & Smell",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "touch",
+				"type": "integer",
+				"name": "Touch",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "basic_speed",
+				"type": "decimal",
+				"name": "Basic Speed",
+				"base": "($dx + $ht) / 4",
+				"cost_per_point": 20
+			},
+			{
+				"id": "basic_move",
+				"type": "integer",
+				"name": "Basic Move",
+				"base": "Math.floor($basic_speed)",
+				"cost_per_point": 5
+			},
+			{
+				"id": "hp",
+				"type": "pool",
+				"name": "HP",
+				"full_name": "Hit Points",
+				"base": "$st",
+				"cost_per_point": 2,
+				"cost_adj_percent_per_sm": 10,
+				"thresholds": [
+					{
+						"id": "lColvMefys_DKMjEw",
+						"state": "Dead",
+						"value": "Math.round(-$hp * 5)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lGqG2a2jFytzWUA3t",
+						"state": "Dying #4",
+						"value": "Math.round(-$hp * 4)",
+						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lp4zHzrgLe0JCnhZU",
+						"state": "Dying #3",
+						"value": "Math.round(-$hp * 3)",
+						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "ludm9besyGJG0ZEbh",
+						"state": "Dying #2",
+						"value": "Math.round(-$hp * 2)",
+						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lPd8woi3QWXaPAfaS",
+						"state": "Dying #1",
+						"value": "-$hp",
+						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lj_DB9MOOo72FJt47",
+						"state": "Collapse",
+						"value": "0",
+						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lsjqiWGnAMVYJKSNe",
+						"state": "Reeling",
+						"value": "Math.ceil($hp / 3) - 1",
+						"explanation": "Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lCnA--UcXHlmiHzX2",
+						"state": "Wounded",
+						"value": "$hp - 1"
+					},
+					{
+						"id": "lf9yWr40jgDEGJdCV",
+						"state": "Healthy",
+						"value": "$hp"
+					}
+				]
+			},
+			{
+				"id": "fp",
+				"type": "pool",
+				"name": "FP",
+				"full_name": "Fatigue Points",
+				"base": "$ht",
+				"cost_per_point": 3,
+				"thresholds": [
+					{
+						"id": "lXOVj1qeWMKx2hQNj",
+						"state": "Unconscious",
+						"value": "-$fp",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge",
+							"halve_st"
+						]
+					},
+					{
+						"id": "l0C8b4ZksDMtVf9FU",
+						"state": "Collapse",
+						"value": "0",
+						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge",
+							"halve_st"
+						]
+					},
+					{
+						"id": "lN6aer0nbwYBb4QcY",
+						"state": "Tired",
+						"value": "Math.ceil($fp / 3) - 1",
+						"explanation": "Move, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge",
+							"halve_st"
+						]
+					},
+					{
+						"id": "lOmcPSE3TTXnMu0MP",
+						"state": "Tiring",
+						"value": "$fp - 1"
+					},
+					{
+						"id": "l-G83YvpQzv42Y8Kj",
+						"state": "Rested",
+						"value": "$fp"
+					}
+				]
+			},
+			{
+				"id": "mp",
+				"type": "pool",
+				"name": "MP",
+				"full_name": "Mana Points",
+				"base": "$pt",
+				"cost_per_point": 3,
+				"thresholds": [
+					{
+						"id": "lWCG7p4eDFCYKA2S7",
+						"state": "Burnt Out",
+						"value": "0"
+					},
+					{
+						"id": "lSzfoejwKjgRxWus_",
+						"state": "Drained",
+						"value": "Math.ceil($mp / 3) - 1"
+					},
+					{
+						"id": "lm7fr_TFRJvh2VfSi",
+						"state": "Unfocused",
+						"value": "$mp - 1"
+					},
+					{
+						"id": "lnQ2kfoNpumj2IWm5",
+						"state": "Focused",
+						"value": "$mp"
+					}
+				]
+			}
+		],
+		"body_type": {
+			"name": "Humanoid",
+			"roll": "3d",
+			"locations": [
+				{
+					"id": "eye",
+					"choice_name": "Eyes",
+					"table_name": "Eyes",
+					"hit_penalty": -9,
+					"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
+					"calc": {
+						"roll_range": "-",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "skull",
+					"choice_name": "Skull",
+					"table_name": "Skull",
+					"slots": 2,
+					"hit_penalty": -7,
+					"dr_bonus": 2,
+					"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
+					"calc": {
+						"roll_range": "3-4",
+						"dr": {
+							"all": 2
+						}
+					}
+				},
+				{
+					"id": "face",
+					"choice_name": "Face",
+					"table_name": "Face",
+					"slots": 1,
+					"hit_penalty": -5,
+					"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
+					"calc": {
+						"roll_range": "5",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "leg",
+					"choice_name": "Leg",
+					"table_name": "Right Leg",
+					"slots": 2,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+					"calc": {
+						"roll_range": "6-7",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "arm",
+					"choice_name": "Arm",
+					"table_name": "Right Arm",
+					"slots": 1,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+					"calc": {
+						"roll_range": "8",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "torso",
+					"choice_name": "Torso",
+					"table_name": "Torso",
+					"slots": 2,
+					"calc": {
+						"roll_range": "9-10",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "groin",
+					"choice_name": "Groin",
+					"table_name": "Groin",
+					"slots": 1,
+					"hit_penalty": -3,
+					"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
+					"calc": {
+						"roll_range": "11",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "arm",
+					"choice_name": "Arm",
+					"table_name": "Left Arm",
+					"slots": 1,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+					"calc": {
+						"roll_range": "12",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "leg",
+					"choice_name": "Leg",
+					"table_name": "Left Leg",
+					"slots": 2,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+					"calc": {
+						"roll_range": "13-14",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "hand",
+					"choice_name": "Hand",
+					"table_name": "Hand",
+					"slots": 1,
+					"hit_penalty": -4,
+					"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
+					"calc": {
+						"roll_range": "15",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "foot",
+					"choice_name": "Foot",
+					"table_name": "Foot",
+					"slots": 1,
+					"hit_penalty": -4,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
+					"calc": {
+						"roll_range": "16",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "neck",
+					"choice_name": "Neck",
+					"table_name": "Neck",
+					"slots": 2,
+					"hit_penalty": -5,
+					"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
+					"calc": {
+						"roll_range": "17-18",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "vitals",
+					"choice_name": "Vitals",
+					"table_name": "Vitals",
+					"hit_penalty": -3,
+					"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
+					"calc": {
+						"roll_range": "-",
+						"dr": {
+							"all": 0
+						}
+					}
+				}
+			]
+		},
+		"damage_progression": "knowing_your_own_strength",
+		"default_length_units": "ft_in",
+		"default_weight_units": "lb",
+		"user_description_display": "tooltip",
+		"modifiers_display": "inline",
+		"notes_display": "inline",
+		"skill_level_adj_display": "inline_and_tooltip",
+		"use_multiplicative_modifiers": true,
+		"use_modifying_dice_plus_adds": true,
+		"show_trait_modifier_adj": true,
+		"show_spell_adj": true,
+		"hide_source_mismatch": true,
+		"hide_lc_column": true,
+		"show_lifting_st_damage": true,
+		"show_iq_based_damage": true,
+		"buy_percent": 100,
+		"sell_percent": 50,
+		"skill_level_caps": [
+			{
+				"target": "skills",
+				"cap": {
+					"type": "group",
+					"highest": true,
+					"children": [
+						{
+							"type": "fixed",
+							"level": 18
+						}
+					]
+				}
+			},
+			{
+				"target": "spells",
+				"cap": {
+					"type": "group",
+					"children": [
+						{
+							"type": "attribute",
+							"attribute": "pt",
+							"modifier": 4
+						}
+					]
+				}
+			},
+			{
+				"target": "skills",
+				"name": {
+					"compare": "is",
+					"qualifier": "Two-Handed Sword"
+				},
+				"cap": {
+					"type": "group",
+					"children": [
+						{
+							"type": "fixed",
+							"level": 21
+						}
+					]
+				}
+			}
+		]
+	},
+	"attributes": [
+		{
+			"attr_id": "physical",
+			"adj": 0
+		},
+		{
+			"attr_id": "st",
+			"adj": 0,
+			"calc": {
+				"value": 16,
+				"current": 16,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "dx",
+			"adj": 0,
+			"calc": {
+				"value": 12,
+				"current": 12,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "ht",
+			"adj": 0,
+			"calc": {
+				"value": 8,
+				"current": 8,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "mental",
+			"adj": 0
+		},
+		{
+			"attr_id": "iq",
+			"adj": 0,
+			"calc": {
+				"value": 14,
+				"current": 14,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "will",
+			"adj": 0,
+			"calc": {
+				"value": 16,
+				"current": 16,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "per",
+			"adj": 0,
+			"calc": {
+				"value": 12,
+				"current": 12,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "magic",
+			"adj": 0
+		},
+		{
+			"attr_id": "pt",
+			"adj": 0,
+			"calc": {
+				"value": 16,
+				"current": 16,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "fright_check",
+			"adj": 0,
+			"calc": {
+				"value": 18,
+				"current": 18,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "vision",
+			"adj": 0,
+			"calc": {
+				"value": 12,
+				"current": 12,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "hearing",
+			"adj": 0,
+			"calc": {
+				"value": 12,
+				"current": 12,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "taste_smell",
+			"adj": 0,
+			"calc": {
+				"value": 12,
+				"current": 12,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "touch",
+			"adj": 0,
+			"calc": {
+				"value": 12,
+				"current": 12,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "basic_speed",
+			"adj": 0,
+			"calc": {
+				"value": 5,
+				"current": 5,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "basic_move",
+			"adj": 0,
+			"calc": {
+				"value": 5,
+				"current": 5,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "hp",
+			"adj": 0,
+			"calc": {
+				"value": 21,
+				"current": 21,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "fp",
+			"adj": 0,
+			"calc": {
+				"value": 8,
+				"current": 8,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "mp",
+			"adj": 0,
+			"calc": {
+				"value": 21,
+				"current": 21,
+				"points": 0
+			}
+		}
+	],
+	"traits": [
+		{
+			"id": "tDm1kQtKoO0MiS6zk",
+			"name": "Natural Attacks",
+			"reference": "B271",
+			"weapons": [
+				{
+					"id": "wxbNSLSrZywhQ5pLi",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "-1"
+					},
+					"usage": "Bite",
+					"reach": "C",
+					"defaults": [
+						{
+							"type": "dx"
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
+						}
+					],
+					"calc": {
+						"level": 13,
+						"damage": "2d-1 cr"
+					}
+				},
+				{
+					"id": "ww_dwANRTK6arIb9Y",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "-1"
+					},
+					"usage": "Punch",
+					"reach": "C",
+					"parry": "0",
+					"defaults": [
+						{
+							"type": "dx"
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
+						}
+					],
+					"calc": {
+						"level": 13,
+						"damage": "2d-1 cr",
+						"parry": "10"
+					}
+				},
+				{
+					"id": "wqIJ9a5Otm1FX3SzX",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr"
+					},
+					"usage": "Kick",
+					"reach": "C,1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Kicking"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							},
+							"modifier": -2
+						}
+					],
+					"calc": {
+						"level": 11,
+						"damage": "2d cr"
+					}
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "Tb9NUHoHO13pai3O4",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Meta-Traits/Spirit.gct",
+				"id": "TyZQK4IG5lK56xmHF"
+			},
+			"name": "Meta-Trait: Spirit",
+			"reference": "B263",
+			"container_type": "meta_trait",
+			"children": [
+				{
+					"id": "t-wbRoR1evFU4lxV4",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Meta-Traits/Spirit.gct",
+						"id": "t1nCyY9VKuneS64gK"
+					},
+					"name": "Doesn't Breathe",
+					"reference": "B49",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mRX9ATFAgVbPm2a6r",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mZH3KXaOlh63r8p44"
+							},
+							"name": "Gills",
+							"reference": "B49",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "mP-34LCetDKK20Hbt",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mvqbseOvMhaUadnEL"
+							},
+							"name": "Gills",
+							"reference": "B49",
+							"local_notes": "Suffocates in air",
+							"cost_adj": "-20",
+							"disabled": true
+						},
+						{
+							"id": "mdxLnAZzvtLZfdz4V",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mM83Hyc1XHYcRh6iy"
+							},
+							"name": "Oxygen Absorption",
+							"reference": "B49",
+							"cost_adj": "-25%",
+							"disabled": true
+						},
+						{
+							"id": "mCz5hHlCQ5eiY9iYI",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mFxiSWjvt7qIeANgB"
+							},
+							"name": "Oxygen Storage",
+							"reference": "B49",
+							"local_notes": "Can hold breath 25 times as long as normal",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "mzd_ZXqTz78WTL_I3",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mTME8lORoOMhgEY5m"
+							},
+							"name": "Oxygen Storage",
+							"reference": "B49",
+							"local_notes": "Can hold breath 50 times as long as normal",
+							"cost_adj": "-40%",
+							"disabled": true
+						},
+						{
+							"id": "mD_XVXSxdKjikIfMG",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "m5e-FElIcWSNhDVM1"
+							},
+							"name": "Oxygen Storage",
+							"reference": "B49",
+							"local_notes": "Can hold breath 100 times as long as normal",
+							"cost_adj": "-30%",
+							"disabled": true
+						},
+						{
+							"id": "mGo_Fje50VY3pYU9F",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mufdOQdI2_3zOJEw5"
+							},
+							"name": "Oxygen Storage",
+							"reference": "B49",
+							"local_notes": "Can hold breath 200 times as long as normal",
+							"cost_adj": "-20%",
+							"disabled": true
+						},
+						{
+							"id": "mpEv6T-xnKNVAcge1",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mghFxlSA6LkmrEGnH"
+							},
+							"name": "Oxygen Storage",
+							"reference": "B49",
+							"local_notes": "Can hold breath 300 times as long as normal",
+							"cost_adj": "-10%",
+							"disabled": true
+						},
+						{
+							"id": "mycg__BmUBXr5h4iY",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mdKqaOl8L_RbTKL_3"
+							},
+							"name": "Oxygen Combustion",
+							"reference": "B49",
+							"cost_adj": "-50%",
+							"disabled": true
+						}
+					],
+					"base_points": 20,
+					"calc": {
+						"points": 20
+					}
+				},
+				{
+					"id": "tTISWpmDLItXoPSzv",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Meta-Traits/Spirit.gct",
+						"id": "tUPBT_olK0NzxouQj"
+					},
+					"name": "Doesn't Eat or Drink",
+					"reference": "B50",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"base_points": 10,
+					"calc": {
+						"points": 10
+					}
+				},
+				{
+					"id": "tJ8Pwkm72c3JuXnNq",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Meta-Traits/Spirit.gct",
+						"id": "t6epy7YqXpj64XmlB"
+					},
+					"name": "Doesn't Sleep",
+					"reference": "B50",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"base_points": 20,
+					"calc": {
+						"points": 20
+					}
+				},
+				{
+					"id": "twpDLN4tJI4d08KnQ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Meta-Traits/Spirit.gct",
+						"id": "tjh9MfBH1V4j8FeXU"
+					},
+					"name": "Insubstantiality",
+					"reference": "B62",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Mental",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mLgK8FdlDncMDBBlz",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "myz3YssLc_mcTL6tK"
+							},
+							"name": "Affect Substantial",
+							"reference": "B63",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "mRjDJayKxi5tRn7uO",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mttWZnTR987m-drLI"
+							},
+							"name": "Can Carry Objects",
+							"reference": "B63",
+							"local_notes": "Up to No Encumbrance",
+							"cost_adj": "10%",
+							"disabled": true
+						},
+						{
+							"id": "mVJ3bk4QG8BKj0VGE",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mXyoF2ZLhdL6Ss1Tb"
+							},
+							"name": "Can Carry Objects",
+							"reference": "B63",
+							"local_notes": "Up to Light Encumbrance",
+							"cost_adj": "20%",
+							"disabled": true
+						},
+						{
+							"id": "mUHS03_C4DK7eLA4Q",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "m0xAONql13fQEkoF-"
+							},
+							"name": "Can Carry Objects",
+							"reference": "B63",
+							"local_notes": "Up to Medium Encumbrance",
+							"cost_adj": "50%",
+							"disabled": true
+						},
+						{
+							"id": "mYVO865l6yF8XHmiI",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mMVQi0nk8YE4ki6Mq"
+							},
+							"name": "Can Carry Objects",
+							"reference": "B63",
+							"local_notes": "Up to Heavy Encumbrance",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "mopcg8AA3kjrZON3z",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "m9__iP5qwJAAZIUgc"
+							},
+							"name": "Partial Change",
+							"reference": "B63",
+							"cost_adj": "20%",
+							"disabled": true
+						},
+						{
+							"id": "myIT7C1wwgb14HSST",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mPTmxWYwxrhy22UFq"
+							},
+							"name": "Partial Change",
+							"reference": "B63",
+							"local_notes": "Can turn an item you are carrying substantial without dropping it",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "mhQ_zhwEblsB6e5gh",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mckDDhiddXuLziCti"
+							},
+							"name": "Always On",
+							"reference": "B63",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "mntad6TgfsZrcWDCj",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "m48dJaEjaO7GXxwS5"
+							},
+							"name": "Usually On",
+							"reference": "B63",
+							"local_notes": "Materialization costs 1 FP per second",
+							"cost_adj": "-40%",
+							"disabled": true
+						},
+						{
+							"id": "moZKTHCoR5hweFAjo",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mNlBU2jbFd9vLGp-D"
+							},
+							"name": "No Vertical Move",
+							"reference": "P56",
+							"cost_adj": "-10%",
+							"disabled": true
+						},
+						{
+							"id": "mEXfJWhjIidJs1GXq",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mO_l9j6tNBTiMNPrI"
+							},
+							"name": "Noisy",
+							"reference": "P56",
+							"cost_adj": "-5%",
+							"disabled": true
+						},
+						{
+							"id": "m6DPh9gRaLk32_R0u",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mFXD3Mw076NFmCKY1"
+							},
+							"name": "Projection",
+							"reference": "P56",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "mA1wi25KZiHiHwEFZ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mUnhzu5Nkd-lXOAVJ"
+							},
+							"name": "Reversion",
+							"reference": "H16",
+							"cost_adj": "60%",
+							"disabled": true
+						},
+						{
+							"id": "miIOallvhS4PcYzCX",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mAiBv6Bwyoyp_gaPM"
+							},
+							"name": "Touch",
+							"reference": "H16",
+							"local_notes": "Always On",
+							"disabled": true
+						},
+						{
+							"id": "mbXzsWuqYlPRTle60",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mPihIIZ5uX6vnIXen"
+							},
+							"name": "Touch",
+							"reference": "H16",
+							"local_notes": "Switchable",
+							"cost_adj": "5%",
+							"disabled": true
+						},
+						{
+							"id": "mEoAFe9qz55W5ntwr",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mnxF8G6KD4rPSXFGa"
+							},
+							"name": "Difficult Materialization",
+							"reference": "H16",
+							"local_notes": "Mutually exclusive with Usually On.",
+							"cost_adj": "-20%",
+							"disabled": true
+						},
+						{
+							"id": "mK6BHvnnCNRWptYMl",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mTWXlGdjTDud1Zv4t"
+							},
+							"name": "Ectoplasmic Materialization",
+							"reference": "H16",
+							"cost_adj": "-35%",
+							"disabled": true
+						},
+						{
+							"id": "mPgYzovIsOzQD9nbk",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mA8X3TavO6CHSkz3I"
+							},
+							"name": "Ghost Air",
+							"reference": "PSI14",
+							"cost_adj": "10%",
+							"disabled": true
+						},
+						{
+							"id": "mlvNkFnQOJI3FzQvu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mRE-KbsoS4sxfWx00"
+							},
+							"name": "Substantial Communication",
+							"reference": "PSI14",
+							"cost_adj": "40%",
+							"disabled": true
+						}
+					],
+					"base_points": 80,
+					"calc": {
+						"points": 80
+					}
+				},
+				{
+					"id": "ttIcTrzGZyAjHNFHM",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Meta-Traits/Spirit.gct",
+						"id": "tOJ3cwzepB-pwd-hd"
+					},
+					"name": "Invisibility",
+					"reference": "B63",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Mental",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mXWvOlA_tuAqvL7Aa",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mmPLXCQFBtz8ijNQB"
+							},
+							"name": "Affects Machines",
+							"reference": "B63",
+							"cost_adj": "50%",
+							"disabled": true
+						},
+						{
+							"id": "mtXXvixlhfwjKgVWC",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mV8ZubulDrO4IIxBJ"
+							},
+							"name": "Can Carry Objects",
+							"reference": "B63",
+							"local_notes": "Up to No Encumbrance",
+							"cost_adj": "10%",
+							"disabled": true
+						},
+						{
+							"id": "mSWX6K9u1bf2TwWHC",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "m5VthdzovWZjaoDZy"
+							},
+							"name": "Can Carry Objects",
+							"reference": "B63",
+							"local_notes": "Up to Light Encumbrance",
+							"cost_adj": "20%",
+							"disabled": true
+						},
+						{
+							"id": "mCOdxHv71iaSR_cUj",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "m1Qxt_qtN5-ON87VL"
+							},
+							"name": "Can Carry Objects",
+							"reference": "B63",
+							"local_notes": "Up to Medium Encumbrance",
+							"cost_adj": "50%",
+							"disabled": true
+						},
+						{
+							"id": "mw9a7cilBzsSZrD_0",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mN4tkeJEW3WUlarez"
+							},
+							"name": "Can Carry Objects",
+							"reference": "B63",
+							"local_notes": "Up to Heavy Encumbrance",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "mw08VesGVd5S4VOc8",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mPan93lTRazHkGPRD"
+							},
+							"name": "Extended",
+							"reference": "B63",
+							"local_notes": "@Type@",
+							"cost_adj": "20%",
+							"disabled": true
+						},
+						{
+							"id": "mOQPLdgMiOSCW-5OD",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mxFEbXzDSyGvUdf39"
+							},
+							"name": "Switchable",
+							"reference": "B63",
+							"cost_adj": "10%",
+							"disabled": true
+						},
+						{
+							"id": "m1eg593zqagwdK22S",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mnqzEESp75c-szL5r"
+							},
+							"name": "Usually On",
+							"reference": "B63",
+							"local_notes": "Turning visible costs 1 FP per second",
+							"cost_adj": "5%",
+							"disabled": true
+						},
+						{
+							"id": "m29kUELfTo5sOVMju",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mpcXqk95XypnriCRY"
+							},
+							"name": "Machines Only",
+							"reference": "B63",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "mEj-HK9OgMs2wfjHZ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mA1QoCOrjLsPVO2b2"
+							},
+							"name": "Substantial Only",
+							"reference": "B63",
+							"cost_adj": "-10%",
+							"disabled": true
+						},
+						{
+							"id": "mhHLuKxCYOorh7_Ly",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mj-ihuiFbsEspF5D0"
+							},
+							"name": "Visible Reflection",
+							"reference": "B63",
+							"cost_adj": "-10%"
+						},
+						{
+							"id": "m3j7uetWc_-R-cmJW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mCoTvoVEs-GyRPGq2"
+							},
+							"name": "Visible Shadow",
+							"reference": "B63",
+							"cost_adj": "-10%",
+							"disabled": true
+						},
+						{
+							"id": "mZmDgAyH0qdLzePzS",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mD2rWNQj-UDVIJinF"
+							},
+							"name": "Fringe",
+							"reference": "P56",
+							"cost_adj": "-10%",
+							"disabled": true
+						}
+					],
+					"base_points": 40,
+					"calc": {
+						"points": 36
+					}
+				},
+				{
+					"id": "trVs0AACBRS8Fxf1T",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tJTfFdHM7YI5IZR7I"
+					},
+					"name": "Resistant",
+					"reference": "B80,P71,MA47",
+					"tags": [
+						"Advantage",
+						"Physical"
+					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
+					"replacements": {
+						"Resistant To": "Metabolic Hazards"
+					},
+					"modifiers": [
+						{
+							"id": "MAY9xAttqFX6F8C_U",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "ml5AqeNie_ILWLPbV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true
+								},
+								{
+									"id": "m_d4xtZSrV6NdjX7d",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mPnNk9wWPqrAmuq7J",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mRo-j12iliR3Eu2a8",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true,
+									"disabled": true
+								}
+							]
+						},
+						{
+							"id": "MLZ6sIjnFFJnv5H7L",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mMTEGFMfGmakeDcuP",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true
+								},
+								{
+									"id": "mC5V-cFExm1j3CF3c",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "msnBWuQ6Y20z_dzTL",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"features": [
+						{
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
+						}
+					],
+					"round_down": true,
+					"calc": {
+						"points": 30
+					}
+				},
+				{
+					"id": "tH7-7TQtRuirfZxYI",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Meta-Traits/Spirit.gct",
+						"id": "tNiSb3fZ_gsZikdRw"
+					},
+					"name": "Unaging",
+					"reference": "B95",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mCQ_COp_KJje9U2im",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mk51Zbxn9qyP9Gcup"
+							},
+							"name": "Age Control",
+							"reference": "B95",
+							"cost_adj": "20%",
+							"disabled": true
+						},
+						{
+							"id": "mQEP-rjqLhtT6O4EZ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mqvIsgUeD80N-4SUS"
+							},
+							"name": "IQ Only",
+							"reference": "RSWL24",
+							"cost_adj": "-75%",
+							"disabled": true
+						},
+						{
+							"id": "mDqvxfVujHLENJny4",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mYzsPOVEYKgKr9-Zh"
+							},
+							"name": "Halt Aging, Weekly",
+							"reference": "PSI18",
+							"cost_adj": "80%",
+							"disabled": true
+						},
+						{
+							"id": "mVbI25Aay2VLOIXHq",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mQmqfVHPtfh_WLfSx"
+							},
+							"name": "Halt Aging, Monthly",
+							"reference": "PSI18",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "myLwL-T3qGejOfWoV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "m-Wfe0n6dCdATn2ZD"
+							},
+							"name": "Halt Aging, Yearly",
+							"reference": "PSI18",
+							"cost_adj": "130%",
+							"disabled": true
+						},
+						{
+							"id": "mkZumiS5KnpPeB1bs",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Meta-Traits/Spirit.gct",
+								"id": "mbXlqs33l4e1PSFSb"
+							},
+							"name": "Life Extension",
+							"reference": "PSI18",
+							"cost_adj": "-30%",
+							"disabled": true
+						}
+					],
+					"base_points": 15,
+					"calc": {
+						"points": 15
+					}
+				}
+			],
+			"calc": {
+				"points": 211
+			}
+		},
+		{
+			"id": "TDLSaqnXjkanwPUOc",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+				"id": "TqAkCPd12rV_FhiuN"
+			},
+			"name": "Warrior Archetype",
+			"children": [
+				{
+					"id": "TzbmqP8wvZYSRvIQS",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "TADmZWzLd8jkbGuxW"
+					},
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "tQv3uw-YR0wsLnFLG",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "teRggYn926_I1YeWO"
+							},
+							"name": "High Pain Threshold",
+							"reference": "B59",
+							"local_notes": "Never suffer shock penalties when injured",
+							"tags": [
+								"Advantage",
+								"Physical"
+							],
+							"base_points": 10,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "on all HT rolls to avoid knockdown and stunning",
+									"amount": 3
+								},
+								{
+									"type": "conditional_modifier",
+									"situation": "to resist torture",
+									"amount": 3
+								}
+							],
+							"calc": {
+								"points": 10
+							}
+						},
+						{
+							"id": "tG3v1GqYkC2cWI0vW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tGjjVtxav9KsrG7Wx"
+							},
+							"name": "Combat Reflexes",
+							"reference": "B43",
+							"local_notes": "Never freeze",
+							"tags": [
+								"Advantage",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Enhanced Time Sense"
+										}
+									}
+								]
+							},
+							"base_points": 15,
+							"features": [
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "starts_with",
+										"qualifier": "fast-draw"
+									},
+									"amount": 1
+								},
+								{
+									"type": "attribute_bonus",
+									"attribute": "dodge",
+									"amount": 1
+								},
+								{
+									"type": "attribute_bonus",
+									"attribute": "parry",
+									"amount": 1
+								},
+								{
+									"type": "attribute_bonus",
+									"attribute": "block",
+									"amount": 1
+								},
+								{
+									"type": "attribute_bonus",
+									"attribute": "fright_check",
+									"amount": 2
+								},
+								{
+									"type": "conditional_modifier",
+									"situation": "on all IQ rolls to wake up or to recover from surprise or mental stun",
+									"amount": 6
+								},
+								{
+									"type": "conditional_modifier",
+									"situation": "to initiative rolls for your side (+2 if you are the leader)",
+									"amount": 1
+								}
+							],
+							"calc": {
+								"points": 15
+							}
+						}
+					],
+					"calc": {
+						"points": 25
+					}
+				},
+				{
+					"id": "TXySxKKctyAVwZKsR",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "Ta9F5hxjUiUnjd-i8"
+					},
+					"name": "Attributes",
+					"container_type": "attributes",
+					"children": [
+						{
+							"id": "tgkumP5HcgxF00vzb",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tqha9GlDBU9P-Wg-6"
+							},
+							"name": "Increased Strength",
+							"reference": "B14",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Physical"
+							],
+							"modifiers": [
+								{
+									"id": "mtoo3XckwBoyUiIhW",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mCA2V9-fl20NO8UjK"
+									},
+									"name": "No Fine Manipulators",
+									"reference": "B15",
+									"cost_adj": "-40%",
+									"disabled": true
+								},
+								{
+									"id": "mYCBV4TDZpFDvjw65",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mw7lkiPEcC7TP6c4p"
+									},
+									"name": "Size",
+									"reference": "B15",
+									"cost_adj": "-10%",
+									"levels": 1,
+									"disabled": true
+								},
+								{
+									"id": "m6UjQz7xCQL9ucjBY",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m41oIk72u--LmOdNp"
+									},
+									"name": "Super-Effort",
+									"reference": "SU24",
+									"cost_adj": "300%",
+									"disabled": true
+								}
+							],
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "st",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 6,
+							"calc": {
+								"points": 60,
+								"level": 6,
+								"current_level": 6
+							}
+						},
+						{
+							"id": "toJnFstqJXXqrL2Us",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tWoMSz-IMAxDJo8rh"
+							},
+							"name": "Extra Hit Points",
+							"reference": "B16",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Physical"
+							],
+							"modifiers": [
+								{
+									"id": "mBBU9Dk_jb7UmcPPu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mqEqL_Dr0_K5dpADa"
+									},
+									"name": "Size",
+									"cost_adj": "-10%",
+									"levels": 1,
+									"disabled": true
+								}
+							],
+							"points_per_level": 2,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "hp",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 5,
+							"calc": {
+								"points": 10,
+								"level": 5,
+								"current_level": 5
+							}
+						}
+					],
+					"calc": {
+						"points": 70
+					}
+				},
+				{
+					"id": "T1wyAidwz7uQV7OH4",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T8yAcHvqVxg--BYX7"
+					},
+					"name": "Disadvantages",
+					"children": [
+						{
+							"id": "t7hhnobeOkCNAMext",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t1HUGl4o498iCyvrw"
+							},
+							"name": "Duty (@Duty@)",
+							"reference": "B133",
+							"tags": [
+								"Disadvantage",
+								"Social"
+							],
+							"replacements": {
+								"Duty": "Empire of Erreb"
+							},
+							"modifiers": [
+								{
+									"id": "MFSgIDJ2abkPIj3cP",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "Mj0nfAjCFkqJZhzsS"
+									},
+									"name": "Frequency",
+									"children": [
+										{
+											"id": "mSgjqjM_AmDrdh-n-",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mNOIsy4nln4ChGyeA"
+											},
+											"name": "Quite rarely",
+											"local_notes": "6-",
+											"cost_adj": "-2",
+											"disabled": true
+										},
+										{
+											"id": "mfyHKqgqO6q51X5Jv",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "me6d4OmtvXBBFf1I5"
+											},
+											"name": "Fairly often",
+											"local_notes": "9-",
+											"cost_adj": "-5",
+											"disabled": true
+										},
+										{
+											"id": "ms1b_-cuV0_ePPA8c",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mQbdS1_NDXIpJsDz2"
+											},
+											"name": "Quite often",
+											"local_notes": "12-",
+											"cost_adj": "-10"
+										},
+										{
+											"id": "mt_anQuHilV6jcALs",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mdFcqZm9tAsXoCxoj"
+											},
+											"name": "Almost all the time",
+											"local_notes": "15- or always on duty",
+											"cost_adj": "-15",
+											"disabled": true
+										}
+									]
+								},
+								{
+									"id": "m1odUcz7eFSTd4ROP",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "misi_VpkNq8LGn4-3"
+									},
+									"name": "Extremely Hazardous",
+									"cost_adj": "-5"
+								},
+								{
+									"id": "ms3mM21d2H_CtmqIe",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mQP9bjfs9rfd7TxRl"
+									},
+									"name": "Involuntary",
+									"cost_adj": "-5",
+									"disabled": true
+								},
+								{
+									"id": "m-eSwMjbzD1rkWBdV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mnvKL9if2GK0x6d26"
+									},
+									"name": "Nonhazardous",
+									"cost_adj": "5",
+									"disabled": true
+								}
+							],
+							"calc": {
+								"points": -15
+							}
+						}
+					],
+					"calc": {
+						"points": -15
+					}
+				},
+				{
+					"id": "T83a9qcVOp3iRsO6a",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T4kYa7cmcDbGJQLrI"
+					},
+					"name": "Perks",
+					"children": [
+						{
+							"id": "tZ0FHDTRA7-ki6DDl",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tEpLqfrANDxgyXglk"
+							},
+							"name": "Focused Fury",
+							"reference": "PU2:5",
+							"local_notes": "Combine Mighty Blows and All Out Attack",
+							"tags": [
+								"Cinematic",
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						},
+						{
+							"id": "tGbHRhnrC_T7nFnWY",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "thTt3LRKQC_jYPEW-"
+							},
+							"name": "Improvised Weapons (@Combat Skill@)",
+							"reference": "PU2:6",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Combat Skill": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						},
+						{
+							"id": "tYFLN3AV1iFKCAvSx",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tX3H6YpzJpDARu1zS"
+							},
+							"name": "Grip Mastery (@Weapon@)",
+							"reference": "PU2:6",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Weapon": "Greatsword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 3
+					}
+				},
+				{
+					"id": "TOgGREyV_N91I4Z4Z",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "TuiNaNbsfUw7ChyMx"
+					},
+					"name": "Quirks",
+					"children": [
+						{
+							"id": "tH8zGgRmXqWE-fRyW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tx_rIA-xzMwlxND-P"
+							},
+							"name": "Risk-Taking Behavior",
+							"reference": "PU6:30",
+							"tags": [
+								"Mental",
+								"Quirk"
+							],
+							"base_points": -1,
+							"calc": {
+								"points": -1
+							}
+						},
+						{
+							"id": "tLFharu-na31BIPKC",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tF_jzafw5o8ISW9DR"
+							},
+							"name": "Perfectionist",
+							"reference": "PU6:20",
+							"tags": [
+								"Mental",
+								"Quirk",
+								"Social"
+							],
+							"base_points": -1,
+							"calc": {
+								"points": -1
+							}
+						},
+						{
+							"id": "tBwU-6GAh4h1ETY3O",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "t0n6DnWxc91I-DHtf"
+							},
+							"name": "Proud",
+							"reference": "PU6:20",
+							"tags": [
+								"Mental",
+								"Quirk",
+								"Social"
+							],
+							"base_points": -1,
+							"calc": {
+								"points": -1
+							}
+						}
+					],
+					"calc": {
+						"points": -3
+					}
+				}
+			],
+			"calc": {
+				"points": 80
+			}
+		},
+		{
+			"id": "TuZ7Z7JUSbVFPGEh7",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+				"id": "TqAkCPd12rV_FhiuN"
+			},
+			"name": "Mage Archetype",
+			"children": [
+				{
+					"id": "TjkPY4IhULa5-Zr56",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "TADmZWzLd8jkbGuxW"
+					},
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "tD6ZwirEcE6HgOlcu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tpnv8EEpAS6Er2pwK"
+							},
+							"name": "Magery",
+							"reference": "B66",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "mYqzzj6sXHmyM638V",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mtwqU3fcOaem8bFIH"
+									},
+									"name": "Dance",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mw-XYtNtc8VcFuXbf",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mG_rA5DrXWcLN8dZF"
+									},
+									"name": "Dark-Aspected",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mm4AcdrkJg3pYXBPK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "meoXcTrcKPP1HMolT"
+									},
+									"name": "Day-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mDTpujrxMgA7P4v7p",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJoCDS10Dkj6fKZT-"
+									},
+									"name": "Musical",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m0y7b97hjXUT7RsKN",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwfZ4hw25U-iVWCdM"
+									},
+									"name": "Night-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mm_GVqQFOSx2ckTc6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mN8R9OfbWfzCzuG3Z"
+									},
+									"name": "One College",
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mNMJpE5418pLzfAPH",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPWIeUq0LCgtchmGn"
+									},
+									"name": "Solitary",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mSs-9qFZagbNB88pE",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9blqDrTqxaidYCW2"
+									},
+									"name": "Song",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "thaumatology"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 3,
+							"calc": {
+								"points": 35,
+								"level": 3,
+								"current_level": 3
+							}
+						}
+					],
+					"calc": {
+						"points": 35
+					}
+				},
+				{
+					"id": "TacoE-lkluOxnRxQ8",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "Ta9F5hxjUiUnjd-i8"
+					},
+					"name": "Attributes",
+					"container_type": "attributes",
+					"children": [
+						{
+							"id": "tIS0j9jTTXBzmBMnY",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Errebos Traits.adq",
+								"id": "tZZP5e6kA82V0GfPS"
+							},
+							"name": "Increased Potential",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Metaphysical"
+							],
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "pt",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 6,
+							"calc": {
+								"points": 60,
+								"level": 6,
+								"current_level": 6
+							}
+						},
+						{
+							"id": "tQXpJxU1bD5gBf0sR",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Errebos Traits.adq",
+								"id": "tk34AisToSnQdBnqd"
+							},
+							"name": "Extra Mana Points",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Metaphysical"
+							],
+							"points_per_level": 3,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "mp",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 5,
+							"calc": {
+								"points": 15,
+								"level": 5,
+								"current_level": 5
+							}
+						}
+					],
+					"calc": {
+						"points": 75
+					}
+				},
+				{
+					"id": "TbP_WS89ZEy18GNTv",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T_kI1uJ7xcuzvPfid"
+					},
+					"name": "Languages and Culture",
+					"children": [
+						{
+							"id": "t7iZgyLbn4HBCjHqr",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tw1Ad0oSMw2ATM4X1"
+							},
+							"name": "Language: @Language@",
+							"reference": "B24",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										},
+										"level": {
+											"compare": "at_least"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Language": "Spelltongue"
+							},
+							"modifiers": [
+								{
+									"id": "mBk33DAXGs5B8IsqM",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m90gyWfoFCwhuguRP"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-6",
+									"disabled": true
+								},
+								{
+									"id": "mI0tY8xCYYsBT3HP3",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mV0rSv1Gy7ewmWN9R"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mH9oNaJRCwMluZ1eI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mug1KQtWB_7W1tX4Y"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "maQ9dttPZ7v7uuHCX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgrc2vgOzAxWOZZkh"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2"
+								},
+								{
+									"id": "mwc3_97hnldmjReg3",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwuNCQGVTYqtk7HoN"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3",
+									"disabled": true
+								},
+								{
+									"id": "m7F-ioIYBrzYVNmRg",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "ms1sy-pok847luQ-Z"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mH_MXMaW1ng1FfIIC",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mvnaY2g__eAf4A1Nq"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mMwGQmmEIebYt0KQB",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mqRs0mpk9UnRqT6OY"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mipGPdU_6TWEuGRZi",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mHNFSyWAL4HOlu5DK"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 5
+							}
+						}
+					],
+					"calc": {
+						"points": 5
+					}
+				},
+				{
+					"id": "TQy_Jmye5k_Hi-DXr",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "TuiNaNbsfUw7ChyMx"
+					},
+					"name": "Quirks",
+					"children": [
+						{
+							"id": "tQaUkdd6VZwOHm4k7",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tOgiYDuQxhhlD5LuB"
+							},
+							"name": "Spell Signature",
+							"reference": "PU6:34",
+							"local_notes": "@Subject@",
+							"tags": [
+								"Quirk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Subject": "Rotting Local Area"
+							},
+							"base_points": -1,
+							"calc": {
+								"points": -1,
+								"resolved_notes": "Rotting Local Area"
+							}
+						}
+					],
+					"calc": {
+						"points": -1
+					}
+				}
+			],
+			"calc": {
+				"points": 114
+			}
+		},
+		{
+			"id": "TXVq765-9t9PqoYvR",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Auxilliary Templates/Errebosian Fighting Styles/House Vermond Greatblade.gct",
+				"id": "T2OO53PMsgyY39jf6"
+			},
+			"name": "Fighting Style: House Vermond Greatblade",
+			"children": [
+				{
+					"id": "t2x5zJll4UCBlhdDy",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Auxilliary Templates/Errebosian Fighting Styles/House Vermond Greatblade.gct",
+						"id": "tDGSvxrcUJcwEhUV9"
+					},
+					"name": "Style Familiarity: House Vermond Greatblade",
+					"base_points": 1,
+					"calc": {
+						"points": 1
+					}
+				},
+				{
+					"id": "TTzqrh5mdyug_eHSb",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Auxilliary Templates/Errebosian Fighting Styles/House Vermond Greatblade.gct",
+						"id": "Tk2uZHtobhqsVNkap"
+					},
+					"name": "Fighting Style Perks: House Vermond Greatblade",
+					"local_notes": "You can buy 1 Style Perk per 10 CP in Style skills and techniques",
+					"modifiers": [
+						{
+							"id": "mBQtLY28rJ9d-IF5p",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Auxilliary Templates/Errebosian Fighting Styles/House Vermond Greatblade.gct",
+								"id": "mebH9KPE_avncy6s5"
+							},
+							"name": "Discount",
+							"cost_adj": "-1"
+						}
+					],
+					"children": [
+						{
+							"id": "tLJYUNFm9sLrtsufW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tJMSA5gnYfa0lZJ-w"
+							},
+							"name": "Weapon Adaptation (@Weapon@ to @Other Weapon@)",
+							"reference": "PU2:8",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Other Weapon": "Two-Handed Sword",
+								"Weapon": "Two-Handed Axe/Mace"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "t3GIiQ7hDZE2Ym7DM",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tDn6oz2ln47j6zMJb"
+							},
+							"name": "Huge Weapons (ST)",
+							"reference": "PU2:6",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"disabled": true,
+							"points_per_level": 1,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 0,
+								"level": 1,
+								"current_level": 0
+							}
+						},
+						{
+							"id": "toiDdyyc35lU-YF7n",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tqpGIhBcmJE--GPxo"
+							},
+							"name": "Huge Weapons (SM)",
+							"reference": "PU2:6",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"disabled": true,
+							"points_per_level": 1,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 0,
+								"level": 1,
+								"current_level": 0
+							}
+						},
+						{
+							"id": "tSYs10wJYkcw6u653",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tEZdqelJmsl7LDkOF"
+							},
+							"name": "Weapon Bond (@Specific Weapon@)",
+							"reference": "PU2:9",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Specific Weapon": "Greatsword"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tKdjkjL1XHa9q7F_e",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tGjHBhOER5sffBa1W"
+							},
+							"name": "Grip Mastery (@Weapon@)",
+							"reference": "MA50",
+							"local_notes": "Lets you change grip as a free action",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Weapon": "Greatsword"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tKqGiRluABHhkhmbV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tWjd3khLNVuiesibK"
+							},
+							"name": "Quick-Sheathe (@Fast-Draw Specialty@)",
+							"reference": "PU2:7,HT249,MA51,GF21,TS40",
+							"local_notes": "Lets you use Fast-Draw to save one second when sheathing",
+							"tags": [
+								"Perk",
+								"Physical",
+								"Tactical Shooting"
+							],
+							"replacements": {
+								"Fast-Draw Specialty": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "t3_6s8isRmarNHn1j",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tc1i6GRxkwvo47aO6"
+							},
+							"name": "Twirl (@Weapon Skill@)",
+							"reference": "PU2:15",
+							"tags": [
+								"Mental",
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Weapon Skill": "Two-Handed Sword"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tAi9rAtU0GXVmuogw",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tuyJF6-1dYoIqXmzh"
+							},
+							"name": "Flourish (@Weapon Skill@)",
+							"reference": "PU2:15",
+							"local_notes": "Intimidate at +4 with ready after kill/knockdown",
+							"tags": [
+								"Mental",
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Weapon Skill": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "t3ApNLcWjEjBtZWzI",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tq_W9nszVQayK7eXK"
+							},
+							"name": "Follow-Through (@Weapon Skill@)",
+							"reference": "PU2:15",
+							"local_notes": "Intimidate as free action after kill/knockdown",
+							"tags": [
+								"Mental",
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Weapon Skill": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tVzIEgWRdFus2gj3r",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "t9H_Ns0Ro-dbraHx0"
+							},
+							"name": "Improvised Weapons (@Weapon@)",
+							"reference": "MA50",
+							"local_notes": "Ignore skill penalties when wielding an improvised weapon",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Weapon": "Two-Handed Sword"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "t16TVsDzDP2JST3-T",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tXhB1YEtxrzarLhO6"
+							},
+							"name": "Armor Familiarity (@Skill@)",
+							"reference": "MA49",
+							"local_notes": "Let you ignore one encumbrance level",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Skill": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tXormnX1VACGmJD_R",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tGjHBhOER5sffBa1W"
+							},
+							"name": "Grip Mastery (@Weapon@)",
+							"reference": "MA50",
+							"local_notes": "Lets you change grip as a free action",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Weapon": "Ultra Greatsword"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tbL3snzf9NigPIyKi",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "t_RL6xlkxSHm6IR0a"
+							},
+							"name": "Exotic Weapon Training (@Weapon@)",
+							"reference": "MA50",
+							"local_notes": "Lets you ignore built-in penalties for a particular weapon",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Weapon": "Ultra Greatsword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tCx7NAWnLk2v6-NIZ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tEi7saggAk_rWb3e6"
+							},
+							"name": "Unique Technique (@Technique@)",
+							"reference": "MA52",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Technique": "Targeted Attack (Neck)"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "T5BkCiSFF20sq7z65",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+				"id": "TqAkCPd12rV_FhiuN"
+			},
+			"name": "General",
+			"children": [
+				{
+					"id": "TPOxE5Fo1-1pNVQ9u",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "TADmZWzLd8jkbGuxW"
+					},
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "t4G1U7D-fc3cf0hdj",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tRBGNZTHk6KJgxsCi"
+							},
+							"name": "Weapon Master (@Specialty@)",
+							"reference": "B99,MA48",
+							"tags": [
+								"Advantage",
+								"Mental"
+							],
+							"replacements": {
+								"Specialty": "Ultra Greatsword"
+							},
+							"modifiers": [
+								{
+									"id": "mfeDNS95oaghe6dny",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mq-5B6sqac0eWpN9C"
+									},
+									"name": "One weapon",
+									"reference": "B99",
+									"cost_adj": "20"
+								},
+								{
+									"id": "mcuJnt4TnKD3dgy05",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m5ZomN8Gqjg5FbDdl"
+									},
+									"name": "Two weapons",
+									"reference": "B99",
+									"cost_adj": "25",
+									"disabled": true
+								},
+								{
+									"id": "m09N6e5YjgjNj3xoO",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m1vdexRqQTDHoaYrU"
+									},
+									"name": "Small class",
+									"reference": "B99",
+									"cost_adj": "30",
+									"disabled": true
+								},
+								{
+									"id": "m_5kp0PhNDXwxpRkb",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mUBZVCGGKcVBtkSy5"
+									},
+									"name": "Medium class",
+									"reference": "B99",
+									"cost_adj": "35",
+									"disabled": true
+								},
+								{
+									"id": "md4IdVLdo1wbGQitT",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mOYHv5ojPchv_1BpH"
+									},
+									"name": "Large class",
+									"reference": "B99",
+									"cost_adj": "40",
+									"disabled": true
+								}
+							],
+							"features": [
+								{
+									"type": "weapon_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Sword"
+									},
+									"amount": 2,
+									"per_die": true
+								}
+							],
+							"calc": {
+								"points": 20
+							}
+						}
+					],
+					"calc": {
+						"points": 20
+					}
+				},
+				{
+					"id": "TWLRWCE1-1WtGL9gJ",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "Ta9F5hxjUiUnjd-i8"
+					},
+					"name": "Attributes",
+					"container_type": "attributes",
+					"children": [
+						{
+							"id": "tRhGasVaDk8lAIWHV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tGWOSEE6SmBHACE6Y"
+							},
+							"name": "Increased Dexterity",
+							"reference": "B15",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Physical"
+							],
+							"modifiers": [
+								{
+									"id": "mE1o_NnvLUcF3QKWK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mGNK9-KVdILSggamo"
+									},
+									"name": "No Fine Manipulators",
+									"cost_adj": "-40%",
+									"disabled": true
+								}
+							],
+							"points_per_level": 20,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "dx",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 40,
+								"level": 2,
+								"current_level": 2
+							}
+						},
+						{
+							"id": "tBI1_a5uLGww2fzXu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tmpxhXmSORakqvrbn"
+							},
+							"name": "Increased Perception",
+							"reference": "B16",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Mental",
+								"Physical"
+							],
+							"points_per_level": 5,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "per",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 10,
+								"level": 2,
+								"current_level": 2
+							}
+						},
+						{
+							"id": "tq7i3ULeX2q3sj6uQ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "trvn9KmEPe9qGbSdZ"
+							},
+							"name": "Decreased Health",
+							"reference": "B14",
+							"tags": [
+								"Attribute",
+								"Disadvantage",
+								"Physical"
+							],
+							"points_per_level": -10,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "ht",
+									"amount": -1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": -20,
+								"level": 2,
+								"current_level": 2
+							}
+						},
+						{
+							"id": "tlJXd-TlzRE3iajI_",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tERWfEKV80M6toQn3"
+							},
+							"name": "Increased Will",
+							"reference": "B16",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Mental"
+							],
+							"points_per_level": 5,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "will",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 6,
+							"calc": {
+								"points": 30,
+								"level": 6,
+								"current_level": 6
+							}
+						},
+						{
+							"id": "tHYVRnKsyXKwkLOoa",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t1w1RFcFceKR2T9_e"
+							},
+							"name": "Increased Intelligence",
+							"reference": "B15",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Mental"
+							],
+							"points_per_level": 20,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "iq",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 4,
+							"calc": {
+								"points": 80,
+								"level": 4,
+								"current_level": 4
+							}
+						}
+					],
+					"calc": {
+						"points": 140
+					}
+				},
+				{
+					"id": "T643Zz3i89qQIbHWU",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T8yAcHvqVxg--BYX7"
+					},
+					"name": "Disadvantages",
+					"children": [
+						{
+							"id": "tJcS_DlLwte8zFt5m",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tMrRhiOyGg6WNz09k"
+							},
+							"name": "Bully",
+							"reference": "B125",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"cr": 12,
+							"base_points": -10,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from others",
+									"amount": -2
+								}
+							],
+							"calc": {
+								"points": -10
+							}
+						},
+						{
+							"id": "t3Zj_eAsIGJquIXX-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t5bwP6TnS4cX-zM8L"
+							},
+							"name": "Enemy (@Who@)",
+							"reference": "B135",
+							"tags": [
+								"Disadvantage",
+								"Social"
+							],
+							"replacements": {
+								"Who": "Wraithscourge"
+							},
+							"modifiers": [
+								{
+									"id": "MY4ud52CjYhg6KAAD",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "MuhpPg_sZ0YMN2OLy"
+									},
+									"name": "Power",
+									"children": [
+										{
+											"id": "mhbsdEtQl-8XbvsBU",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mdpxRwGIfAEEzQJNs"
+											},
+											"name": "Weak Individual",
+											"reference": "B135",
+											"local_notes": "50% of your starting points",
+											"cost_adj": "-5",
+											"disabled": true
+										},
+										{
+											"id": "mWxO2hhM00stLezBp",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m9eRtBs_PvWaOoAg2"
+											},
+											"name": "Equal Individual",
+											"reference": "B135",
+											"local_notes": "100% of your starting points",
+											"cost_adj": "-10",
+											"disabled": true
+										},
+										{
+											"id": "mwlNZ693aNZ27lI0Y",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mnmgUy__PpxcSuWvG"
+											},
+											"name": "Powerful Individual",
+											"reference": "B135",
+											"local_notes": "\\>150% of your starting points",
+											"cost_adj": "-20"
+										},
+										{
+											"id": "m6hhp_9YNoSDMI4-R",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mnyr9YJcAS9tcd4El"
+											},
+											"name": "Weak Group",
+											"reference": "B135",
+											"cost_adj": "-10",
+											"disabled": true
+										},
+										{
+											"id": "ms8dnd6SoxR99huLx",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mvcToeZ31ONJQYEAi"
+											},
+											"name": "Medium Group",
+											"reference": "B135",
+											"cost_adj": "-20",
+											"disabled": true
+										},
+										{
+											"id": "m3ELE8Sb0dgAx9MzY",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mnVNJXKoVWUTV-DiX"
+											},
+											"name": "Large/Powerful Group",
+											"reference": "B135",
+											"cost_adj": "-30",
+											"disabled": true
+										},
+										{
+											"id": "mlaQEI7uMOoS6IkNJ",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m8rPaLMF1y8zw-snN"
+											},
+											"name": "Utterly Formidable Group",
+											"reference": "B135",
+											"cost_adj": "-40",
+											"disabled": true
+										}
+									]
+								},
+								{
+									"id": "Mf9Mmg-5rFH0VryLF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "MOOEyxJ-LWvPqW9WW"
+									},
+									"name": "Special Cases",
+									"children": [
+										{
+											"id": "mtJIs7ZNkDaTlkWWa",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mwyD3NRSCDf0AeNE-"
+											},
+											"name": "Evil Twin",
+											"reference": "B135",
+											"disabled": true
+										},
+										{
+											"id": "mUeF9V6mhrd_99FXH",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mLesOO8TcI-twywPK"
+											},
+											"name": "Evil Twin",
+											"reference": "B135",
+											"local_notes": "More skilled or extra abilities",
+											"cost_adj": "-5",
+											"disabled": true
+										},
+										{
+											"id": "mRyIj5c7FED7PBAp4",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mJkUA1TIdHoXZ3Iew"
+											},
+											"name": "Evil Twin",
+											"reference": "B135",
+											"local_notes": "More skilled and extra abilities",
+											"cost_adj": "-10",
+											"disabled": true
+										},
+										{
+											"id": "mbuFek5k0GkZGWtoE",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mQPgWxW12k3zOSfjH"
+											},
+											"name": "Unknown",
+											"reference": "B135",
+											"cost_adj": "-5",
+											"disabled": true
+										}
+									]
+								},
+								{
+									"id": "M2OGtyvdw0LhrJAs8",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "Mwvk2QbX3FUFbrnsr"
+									},
+									"name": "Intent",
+									"children": [
+										{
+											"id": "mY1ZtFOg-im_ggSV_",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m4FIJzgjcvqTqTOIM"
+											},
+											"name": "Watcher",
+											"reference": "B135",
+											"cost_adj": "x0.25",
+											"disabled": true
+										},
+										{
+											"id": "m4wMwdbOnyjcQRKdX",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mF-8msYf3WUF1r7-1"
+											},
+											"name": "Rival",
+											"reference": "B135",
+											"cost_adj": "x0.5",
+											"disabled": true
+										},
+										{
+											"id": "m7pAyu1oI36zTvAVb",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mbSLA5BMoHNMi11YX"
+											},
+											"name": "Hunter",
+											"reference": "B135",
+											"cost_adj": "x1"
+										}
+									]
+								}
+							],
+							"frequency": 9,
+							"calc": {
+								"points": -20
+							}
+						},
+						{
+							"id": "tYLy1JJgUnisSr8Ah",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t0DUjQv4R20iknQwp"
+							},
+							"name": "Low Empathy",
+							"reference": "B142",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "oblivious"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "callous"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "empathy"
+										}
+									}
+								]
+							},
+							"base_points": -20,
+							"features": [
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "acting"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "carousing"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "criminology"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "detect lies"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "diplomacy"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "enthrallment"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "fast-talk"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "interrogation"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "leadership"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "merchant"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "politics"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "contains",
+										"qualifier": "psychology"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "contains",
+										"qualifier": "savoir-faire"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "sex appeal"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "sociology"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "streetwise"
+									},
+									"amount": -3
+								}
+							],
+							"calc": {
+								"points": -20,
+								"unsatisfied_reason": "Prerequisites have not been met:\n- Does not have trait callous"
+							}
+						},
+						{
+							"id": "tUl5_yUOsykIVkEiv",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "txSrmgLB0M36uR802"
+							},
+							"name": "Code of Honor (Soldier's)",
+							"reference": "B127",
+							"local_notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"base_points": -10,
+							"calc": {
+								"points": -10
+							}
+						},
+						{
+							"id": "tw_9XzwYGXfnbTeD_",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tQgVET2udCDwVMLRW"
+							},
+							"name": "Amnesia (Partial)",
+							"reference": "B123",
+							"tags": [
+								"Disadvantage",
+								"Physical"
+							],
+							"base_points": -10,
+							"calc": {
+								"points": -10
+							}
+						},
+						{
+							"id": "t77d9s7c1ZD1cotpQ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tNe543pbMl1IkZxSo"
+							},
+							"name": "Callous",
+							"reference": "B125",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"base_points": -5,
+							"features": [
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "psychology"
+									},
+									"amount": -3
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "teaching"
+									},
+									"amount": -3
+								},
+								{
+									"type": "reaction_bonus",
+									"situation": "from past victims and anyone with Empathy",
+									"amount": -1
+								},
+								{
+									"type": "conditional_modifier",
+									"situation": "to Interrogation and Intimidation rolls when you use threats or torture",
+									"amount": 1
+								}
+							],
+							"calc": {
+								"points": -5
+							}
+						},
+						{
+							"id": "t3Rhc1yM08PsR04tY",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tnrtPQ0mWF4k75plo"
+							},
+							"name": "Bad Temper",
+							"reference": "B124",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"cr": 12,
+							"base_points": -10,
+							"calc": {
+								"points": -10
+							}
+						},
+						{
+							"id": "t18YUMFrfDWRqeW6h",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t2rkwZ3PxOysFYTQs"
+							},
+							"name": "Divine Curse",
+							"reference": "B132",
+							"tags": [
+								"Disadvantage",
+								"Mental",
+								"Supernatural"
+							],
+							"replacements": {
+								"Curse": "Doomed to be bound to a young woman."
+							},
+							"modifiers": [
+								{
+									"id": "mf_9zdqkiZUohVrJb",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mXKFSDO3_5YwzC7GF"
+									},
+									"name": "Minor",
+									"local_notes": "@Curse@",
+									"cost_adj": "-5",
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "Doomed to be bound to a young woman."
+									}
+								},
+								{
+									"id": "mNlt2IZrb75CBEMgj",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mE_9cDWeZ-NJulT4a"
+									},
+									"name": "Major",
+									"local_notes": "@Curse@",
+									"cost_adj": "-10",
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "Doomed to be bound to a young woman."
+									}
+								},
+								{
+									"id": "mc7r3kW34VRNtXUSm",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mnCyPfVY1m5TLa_mD"
+									},
+									"name": "Severe",
+									"local_notes": "@Curse@",
+									"cost_adj": "-15",
+									"calc": {
+										"resolved_notes": "Doomed to be bound to a young woman."
+									}
+								}
+							],
+							"calc": {
+								"points": -15
+							}
+						}
+					],
+					"calc": {
+						"points": -100
+					}
+				},
+				{
+					"id": "T2BNcGIuolkfFNpmn",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "THcVSlwgUPxYA_UXl"
+					},
+					"name": "Features",
+					"children": [
+						{
+							"id": "tkCQQj-V1CW9P5POt",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Errebos Traits.adq",
+								"id": "tuoOD21B6BvbfhZGJ"
+							},
+							"name": "Signature Skill @Skill@",
+							"local_notes": "@Skill@ has its SL cap raised by 3.",
+							"tags": [
+								"Feature"
+							],
+							"replacements": {
+								"Skill": "Two-Handed Sword"
+							},
+							"calc": {
+								"points": 0,
+								"resolved_notes": "Two-Handed Sword has its SL cap raised by 3."
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TevwBy2pZzLvdnpGj",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T_kI1uJ7xcuzvPfid"
+					},
+					"name": "Languages and Culture",
+					"children": [
+						{
+							"id": "tKYAMxBbxmuOzBlJJ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "toXBQ8q4Nek5lsLPF"
+							},
+							"name": "Cultural Familiarity (Common)",
+							"reference": "B23",
+							"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+							"tags": [
+								"Advantage",
+								"Mental"
+							],
+							"modifiers": [
+								{
+									"id": "mdztE1UMTYEzigqZ6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m2NchOqhS7uI1eNRx"
+									},
+									"name": "Alien",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mVFL011RLtVVFIwjE",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgnNtq3ZgVTuwYN_S"
+									},
+									"name": "Native",
+									"cost_adj": "-1"
+								}
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tjpi_e_TWkhawwRcE",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tw1Ad0oSMw2ATM4X1"
+							},
+							"name": "Language: Common",
+							"reference": "B24",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										},
+										"level": {
+											"compare": "at_least"
+										}
+									}
+								]
+							},
+							"modifiers": [
+								{
+									"id": "mJ0HP2Vd4FVglpmr0",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mV63Dck2I2wOKX_p7"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-6"
+								},
+								{
+									"id": "moL00t0yBaOCuiu32",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mIBYOqhLaft504czt"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mpxB2Q4jrb1IpCBx2",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mNZGhDJ2TwbycuhR5"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "m_E7xYQJ-3EJm73pL",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3lmFOfj6clz8tTG-"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "m4RfzfU6ETjOfFmv-",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mKoqpVF_xjeufXg9Y"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								},
+								{
+									"id": "m_QyyJSBOskdqFoE-",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mRo0AcD8wxuNwUSBB"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "m4cTaFOA1QnTLs5Ko",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfwoP1n10PvXvv3qE"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mAAOcH1ni6V8mebrD",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "muhrighhZefzOnVbU"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mnoUjajpewlWiVeg1",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZfp6UZcSefbQ7dDS"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "Tth9xpYqHfVTSYgDU",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T4kYa7cmcDbGJQLrI"
+					},
+					"name": "Perks",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TsUQSiIoaXe3HXrgr",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "TuiNaNbsfUw7ChyMx"
+					},
+					"name": "Quirks",
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 60
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "SQC5PVPnDc-zR3Rqj",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+				"id": "SFIwCNzZ297bS-LQ7"
+			},
+			"name": "General",
+			"children": [
+				{
+					"id": "SPDEC1dTr6-58Bpf8",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SaiskfijpP8uGWH3o"
+					},
+					"name": "Combat",
+					"children": [
+						{
+							"id": "SlG33RTiqsVRO6wau",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SnQw3v2lxW0H4WqM5"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "shczMWmNwF-ChmUmr",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "shtDdl5thrvKSnJHf"
+									},
+									"name": "Brawling",
+									"reference": "B182,MA55",
+									"tags": [
+										"Combat",
+										"Melee Combat",
+										"Weapon"
+									],
+									"difficulty": "dx/e",
+									"features": [
+										{
+											"type": "weapon_bonus",
+											"selection_type": "weapons_with_required_skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											},
+											"level": {
+												"compare": "at_least",
+												"qualifier": 2
+											},
+											"amount": 1,
+											"per_die": true
+										}
+									],
+									"points": 2,
+									"calc": {
+										"level": 13,
+										"rsl": "DX+1"
+									}
+								},
+								{
+									"id": "sw1UTlaHQnyPnK_Hc",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "slOONrK6jDHvcRoGx"
+									},
+									"name": "Knife",
+									"reference": "B208",
+									"tags": [
+										"Combat",
+										"Melee Combat",
+										"Weapon"
+									],
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Force Sword"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Main-Gauche"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Shortsword"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "dx",
+											"modifier": -4
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "dx",
+										"modifier": -4,
+										"level": 8,
+										"adjusted_level": 8,
+										"points": -8
+									},
+									"calc": {
+										"level": 12,
+										"rsl": "DX+0"
+									}
+								},
+								{
+									"id": "sWJ01jkP4IAA9NWQz",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s64oJ-8i-8xecRu4a"
+									},
+									"name": "Throwing",
+									"reference": "B226",
+									"tags": [
+										"Athletic",
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"difficulty": "dx/a",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Dropping"
+											},
+											"modifier": -4
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "dx",
+										"modifier": -3,
+										"level": 9,
+										"adjusted_level": 9,
+										"points": -9
+									},
+									"calc": {
+										"level": 11,
+										"rsl": "DX-1"
+									}
+								}
+							]
+						},
+						{
+							"id": "SGxzP7aEeh2MzobUD",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S385F3SqFVir1mkuw"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SBaoT8US-Tz0_-pnn",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "Sx3F_R24g-6Btoylm"
+					},
+					"name": "Exploration",
+					"children": [
+						{
+							"id": "SAPaGP4Ns4EYgSfXQ",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SjFKOlVt1oM0gcSCD"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sTu41CkcKpVG4GmbL",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sENfGTCKokQN0N4PF"
+									},
+									"name": "Climbing",
+									"reference": "B183",
+									"tags": [
+										"Athletic",
+										"Criminal",
+										"Exploration",
+										"Outdoor",
+										"Street"
+									],
+									"difficulty": "dx/a",
+									"encumbrance_penalty_multiplier": 1,
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -5
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "dx",
+										"modifier": -5,
+										"level": 7,
+										"adjusted_level": 7,
+										"points": -7
+									},
+									"calc": {
+										"level": 11,
+										"rsl": "DX-1"
+									}
+								},
+								{
+									"id": "sFV0x8kdJ-JKV9P0E",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s9b5e-6c-ljOeUtt5"
+									},
+									"name": "Hiking",
+									"reference": "B200",
+									"tags": [
+										"Athletic",
+										"Exploration",
+										"Outdoor"
+									],
+									"difficulty": "ht/a",
+									"defaults": [
+										{
+											"type": "ht",
+											"modifier": -5
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "ht",
+										"modifier": -5,
+										"level": 3,
+										"adjusted_level": 3,
+										"points": -3
+									},
+									"calc": {
+										"level": 7,
+										"rsl": "HT-1"
+									}
+								},
+								{
+									"id": "sTaSL7USDEoLPlmHZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "so2Ldnofc7ZvAhwh_"
+									},
+									"name": "Navigation",
+									"reference": "B211",
+									"tags": [
+										"Exploration",
+										"Outdoor",
+										"Technical",
+										"Vehicle"
+									],
+									"specialization": "Land",
+									"difficulty": "iq/a",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Cartography"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Surveying"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Air"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Sea"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Underground"
+											},
+											"modifier": -2
+										}
+									],
+									"tech_level": "5",
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -5,
+										"level": 9,
+										"adjusted_level": 9,
+										"points": -9
+									},
+									"calc": {
+										"level": 13,
+										"rsl": "IQ-1"
+									}
+								},
+								{
+									"id": "swNMuHGUo5MAO5BDX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sBfcjUxryr4iVknLt"
+									},
+									"name": "Survival",
+									"reference": "B223",
+									"tags": [
+										"Exploration",
+										"Outdoor"
+									],
+									"specialization": "Woodlands",
+									"difficulty": "per/a",
+									"defaults": [
+										{
+											"type": "per",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Arctic"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Desert"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Island/Beach"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Jungle"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Mountain"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Plains"
+											},
+											"modifier": -3
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Swampland"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "per",
+										"modifier": -5,
+										"level": 7,
+										"adjusted_level": 7,
+										"points": -7
+									},
+									"calc": {
+										"level": 11,
+										"rsl": "Per-1"
+									}
+								},
+								{
+									"id": "s4KB35EbHnNyU7D7Y",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sYEI9Qk3NtuKsXkTQ"
+									},
+									"name": "Swimming",
+									"reference": "B224",
+									"tags": [
+										"Athletic",
+										"Exploration",
+										"Outdoor"
+									],
+									"difficulty": "ht/e",
+									"encumbrance_penalty_multiplier": 2,
+									"defaults": [
+										{
+											"type": "ht",
+											"modifier": -4
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "ht",
+										"modifier": -4,
+										"level": 4,
+										"adjusted_level": 4,
+										"points": -4
+									},
+									"calc": {
+										"level": 8,
+										"rsl": "HT+0"
+									}
+								},
+								{
+									"id": "s-ZBltYauKKBXHtwb",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sZ7oOvV6nD6kNxovk"
+									},
+									"name": "Weather Sense",
+									"reference": "B209",
+									"tags": [
+										"Everyman",
+										"Exploration",
+										"Outdoor"
+									],
+									"difficulty": "iq/a",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -5
+										}
+									],
+									"tech_level": "5",
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -5,
+										"level": 9,
+										"adjusted_level": 9,
+										"points": -9
+									},
+									"calc": {
+										"level": 13,
+										"rsl": "IQ-1"
+									}
+								}
+							]
+						},
+						{
+							"id": "Sx13gm2WkVb0hS17c",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S_27ga2XsCtxUdj3F"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "S8qusRA9vqKcyhzOt",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SRkl4pz1Ak7vT5j5l"
+					},
+					"name": "Knowledge",
+					"children": [
+						{
+							"id": "SY54-sSIxST5sRSPU",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SgUaxHhqH51XNKy1-"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "s8iA-emo3VDygxusn",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sx_fhl-__9h3W-Sai"
+									},
+									"name": "Area Knowledge",
+									"reference": "B176",
+									"local_notes": "General nature of its settlements and towns, political allegiances, leaders, and most citizens of Status 5+",
+									"tags": [
+										"Everyman",
+										"Knowledge"
+									],
+									"replacements": {
+										"Barony, County, Duchy, or Small Nation": "Old Empire of Erreb"
+									},
+									"specialization": "@Barony, County, Duchy, or Small Nation@; Lived there",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Geography"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -4,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 14,
+										"rsl": "IQ+0"
+									}
+								},
+								{
+									"id": "s4Fc5SOlwxHGFD3qB",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sPVKx0V_AAgtQHZkd"
+									},
+									"name": "Current Affairs",
+									"reference": "B186",
+									"tags": [
+										"Everyman",
+										"Knowledge",
+										"Social"
+									],
+									"specialization": "People",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
+											"modifier": -4
+										}
+									],
+									"tech_level": "5",
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -4,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 14,
+										"rsl": "IQ+0"
+									}
+								},
+								{
+									"id": "sCiBKYGT1tMXGERtu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s10aGuDru_p7ABhKW"
+									},
+									"name": "Current Affairs",
+									"reference": "B186",
+									"tags": [
+										"Everyman",
+										"Knowledge",
+										"Social"
+									],
+									"specialization": "Politics",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
+											"modifier": -4
+										}
+									],
+									"tech_level": "5",
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -4,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 14,
+										"rsl": "IQ+0"
+									}
+								},
+								{
+									"id": "s6PI0Noale-O9nNud",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sBx1tiUNiX5AvQpIz"
+									},
+									"name": "Current Affairs",
+									"reference": "B186",
+									"tags": [
+										"Everyman",
+										"Knowledge",
+										"Social"
+									],
+									"specialization": "Regional",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
+											"modifier": -4
+										}
+									],
+									"tech_level": "5",
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -4,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 14,
+										"rsl": "IQ+0"
+									}
+								},
+								{
+									"id": "scFEd70hy4L_vt1nZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sOtPessbzkRjGaQPR"
+									},
+									"name": "Hobby Skill",
+									"reference": "B200,MA57",
+									"tags": [
+										"Knowledge"
+									],
+									"replacements": {
+										"Mental Hobby": "Chess"
+									},
+									"specialization": "@Mental Hobby@",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -4,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 14,
+										"rsl": "IQ+0"
+									}
+								}
+							]
+						},
+						{
+							"id": "StRTFXMx_i16wBQs_",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S6jVuLQgaGChjp3q9"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "Shtza81KmUovY9-xc",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SjkffYUMCK2WHs3MT"
+					},
+					"name": "Medical",
+					"children": [
+						{
+							"id": "S1U9OcPfh_wvNZiLa",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S_z55g1c0XoAMKotw"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "s6YpRKvHxwhVV-h-W",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s9mV--3lpIfXO7N6Z"
+									},
+									"name": "First Aid",
+									"reference": "B195",
+									"tags": [
+										"Everyman",
+										"Medical"
+									],
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Esoteric Medicine"
+											}
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											}
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Veterinary"
+											},
+											"modifier": -4
+										}
+									],
+									"tech_level": "5",
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -4,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 14,
+										"rsl": "IQ+0"
+									}
+								}
+							]
+						},
+						{
+							"id": "S7AsnVywXFRPJd6dV",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S4MGLle9Cyyn6SDeo"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SYd1oHThfpLEJ4DnA",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "Sosnf0ldI7is0IYRs"
+					},
+					"name": "Professional",
+					"children": [
+						{
+							"id": "SvitHuUP_qy9QkHlS",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SPNHMPNkmbsPWI2ys"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "s4J_HmL-NKYA757Jt",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sBec-o4Z7gPpbg2f9"
+									},
+									"name": "Professional Skill",
+									"reference": "B215",
+									"tags": [
+										"Knowledge"
+									],
+									"replacements": {
+										"Physical Skill": "Stoneworking"
+									},
+									"specialization": "@Physical Skill@",
+									"difficulty": "dx/a",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -5
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "dx",
+										"modifier": -5,
+										"level": 7,
+										"adjusted_level": 7,
+										"points": -7
+									},
+									"calc": {
+										"level": 11,
+										"rsl": "DX-1"
+									}
+								}
+							]
+						},
+						{
+							"id": "SZN82AbfftbK2Kclo",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SpW_zbjOTfQfk01Mt"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "S4NxnKzv-59xjvQJQ",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SkZSNgP1_xkg0yiHj"
+					},
+					"name": "Social",
+					"children": [
+						{
+							"id": "SOJ7GA-lf2NG57Ia9",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SHZo_Oe_lFmkHG042"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "s3BfW875xx89ALlmy",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sGz21GskAlJXL1hYP"
+									},
+									"name": "Gesture",
+									"reference": "B198",
+									"tags": [
+										"Social"
+									],
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -4,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 14,
+										"rsl": "IQ+0"
+									}
+								},
+								{
+									"id": "srzpJavCRVJpaFV6h",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sPNoFjMzWUsnwn7Pv"
+									},
+									"name": "Savoir-Faire",
+									"reference": "B218,MA59",
+									"tags": [
+										"Knowledge",
+										"Social"
+									],
+									"replacements": {
+										"Social group": "High Politic"
+									},
+									"specialization": "@Social group@",
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Games"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -4,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 11,
+										"rsl": "IQ-3"
+									}
+								},
+								{
+									"id": "slzgGFtbR5nANEd2i",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s8j6tcaNxXkF89Xbt"
+									},
+									"name": "Diplomacy",
+									"reference": "B187",
+									"tags": [
+										"Business",
+										"Police",
+										"Social"
+									],
+									"difficulty": "iq/h",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -6
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Politics"
+											},
+											"modifier": -6
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -6,
+										"level": 8,
+										"adjusted_level": 8,
+										"points": -8
+									},
+									"calc": {
+										"level": 9,
+										"rsl": "IQ-5"
+									}
+								}
+							]
+						},
+						{
+							"id": "SRLwMIXZocNSCUOOa",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "STbB64apBZsCMmGFc"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SG_X2TvQlcLbQx-xU",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "Sg2nju_t73Mz3oiu4"
+					},
+					"name": "Stealth",
+					"children": [
+						{
+							"id": "Sj-lyX3utnz3qPZK8",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "Smv4Y8IPxdHUWW0T8"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sGeUJmyZaQo0pvIQx",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s3hoLmN-a9_mOr2Kh"
+									},
+									"name": "Holdout",
+									"reference": "B200",
+									"tags": [
+										"Criminal",
+										"Spy",
+										"Street"
+									],
+									"difficulty": "iq/a",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Sleight of Hand"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -5,
+										"level": 9,
+										"adjusted_level": 9,
+										"points": -9
+									},
+									"calc": {
+										"level": 13,
+										"rsl": "IQ-1"
+									}
+								},
+								{
+									"id": "si3dKOmlaST3jW0OY",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "svEm7OyeCu_9wJ8Kk"
+									},
+									"name": "Stealth",
+									"reference": "B222",
+									"tags": [
+										"Criminal",
+										"Police",
+										"Spy",
+										"Street"
+									],
+									"difficulty": "dx/a",
+									"encumbrance_penalty_multiplier": 1,
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -5
+										},
+										{
+											"type": "dx",
+											"modifier": -5
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -5,
+										"level": 9,
+										"adjusted_level": 9,
+										"points": -9
+									},
+									"calc": {
+										"level": 11,
+										"rsl": "DX-1"
+									}
+								}
+							]
+						},
+						{
+							"id": "SL-3BuALfeZOk0rOv",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SCEidHN4E0CLg-X8L"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "S8zYHYTXfyz-gfzH4",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SAK9rKPW5VjISqWSd"
+					},
+					"name": "Utility",
+					"children": [
+						{
+							"id": "SAWTw17xe0vOe8e0D",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SVfbJWiQtNXJKLJiw"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sJCtNpJLMP_zISDhc",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sxglmNWmcsR5YcSDw"
+									},
+									"name": "Cooking",
+									"reference": "B185",
+									"tags": [
+										"Everyman"
+									],
+									"difficulty": "iq/a",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Cooking"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "iq",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Housekeeping"
+											},
+											"modifier": -5
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -5,
+										"level": 9,
+										"adjusted_level": 9,
+										"points": -9
+									},
+									"calc": {
+										"level": 13,
+										"rsl": "IQ-1"
+									}
+								},
+								{
+									"id": "s6DhnFVUBw_mrB5G6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sfZrwMVUibhbtdssl"
+									},
+									"name": "Housekeeping",
+									"reference": "B200",
+									"tags": [
+										"Everyman"
+									],
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -4,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 14,
+										"rsl": "IQ+0"
+									}
+								},
+								{
+									"id": "sP8JxjOOBYsalaTbU",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s6Yn2IClGb4i4LgOQ"
+									},
+									"name": "Observation",
+									"reference": "B211",
+									"tags": [
+										"Criminal",
+										"Military",
+										"Police",
+										"Spy",
+										"Street"
+									],
+									"difficulty": "per/a",
+									"defaults": [
+										{
+											"type": "per",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Shadowing"
+											},
+											"modifier": -5
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "per",
+										"modifier": -5,
+										"level": 7,
+										"adjusted_level": 7,
+										"points": -7
+									},
+									"calc": {
+										"level": 11,
+										"rsl": "Per-1"
+									}
+								}
+							]
+						},
+						{
+							"id": "SNPSLuloOO4MLLwAF",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SDBdCLVKg2IiJHFdA"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SjaRje2psROUQz3rP",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SuvLPhD9KcqOGSxtq"
+					},
+					"name": "Vehicle",
+					"children": [
+						{
+							"id": "Sf3Pt291RZswFxZZP",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SF91KO5ixuswMZ4yx"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sOlZ9k4NOWZLIFbuC",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sw6twMMqbSiWNaKtg"
+									},
+									"name": "Riding",
+									"reference": "B217",
+									"tags": [
+										"Animal"
+									],
+									"specialization": "Equines",
+									"difficulty": "dx/a",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Equines"
+											},
+											"modifier": -3
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "dx",
+										"modifier": -5,
+										"level": 7,
+										"adjusted_level": 7,
+										"points": -7
+									},
+									"calc": {
+										"level": 11,
+										"rsl": "DX-1"
+									}
+								}
+							]
+						},
+						{
+							"id": "Sh7BlCn6xzzh6S3yO",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SUe0N8LCtJMZMWJka"
+							},
+							"name": "Techniques"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "SA5JWLsDWJpQm7b5c",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Auxilliary Templates/Errebosian Fighting Styles/House Vermond Greatblade.gct",
+				"id": "Skqh1FwGj3muUeku4"
+			},
+			"name": "House Vermond Greatblade Style Skills",
+			"children": [
+				{
+					"id": "s3TT7IbVnKl1svnbr",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sFGzlIfgyVs82Qec9"
+					},
+					"name": "Two-Handed Sword",
+					"reference": "B209",
+					"tags": [
+						"Combat",
+						"Melee Combat",
+						"Weapon"
+					],
+					"difficulty": "dx/a",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "dx",
+							"modifier": -5
+						}
+					],
+					"points": 24,
+					"defaulted_from": {
+						"type": "dx",
+						"modifier": -5,
+						"level": 7,
+						"adjusted_level": 7,
+						"points": -7
+					},
+					"calc": {
+						"level": 18,
+						"rsl": "DX+6"
+					}
+				},
+				{
+					"id": "scPNKRglhUCmCSKnl",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sEMKLr_IOimbwGaDI"
+					},
+					"name": "Fast-Draw",
+					"reference": "B194,MA56",
+					"tags": [
+						"Combat",
+						"Melee Combat",
+						"Weapon"
+					],
+					"specialization": "Two-Handed Sword",
+					"difficulty": "dx/e",
+					"points": 1,
+					"calc": {
+						"level": 13,
+						"rsl": "DX+1"
+					}
+				},
+				{
+					"id": "s3mw6QHIIPXDm5DzH",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sX8y2AmeL5DLlQl17"
+					},
+					"name": "Acrobatics",
+					"reference": "B174,MA54",
+					"tags": [
+						"Athletic"
+					],
+					"difficulty": "dx/h",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -6
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Aerobatics"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Aquabatics"
+							},
+							"modifier": -4
+						}
+					],
+					"points": 12,
+					"defaulted_from": {
+						"type": "dx",
+						"modifier": -6,
+						"level": 6,
+						"adjusted_level": 6,
+						"points": -6
+					},
+					"calc": {
+						"level": 14,
+						"rsl": "DX+2"
+					}
+				},
+				{
+					"id": "SWqpEMY1nJuCt2lTS",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Auxilliary Templates/Errebosian Fighting Styles/House Vermond Greatblade.gct",
+						"id": "SWTVrTwNQtsmE-vpH"
+					},
+					"name": "Optional Skills",
+					"children": [
+						{
+							"id": "qOlfUks37udtU4RZr",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qFgL4crLjoyq31ASV"
+							},
+							"name": "Targeted Attack (@Skill@ @Attack@/Neck)",
+							"reference": "MA68",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Attack": "Ultra Greatsword Swing",
+								"Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Skill@"
+								},
+								"modifier": -5
+							},
+							"limit": -2,
+							"points": 4,
+							"calc": {
+								"level": 16,
+								"rsl": "-2"
+							}
+						},
+						{
+							"id": "qMQ-QozrvjfB3bw5W",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "qaGjjZQ44CkkSldej"
+							},
+							"name": "Whirlwind Attack",
+							"reference": "B232,MA89",
+							"tags": [
+								"Cinematic Techniques",
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Two-Handed Sword"
+								},
+								"modifier": -5
+							},
+							"limit": 0,
+							"points": 2,
+							"calc": {
+								"level": 14,
+								"rsl": "-4"
+							}
+						},
+						{
+							"id": "qp1wjpV1nxhKXSQv7",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qzgTuuqAJK80lqN6d"
+							},
+							"name": "Evade",
+							"reference": "MA71",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "a",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Acrobatics"
+								}
+							},
+							"limit": 5,
+							"points": 1,
+							"calc": {
+								"level": 15,
+								"rsl": "+1"
+							}
+						},
+						{
+							"id": "qOdJXht54K8dcEt3W",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qiYEUG-NHMy-HJ8xl"
+							},
+							"name": "Feint",
+							"reference": "MA73",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Unarmed or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Unarmed or Melee Weapon Skill@"
+								}
+							},
+							"limit": 4,
+							"points": 2,
+							"calc": {
+								"level": 18,
+								"rsl": "+0"
+							}
+						},
+						{
+							"id": "qrmllJeR6fP89IShP",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qPhpfUytXHeF4C7Az"
+							},
+							"name": "Sweep",
+							"reference": "MA81",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Unarmed or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Unarmed or Melee Weapon Skill@"
+								},
+								"modifier": -3
+							},
+							"limit": 0,
+							"points": 2,
+							"calc": {
+								"level": 16,
+								"rsl": "-2"
+							}
+						},
+						{
+							"id": "qKevTo2vjXmpvTu-l",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "q11aSGW0Y6yrbz_e5"
+							},
+							"name": "Disarming",
+							"reference": "B230,MA70",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Unarmed or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Unarmed or Melee Weapon Skill@"
+								}
+							},
+							"limit": 5,
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "skill_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "@Unarmed or Melee Weapon Skill@"
+										}
+									}
+								]
+							},
+							"points": 2,
+							"calc": {
+								"level": 18,
+								"rsl": "+0"
+							}
+						},
+						{
+							"id": "q9gosPjzBiqIc9_WL",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "q4dXeT1nQwBNKcZbG"
+							},
+							"name": "Ground Fighting",
+							"reference": "B231,MA73",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Combat Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Combat Skill@"
+								},
+								"modifier": -4
+							},
+							"limit": 0,
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "skill_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "@Combat Skill@"
+										}
+									}
+								]
+							},
+							"points": 2,
+							"calc": {
+								"level": 15,
+								"rsl": "-3"
+							}
+						},
+						{
+							"id": "qrtFD3XQVoZyNwgBO",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qcLWf520rmMiVCM35"
+							},
+							"name": "Armed Grapple",
+							"reference": "MA67",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Cloak or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Cloak or Melee Weapon Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 2,
+							"calc": {
+								"level": 17,
+								"rsl": "-1"
+							}
+						},
+						{
+							"id": "qPxOIMgIigRZi_ihv",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qHTLHHwV6tttISnVr"
+							},
+							"name": "Attack from Above",
+							"reference": "MA67",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Unarmed or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "a",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Unarmed or Melee Weapon Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 1,
+							"calc": {
+								"level": 17,
+								"rsl": "-1"
+							}
+						},
+						{
+							"id": "q9UkKKym9V1Zp4L2-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qK30rp5dlg9EmNj4P"
+							},
+							"name": "Back Strike",
+							"reference": "MA67",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Melee Weapon Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 2,
+							"calc": {
+								"level": 17,
+								"rsl": "-1"
+							}
+						},
+						{
+							"id": "qXkMBhgZpoaxwyrh8",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "ql0foEb2glOCsWYWH"
+							},
+							"name": "Low Fighting",
+							"reference": "MA77",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Combat Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Combat Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 2,
+							"calc": {
+								"level": 17,
+								"rsl": "-1"
+							}
+						},
+						{
+							"id": "qJnil4loVM1vOozVx",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "q8aKdq6bj2oMv--f3"
+							},
+							"name": "Retain Weapon",
+							"reference": "MA78",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Weapon Skill@"
+								}
+							},
+							"limit": 5,
+							"points": 2,
+							"calc": {
+								"level": 18,
+								"rsl": "+0"
+							}
+						},
+						{
+							"id": "qQPRu8Wn5ombIudq2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qBtk8PxdYs7FtkWkz"
+							},
+							"name": "Spinning Strike",
+							"reference": "MA79",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Melee Weapon Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 2,
+							"calc": {
+								"level": 17,
+								"rsl": "-1"
+							}
+						},
+						{
+							"id": "qwH33Kr1f7cntAyk-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qtVvajTv77ctY-oDx"
+							},
+							"name": "Springing Attack",
+							"reference": "MA87",
+							"tags": [
+								"Cinematic Techniques",
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"replacements": {
+								"Combat Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Combat Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 2,
+							"calc": {
+								"level": 17,
+								"rsl": "-1"
+							}
+						},
+						{
+							"id": "qIUIfsU9SnPIkAqcp",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "q3IZdh5JJYe44IZaP"
+							},
+							"name": "Timed Defense",
+							"reference": "MA89",
+							"tags": [
+								"Cinematic Techniques",
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"replacements": {
+								"Combat Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "parry",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Combat Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 2,
+							"calc": {
+								"level": 12,
+								"rsl": "-1"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "SqxQ5XUEhQsvnlG96",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+				"id": "SFIwCNzZ297bS-LQ7"
+			},
+			"name": "Mage Archetype Skills",
+			"children": [
+				{
+					"id": "SBxV8yBjOHRia7BHC",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SaiskfijpP8uGWH3o"
+					},
+					"name": "Combat",
+					"children": [
+						{
+							"id": "S_rtOIvJJpTiKoXCu",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SnQw3v2lxW0H4WqM5"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sox3-vLkhU9Jq35JP",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sOyWJEm6hrSyj4al_"
+									},
+									"name": "Innate Attack",
+									"reference": "B201",
+									"tags": [
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"specialization": "Beam",
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"modifier": -2
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "skill",
+										"name": {
+											"compare": "is",
+											"qualifier": "Innate Attack"
+										},
+										"specialization": {
+											"compare": "is",
+											"qualifier": "Gaze"
+										},
+										"modifier": -2,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 12,
+										"rsl": "DX+0"
+									}
+								},
+								{
+									"id": "svbHhOPmuHrFP-PjG",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "srCc5hZzKUhInxl3K"
+									},
+									"name": "Innate Attack",
+									"reference": "B201",
+									"tags": [
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"specialization": "Gaze",
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"modifier": -2
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "skill",
+										"name": {
+											"compare": "is",
+											"qualifier": "Innate Attack"
+										},
+										"specialization": {
+											"compare": "is",
+											"qualifier": "Breath"
+										},
+										"modifier": -2,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 12,
+										"rsl": "DX+0"
+									}
+								},
+								{
+									"id": "sO_HGa5DoTyKe5OXh",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s6rCvCSMxy5vSy3gd"
+									},
+									"name": "Innate Attack",
+									"reference": "B201",
+									"tags": [
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"specialization": "Breath",
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"modifier": -2
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "skill",
+										"name": {
+											"compare": "is",
+											"qualifier": "Innate Attack"
+										},
+										"specialization": {
+											"compare": "is",
+											"qualifier": "Projectile"
+										},
+										"modifier": -2,
+										"level": 10,
+										"adjusted_level": 10,
+										"points": -10
+									},
+									"calc": {
+										"level": 12,
+										"rsl": "DX+0"
+									}
+								},
+								{
+									"id": "sMXJ343GBt3BEVtta",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sJvwPKtI422-KNEiv"
+									},
+									"name": "Innate Attack",
+									"reference": "B201",
+									"tags": [
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"specialization": "Projectile",
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"modifier": -2
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "dx",
+										"modifier": -4,
+										"level": 8,
+										"adjusted_level": 8,
+										"points": -8
+									},
+									"calc": {
+										"level": 12,
+										"rsl": "DX+0"
+									}
+								}
+							]
+						},
+						{
+							"id": "SkLq2pAcQw3-gto6E",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S385F3SqFVir1mkuw"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SzwxpWKeZ8D1L7-CP",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SRkl4pz1Ak7vT5j5l"
+					},
+					"name": "Knowledge",
+					"children": [
+						{
+							"id": "SmrQAQgq06qVQPICN",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SgUaxHhqH51XNKy1-"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sX3N7-ev2IOwCUTqK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sGkpZOHz0g5ARAcej"
+									},
+									"name": "Thaumatology",
+									"reference": "B225",
+									"tags": [
+										"Magical",
+										"Occult"
+									],
+									"difficulty": "iq/vh",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -7
+										}
+									],
+									"points": 1,
+									"defaulted_from": {
+										"type": "iq",
+										"modifier": -7,
+										"level": 7,
+										"adjusted_level": 7,
+										"points": -7
+									},
+									"calc": {
+										"level": 14,
+										"rsl": "IQ+0"
+									}
+								}
+							]
+						},
+						{
+							"id": "SIfh8tqTL79SYD71y",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S6jVuLQgaGChjp3q9"
+							},
+							"name": "Techniques"
+						}
+					]
+				}
+			]
+		}
+	],
+	"spells": [
+		{
+			"id": "PdW-bgCckg0simOrp",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Archetype Templates/The Mage.gct",
+				"id": "POTPDFH6gYENiJ8Kt"
+			},
+			"name": "Healing Spells",
+			"children": [
+				{
+					"id": "piThOz2rsj1GkDz0a",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pa3BvhMG2R31rnvP1"
+					},
+					"name": "Lend Energy",
+					"reference": "M89",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1/pt",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "Permanent",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "empathy"
+								}
+							}
+						]
+					},
+					"points": 1,
+					"calc": {
+						"level": 15,
+						"rsl": "IQ+1"
+					}
+				},
+				{
+					"id": "pA_3W2GTMOGxsqmOU",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p0egxfyUPAzxaHzW0"
+					},
+					"name": "Recover Energy",
+					"reference": "M89",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Special",
+					"casting_cost": "0",
+					"maintenance_cost": "0",
+					"casting_time": "1 sec",
+					"duration": "Special",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "lend energy"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1,
+					"calc": {
+						"level": 15,
+						"rsl": "IQ+1"
+					}
+				}
+			]
+		},
+		{
+			"id": "PK4OibNlHdN3SPpPT",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Archetype Templates/The Mage.gct",
+				"id": "PgdVPI9PEbH_iw4Iw"
+			},
+			"name": "Knowledge Spells",
+			"children": [
+				{
+					"id": "pqDTXge2inIEV-daq",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pZS-gKursopjtli-7"
+					},
+					"name": "Detect Magic",
+					"reference": "M101",
+					"tags": [
+						"Knowledge"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Knowledge"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2",
+					"maintenance_cost": "-",
+					"casting_time": "5 sec",
+					"duration": "Instant",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (knowledge)"
+								}
+							}
+						]
+					},
+					"points": 1,
+					"calc": {
+						"level": 15,
+						"rsl": "IQ+1"
+					}
+				},
+				{
+					"id": "pPPr6uHEm3AeGjoDJ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pJHNnI-0SDE24qt3V"
+					},
+					"name": "Mage Sight",
+					"reference": "M102",
+					"tags": [
+						"Knowledge"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Knowledge"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "3",
+					"maintenance_cost": "2",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "detect magic"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1,
+					"calc": {
+						"level": 15,
+						"rsl": "IQ+1"
+					}
+				},
+				{
+					"id": "pjBBYMSG0psspaPcc",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pfdsKxo-SH31RU0sy"
+					},
+					"name": "Sense Mana",
+					"reference": "M101",
+					"tags": [
+						"Knowledge"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Knowledge"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Info",
+					"casting_cost": "3",
+					"maintenance_cost": "-",
+					"casting_time": "5 sec",
+					"duration": "Instant",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "detect magic"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1,
+					"calc": {
+						"level": 15,
+						"rsl": "IQ+1"
+					}
+				}
+			]
+		},
+		{
+			"id": "Pe0OypoAMSpqx4OXI",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Archetype Templates/The Mage.gct",
+				"id": "PI0NgU0i5cir7flH2"
+			},
+			"name": "Other Spells",
+			"local_notes": "Spend another 15 points on spells of your choice. These 15 points can also be spent on a magical style."
+		}
+	],
+	"equipment": [
+		{
+			"id": "ef9WJBUhRBZL32xrF",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Errebosian Equipment.eqp",
+				"id": "eDPSAvbQ0vkzMhO4l"
+			},
+			"description": "Ultra Greatsword",
+			"tech_level": "3",
+			"tags": [
+				"Melee Weapon"
+			],
+			"base_value": "1600",
+			"base_weight": "20",
+			"weapons": [
+				{
+					"id": "wAQloMSo-GC9B5Sfr",
+					"sv": 1,
+					"damage": {
+						"type": "cut",
+						"st": "sw",
+						"base": "5"
+					},
+					"strength": "14†",
+					"usage": "Swing",
+					"reach": "1-3",
+					"parry": "0U",
+					"block": "0",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Two-Handed Sword"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"level": 18,
+						"damage": "5d cut",
+						"parry": "13U",
+						"block": "13"
+					}
+				},
+				{
+					"id": "wYKZI6nxN7HFe_AUm",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "4"
+					},
+					"strength": "14†",
+					"usage": "Thrust",
+					"reach": "1-3",
+					"parry": "0U",
+					"block": "0",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Two-Handed Sword"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"level": 18,
+						"damage": "4d+1 cr",
+						"parry": "13U",
+						"block": "13"
+					}
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 1600,
+				"extended_value": 1600,
+				"weight": "20 lb",
+				"extended_weight": "20 lb"
+			}
+		}
+	],
+	"created_date": "2026-11-01T14:09:31-06:00",
+	"modified_date": "2026-11-13T23:42:58-06:00",
+	"calc": {
+		"swing": "2d+2",
+		"thrust": "2d",
+		"basic_lift": "80 lb",
+		"dodge_bonus": 1,
+		"parry_bonus": 1,
+		"block_bonus": 1,
+		"move": [
+			5,
+			4,
+			3,
+			2,
+			1
+		],
+		"dodge": [
+			9,
+			8,
+			7,
+			6,
+			5
+		]
+	}
+}

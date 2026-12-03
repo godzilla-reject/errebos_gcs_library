@@ -1,0 +1,942 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "By1BlGdNwAF5VtL92",
+	"name": "House Vermond Greatblade",
+	"traits": [
+		{
+			"id": "T2OO53PMsgyY39jf6",
+			"name": "Fighting Style: House Vermond Greatblade",
+			"children": [
+				{
+					"id": "tDGSvxrcUJcwEhUV9",
+					"name": "Style Familiarity: House Vermond Greatblade",
+					"base_points": 1,
+					"calc": {
+						"points": 1
+					}
+				},
+				{
+					"id": "Tk2uZHtobhqsVNkap",
+					"name": "Fighting Style Perks: House Vermond Greatblade",
+					"local_notes": "You can buy 1 Style Perk per 10 CP in Style skills and techniques",
+					"modifiers": [
+						{
+							"id": "mebH9KPE_avncy6s5",
+							"name": "Discount",
+							"cost_adj": "-1"
+						}
+					],
+					"children": [
+						{
+							"id": "tDsQxXu5liQOWidT_",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tWjd3khLNVuiesibK"
+							},
+							"name": "Quick-Sheathe (@Fast-Draw Specialty@)",
+							"reference": "PU2:7,HT249,MA51,GF21,TS40",
+							"local_notes": "Lets you use Fast-Draw to save one second when sheathing",
+							"tags": [
+								"Perk",
+								"Physical",
+								"Tactical Shooting"
+							],
+							"replacements": {
+								"Fast-Draw Specialty": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tq0MySpN5a8O73ZGQ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tJMSA5gnYfa0lZJ-w"
+							},
+							"name": "Weapon Adaptation (@Weapon@ to @Other Weapon@)",
+							"reference": "PU2:8",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Other Weapon": "Two-Handed Sword",
+								"Weapon": "Two-Handed Axe/Mace"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "t6siCTtyIL2x9bJ_8",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tc1i6GRxkwvo47aO6"
+							},
+							"name": "Twirl (@Weapon Skill@)",
+							"reference": "PU2:15",
+							"tags": [
+								"Mental",
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Weapon Skill": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tknXUlBHSrBX9mZCl",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tDn6oz2ln47j6zMJb"
+							},
+							"name": "Huge Weapons (ST)",
+							"reference": "PU2:6",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"points_per_level": 1,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 0,
+								"level": 1,
+								"current_level": 1
+							}
+						},
+						{
+							"id": "twLeEKfA41WuJtSwr",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tuyJF6-1dYoIqXmzh"
+							},
+							"name": "Flourish (@Weapon Skill@)",
+							"reference": "PU2:15",
+							"local_notes": "Intimidate at +4 with ready after kill/knockdown",
+							"tags": [
+								"Mental",
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Weapon Skill": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tEw59VVRt5MlFhc9x",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tq_W9nszVQayK7eXK"
+							},
+							"name": "Follow-Through (@Weapon Skill@)",
+							"reference": "PU2:15",
+							"local_notes": "Intimidate as free action after kill/knockdown",
+							"tags": [
+								"Mental",
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Weapon Skill": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tC7xIsUYeEwPR5R5V",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tqpGIhBcmJE--GPxo"
+							},
+							"name": "Huge Weapons (SM)",
+							"reference": "PU2:6",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"points_per_level": 1,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 0,
+								"level": 1,
+								"current_level": 1
+							}
+						},
+						{
+							"id": "tJD1nXI0GOG6nP31L",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "t9H_Ns0Ro-dbraHx0"
+							},
+							"name": "Improvised Weapons (@Weapon@)",
+							"reference": "MA50",
+							"local_notes": "Ignore skill penalties when wielding an improvised weapon",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Weapon": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tO1Avca-5tXwzeVC7",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tEZdqelJmsl7LDkOF"
+							},
+							"name": "Weapon Bond (@Specific Weapon@)",
+							"reference": "PU2:9",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tuiLG-1jKP5X5Dci2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tGjHBhOER5sffBa1W"
+							},
+							"name": "Grip Mastery (@Weapon@)",
+							"reference": "MA50",
+							"local_notes": "Lets you change grip as a free action",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Weapon": "Greatsword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tFim5uG3IzhF-WY_j",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tGjHBhOER5sffBa1W"
+							},
+							"name": "Grip Mastery (@Weapon@)",
+							"reference": "MA50",
+							"local_notes": "Lets you change grip as a free action",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Weapon": "Ultra Greatsword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tl3v_ot-Q_D63vwzz",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "t_RL6xlkxSHm6IR0a"
+							},
+							"name": "Exotic Weapon Training (@Weapon@)",
+							"reference": "MA50",
+							"local_notes": "Lets you ignore built-in penalties for a particular weapon",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Weapon": "Ultra Greatsword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tpNQ3E3E35wU0lLti",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tEi7saggAk_rWb3e6"
+							},
+							"name": "Unique Technique (@Technique@)",
+							"reference": "MA52",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Technique": "Targeted Attack (Neck)"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tGKfxTdHFnv-cD6cN",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tXhB1YEtxrzarLhO6"
+							},
+							"name": "Armor Familiarity (@Skill@)",
+							"reference": "MA49",
+							"local_notes": "Let you ignore one encumbrance level",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Skill": "Two-Handed Sword"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "Skqh1FwGj3muUeku4",
+			"name": "House Vermond Greatblade Style Skills",
+			"children": [
+				{
+					"id": "S5IFg9Mn7WsPcfJJL",
+					"name": "Required Skills",
+					"template_picker": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 4
+						}
+					},
+					"children": [
+						{
+							"id": "spM7GspSB1MRc3YMC",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "sFGzlIfgyVs82Qec9"
+							},
+							"name": "Two-Handed Sword",
+							"reference": "B209",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "dx/a",
+							"defaults": [
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Broadsword"
+									},
+									"modifier": -4
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Force Sword"
+									},
+									"modifier": -4
+								},
+								{
+									"type": "dx",
+									"modifier": -5
+								}
+							],
+							"points": 1
+						},
+						{
+							"id": "sSC3w6TfV8mHZGJBU",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "shtDdl5thrvKSnJHf"
+							},
+							"name": "Brawling",
+							"reference": "B182,MA55",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "dx/e",
+							"features": [
+								{
+									"type": "weapon_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									},
+									"level": {
+										"compare": "at_least",
+										"qualifier": 2
+									},
+									"amount": 1,
+									"per_die": true
+								}
+							],
+							"points": 1
+						},
+						{
+							"id": "svrulZADPQIQu8pCK",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "sEMKLr_IOimbwGaDI"
+							},
+							"name": "Fast-Draw",
+							"reference": "B194,MA56",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"specialization": "Two-Handed Sword",
+							"difficulty": "dx/e",
+							"points": 1
+						},
+						{
+							"id": "sbDiwr168S2y8xkg5",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "sX8y2AmeL5DLlQl17"
+							},
+							"name": "Acrobatics",
+							"reference": "B174,MA54",
+							"tags": [
+								"Athletic"
+							],
+							"difficulty": "dx/h",
+							"defaults": [
+								{
+									"type": "dx",
+									"modifier": -6
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Aerobatics"
+									},
+									"modifier": -4
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Aquabatics"
+									},
+									"modifier": -4
+								}
+							],
+							"points": 1
+						}
+					]
+				},
+				{
+					"id": "SWTVrTwNQtsmE-vpH",
+					"name": "Optional Skills",
+					"children": [
+						{
+							"id": "qz1dQPx_3PJm5Z5s9",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "qaGjjZQ44CkkSldej"
+							},
+							"name": "Whirlwind Attack",
+							"reference": "B232,MA89",
+							"tags": [
+								"Cinematic Techniques",
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Two-Handed Sword"
+								},
+								"modifier": -5
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qpCuOX7utppli3fBV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qzgTuuqAJK80lqN6d"
+							},
+							"name": "Evade",
+							"reference": "MA71",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "a",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Acrobatics"
+								}
+							},
+							"limit": 5,
+							"points": 1
+						},
+						{
+							"id": "qRikrCs2125bAjta6",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qiYEUG-NHMy-HJ8xl"
+							},
+							"name": "Feint",
+							"reference": "MA73",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Unarmed or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Unarmed or Melee Weapon Skill@"
+								}
+							},
+							"limit": 4,
+							"points": 1
+						},
+						{
+							"id": "qOpVQvEH7xAb0mdz1",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qPhpfUytXHeF4C7Az"
+							},
+							"name": "Sweep",
+							"reference": "MA81",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Unarmed or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Unarmed or Melee Weapon Skill@"
+								},
+								"modifier": -3
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qhnblNWclzsytxcBU",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "q11aSGW0Y6yrbz_e5"
+							},
+							"name": "Disarming",
+							"reference": "B230,MA70",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Unarmed or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Unarmed or Melee Weapon Skill@"
+								}
+							},
+							"limit": 5,
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "skill_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "@Unarmed or Melee Weapon Skill@"
+										}
+									}
+								]
+							},
+							"points": 1
+						},
+						{
+							"id": "qSPF5-EStauP5DA_c",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "q4dXeT1nQwBNKcZbG"
+							},
+							"name": "Ground Fighting",
+							"reference": "B231,MA73",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Combat Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Combat Skill@"
+								},
+								"modifier": -4
+							},
+							"limit": 0,
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "skill_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "@Combat Skill@"
+										}
+									}
+								]
+							},
+							"points": 1
+						},
+						{
+							"id": "qu1EiYxGN21z3UouI",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qcLWf520rmMiVCM35"
+							},
+							"name": "Armed Grapple",
+							"reference": "MA67",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Cloak or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Cloak or Melee Weapon Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qS3AmzghVmy8St8Sp",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qHTLHHwV6tttISnVr"
+							},
+							"name": "Attack from Above",
+							"reference": "MA67",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Unarmed or Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "a",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Unarmed or Melee Weapon Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qbislNQm5BeGHeqvE",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qK30rp5dlg9EmNj4P"
+							},
+							"name": "Back Strike",
+							"reference": "MA67",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Melee Weapon Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qrXGD993qKDuUJc3V",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "ql0foEb2glOCsWYWH"
+							},
+							"name": "Low Fighting",
+							"reference": "MA77",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Combat Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Combat Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qj51jHjYIukkv8Ldl",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "q8aKdq6bj2oMv--f3"
+							},
+							"name": "Retain Weapon",
+							"reference": "MA78",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Weapon Skill@"
+								}
+							},
+							"limit": 5,
+							"points": 1
+						},
+						{
+							"id": "qc4_SUK4v9Fe9L4xd",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qBtk8PxdYs7FtkWkz"
+							},
+							"name": "Spinning Strike",
+							"reference": "MA79",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"replacements": {
+								"Melee Weapon Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Melee Weapon Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qZ6UElD6apwqad5ds",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qtVvajTv77ctY-oDx"
+							},
+							"name": "Springing Attack",
+							"reference": "MA87",
+							"tags": [
+								"Cinematic Techniques",
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"replacements": {
+								"Combat Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Combat Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qFicDb62QuSCSF2mG",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "q3IZdh5JJYe44IZaP"
+							},
+							"name": "Timed Defense",
+							"reference": "MA89",
+							"tags": [
+								"Cinematic Techniques",
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"replacements": {
+								"Combat Skill": "Two-Handed Sword"
+							},
+							"difficulty": "h",
+							"default": {
+								"type": "parry",
+								"name": {
+									"compare": "is",
+									"qualifier": "@Combat Skill@"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 1
+						}
+					]
+				}
+			]
+		}
+	]
+}

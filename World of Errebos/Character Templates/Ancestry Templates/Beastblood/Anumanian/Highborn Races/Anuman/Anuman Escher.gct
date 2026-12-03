@@ -1,0 +1,1159 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BolcObiTZMw1b0Er5",
+	"name": "Anuman Escher",
+	"target_points": {
+		"max": 50
+	},
+	"traits": [
+		{
+			"id": "Tt2tUiSBTi0NdukrB",
+			"name": "Anuman Escher",
+			"ancestry": "Human",
+			"container_type": "ancestry",
+			"children": [
+				{
+					"id": "Te4VvaIreQQNCM9WC",
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "tCQ9TpbDB8IwgHIFm",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tpnv8EEpAS6Er2pwK"
+							},
+							"name": "Magery",
+							"reference": "B66",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "mjHTZrys3RRY5A-KX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mtwqU3fcOaem8bFIH"
+									},
+									"name": "Dance",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mzF_JbXupwpQ3u2w1",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mG_rA5DrXWcLN8dZF"
+									},
+									"name": "Dark-Aspected",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mifJZ1Ufl0Q4nxxV6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "meoXcTrcKPP1HMolT"
+									},
+									"name": "Day-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m2qg9HnaJM6KzxgtI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJoCDS10Dkj6fKZT-"
+									},
+									"name": "Musical",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mXm3TZKl1ci3GDi3a",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwfZ4hw25U-iVWCdM"
+									},
+									"name": "Night-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mSLzP7zEEjumWgZFI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mN8R9OfbWfzCzuG3Z"
+									},
+									"name": "One College",
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mpWbhr1Wa-_xAmCDJ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPWIeUq0LCgtchmGn"
+									},
+									"name": "Solitary",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "msE4pqumfW08IZmnV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9blqDrTqxaidYCW2"
+									},
+									"name": "Song",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "thaumatology"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 25,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
+					"calc": {
+						"points": 25
+					}
+				},
+				{
+					"id": "TNpQtfEhjpg4hE6mV",
+					"name": "Attributes",
+					"container_type": "attributes",
+					"children": [
+						{
+							"id": "twR13-Gr7NIA828Kb",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t1w1RFcFceKR2T9_e"
+							},
+							"name": "Increased Intelligence",
+							"reference": "B15",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Mental"
+							],
+							"points_per_level": 20,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "iq",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 40,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
+					"calc": {
+						"points": 40
+					}
+				},
+				{
+					"id": "ThP39_zK9n5ojyQA0",
+					"name": "Disadvantages",
+					"children": [
+						{
+							"id": "t4MKmCtpQaxtEuSje",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t0ro1CL8F4OznP2Iq"
+							},
+							"name": "Cold-Blooded",
+							"reference": "B127",
+							"local_notes": "Under 65-degrees",
+							"tags": [
+								"Disadvantage",
+								"Exotic",
+								"Physical"
+							],
+							"base_points": -10,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to HT to resist the effects of temperature",
+									"amount": 2
+								}
+							],
+							"calc": {
+								"points": -10
+							}
+						},
+						{
+							"id": "t6HqmG_3M4III_vlp",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tSiOKuvTJkqJhuRrI"
+							},
+							"name": "Lecherousness",
+							"reference": "B142",
+							"local_notes": "Make a self-control roll whenever you have more than the briefest contact with an appealing member of the sex you find attractive, at -5 if this person is Handsome/Beautiful, or at -10 if Very Handsome/Very Beautiful. If you fail, you must make a “pass” using whatever wiles and skills you can bring to bear.",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"cr": 12,
+							"base_points": -15,
+							"calc": {
+								"points": -15
+							}
+						},
+						{
+							"id": "tea00Ko6fJ810gkl-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tSSmnBdJ1f7mFMRL5"
+							},
+							"name": "Social Stigma (@Stigma@)",
+							"reference": "B155",
+							"tags": [
+								"Disadvantage",
+								"Social"
+							],
+							"replacements": {
+								"Stigma": "Escher"
+							},
+							"modifiers": [
+								{
+									"id": "mS4zyU8Cz5PNEUcEg",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m1qBM9x_PEavPrf98"
+									},
+									"name": "Obvious from your appearance, dress or manner",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "from anyone who sees you",
+											"amount": -1,
+											"per_level": true
+										}
+									]
+								},
+								{
+									"id": "mvKSNXvBbb1R0vofk",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m4DMhOwPUTjfeu5J_"
+									},
+									"name": "Obvious from your speech",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "from anyone who hears you speak",
+											"amount": -1,
+											"per_level": true
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "m4auuRmK3aPlocztF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mGWOQXKSuMPA_MG9Q"
+									},
+									"name": "Easily learned by anyone who cares to check up on you",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "from anyone who cares to check up on you",
+											"amount": -1,
+											"per_level": true
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mBk5z3djYJKe-vHTY",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m6rvmjGelet0oWvKO"
+									},
+									"name": "Public Denouncement",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "from everryone you meet",
+											"amount": -1,
+											"per_level": true
+										}
+									],
+									"disabled": true
+								}
+							],
+							"points_per_level": -5,
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": -10,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
+					"calc": {
+						"points": -35
+					}
+				},
+				{
+					"id": "T79jFkONDO4hosEVz",
+					"name": "Features",
+					"children": [
+						{
+							"id": "tw4l4qnKN_yZ5-rbb",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Template Toolkit/Template Toolkit 2 - Races/Template Toolkit 2 - Races Traits.adq",
+								"id": "t-L4J01_YfuM1dAvC"
+							},
+							"name": "Tail",
+							"reference": "TT2:12",
+							"tags": [
+								"Exotic",
+								"Feature",
+								"Physical"
+							],
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TK_xl6fxB086aOT-I",
+					"name": "Languages and Culture",
+					"children": [
+						{
+							"id": "tUBjgBsiQtnXUKn-G",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "toXBQ8q4Nek5lsLPF"
+							},
+							"name": "Cultural Familiarity (@Native Culture@)",
+							"reference": "B23",
+							"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+							"tags": [
+								"Advantage",
+								"Mental"
+							],
+							"replacements": {
+								"Native Culture": "Anuman"
+							},
+							"modifiers": [
+								{
+									"id": "mLmitqG5DcqrpZ_Xk",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m2NchOqhS7uI1eNRx"
+									},
+									"name": "Alien",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "moMETJ-o9ePc12D_2",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgnNtq3ZgVTuwYN_S"
+									},
+									"name": "Native",
+									"cost_adj": "-1"
+								}
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tJcZg668WG4iEoqoN",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tw1Ad0oSMw2ATM4X1"
+							},
+							"name": "Language: @Native Language@",
+							"reference": "B24",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										},
+										"level": {
+											"compare": "at_least"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Native Language": "Anumian"
+							},
+							"modifiers": [
+								{
+									"id": "mSw-lpjdMRPFP9pi4",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mV63Dck2I2wOKX_p7"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-6"
+								},
+								{
+									"id": "m79VaXw5ONXr2kCj_",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mIBYOqhLaft504czt"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mHvL9PskLjQCfoWvA",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mNZGhDJ2TwbycuhR5"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "muo7fvlm84r5vCcPp",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3lmFOfj6clz8tTG-"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mRXY9Pr3s4L3WfdPs",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mKoqpVF_xjeufXg9Y"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								},
+								{
+									"id": "maEmhwh_K8I3xy2dk",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mRo0AcD8wxuNwUSBB"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mzMzI19SSXw5TpxnV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfwoP1n10PvXvv3qE"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mt6CxpAVFvMOsLkX_",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "muhrighhZefzOnVbU"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mcqN-K1VXqy8K8-2w",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZfp6UZcSefbQ7dDS"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T7YL-agfO-TRvOMDZ",
+					"name": "Perks",
+					"children": [
+						{
+							"id": "tKUaTTT0hTmSUPLo6",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tBqVpfTuEOBrDvL-5"
+							},
+							"name": "Parthenogenesis",
+							"reference": "PU2:11",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						},
+						{
+							"id": "toW1yLUrKXKnjPr8B",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tBvYa-uWeTqVsjXDW"
+							},
+							"name": "Reproductive Control (Reabsorption)",
+							"reference": "PU2:12",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						},
+						{
+							"id": "t9HePdU1M-TtIrdWG",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tyITpvZIPQv_8zXd-"
+							},
+							"name": "Reproductive Control (Fertility Control)",
+							"reference": "PU2:12",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						},
+						{
+							"id": "tWIfyYt0W22-0rusP",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tAUJQw0dZLZnW9YMh"
+							},
+							"name": "Scales",
+							"reference": "PU2:12",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						},
+						{
+							"id": "t2Uw2YDSCwyDDKjQn",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "t2KyL9YyIBewmC1IP"
+							},
+							"name": "Cross-Species Surrogacy (@Species@)",
+							"reference": "PU2:10",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"replacements": {
+								"Species": "All"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 5
+					}
+				},
+				{
+					"id": "ToIFvncStMpUqI7xg",
+					"name": "Quirks",
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 35
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "S601jInUWjBKSbCuw",
+			"name": "Anuman Escher Skills",
+			"children": [
+				{
+					"id": "SraXOuhTqLsuEAYc7",
+					"name": "Knowledge",
+					"children": [
+						{
+							"id": "sz2YDz8tcE4YHSYIG",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "sePdAhg_rh816Jh8v"
+							},
+							"name": "Bioengineering",
+							"reference": "B180",
+							"tags": [
+								"Design",
+								"Invention"
+							],
+							"specialization": "Genetic Engineering",
+							"difficulty": "iq/h",
+							"defaults": [
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Biology"
+									},
+									"modifier": -5
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Bioengineering"
+									},
+									"modifier": -4
+								}
+							],
+							"tech_level": "",
+							"points": 5
+						}
+					]
+				}
+			]
+		}
+	],
+	"spells": [
+		{
+			"id": "P84nTtm6XYYVH1j7p",
+			"name": "Anuman Escher Spells",
+			"children": [
+				{
+					"id": "p20LLEGCM90iQZcBV",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Bio-Tech/Bio-Tech Spells.spl",
+						"id": "px1ehCWIdhOJTugcC"
+					},
+					"name": "Genomancy",
+					"reference": "BT31",
+					"difficulty": "iq/h",
+					"college": [
+						"Knowledge"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Information",
+					"casting_cost": "1",
+					"casting_time": "1 sec",
+					"duration": "Instant",
+					"points": 1
+				},
+				{
+					"id": "pJ-633qJMlT5JPN5d",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Bio-Tech/Bio-Tech Spells.spl",
+						"id": "pmAn8tEbUOh_8McHT"
+					},
+					"name": "Accelerate Pregnancy",
+					"reference": "BT30",
+					"difficulty": "iq/h",
+					"college": [
+						"Body Control"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "20+10/2x",
+					"casting_time": "20 sec",
+					"duration": "Permanent",
+					"points": 1
+				},
+				{
+					"id": "plYEkJTfQ-3C1Htat",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Bio-Tech/Bio-Tech Spells.spl",
+						"id": "pms9q6pXG2fhCfahC"
+					},
+					"name": "Analyze Heredity",
+					"reference": "BT30",
+					"difficulty": "iq/h",
+					"college": [
+						"Knowledge"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Information",
+					"casting_cost": "3",
+					"casting_time": "1 sec",
+					"duration": "Instant",
+					"points": 1
+				},
+				{
+					"id": "pvB23VCqS5gvi2sfd",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pvW3KqDMeVcXnwQ83"
+					},
+					"name": "Alter Voice",
+					"reference": "M41",
+					"tags": [
+						"Body Control",
+						"Sound"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Body Control",
+						"Sound"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"resist": "HT",
+					"casting_cost": "2",
+					"maintenance_cost": "2",
+					"casting_time": "1 min",
+					"duration": "1 hr",
+					"prereq_count": 8,
+					"points": 1
+				},
+				{
+					"id": "pUmp6wliKgFvVf5Ph",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Bio-Tech/Bio-Tech Spells.spl",
+						"id": "pa5aowCe6XLpVJsDb"
+					},
+					"name": "Transfer Pregnancy",
+					"reference": "BT32",
+					"local_notes": "Resisted by HT; Cost: 2x if to or from artificial container, 3x if recipient is male",
+					"difficulty": "iq/h",
+					"college": [
+						"Body Control"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "4+",
+					"casting_time": "1 sec",
+					"duration": "Instant",
+					"points": 1
+				},
+				{
+					"id": "p6efKj66uuZw7uTiy",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Bio-Tech/Bio-Tech Spells.spl",
+						"id": "p3yfbKQGqCU2A4V-P"
+					},
+					"name": "Manipulate DNA",
+					"reference": "BT32",
+					"difficulty": "iq/vh",
+					"college": [
+						"Technological"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "8",
+					"casting_time": "5 min",
+					"duration": "1 week",
+					"points": 1
+				},
+				{
+					"id": "pZM4mVBHg-N9RvJpb",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Bio-Tech/Bio-Tech Spells.spl",
+						"id": "pzorFEdXV-iCyuEGU"
+					},
+					"name": "Sequence DNA",
+					"reference": "BT32",
+					"difficulty": "iq/vh",
+					"college": [
+						"Technological"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Information",
+					"casting_cost": "6",
+					"casting_time": "5 min",
+					"duration": "1 week",
+					"points": 1
+				},
+				{
+					"id": "pg1FKTxDxaVRh91PJ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Bio-Tech/Bio-Tech Spells.spl",
+						"id": "pejeeXzYG2g8hCg0B"
+					},
+					"name": "Spellgraft",
+					"reference": "BT32",
+					"difficulty": "iq/vh",
+					"college": [
+						"Enchantment"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Enchantment",
+					"casting_cost": "1/2 item cost",
+					"casting_time": "1 sec",
+					"duration": "Instant",
+					"points": 1
+				},
+				{
+					"id": "p-XPiCa-Cj9eOa5Lq",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pnUN1YMx6fFXlqi0-"
+					},
+					"name": "Alter Visage",
+					"reference": "M41",
+					"tags": [
+						"Body Control"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Body Control"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"resist": "HT",
+					"casting_cost": "4",
+					"maintenance_cost": "3",
+					"casting_time": "1 min",
+					"duration": "1 hr",
+					"prereq_count": 9,
+					"points": 1
+				},
+				{
+					"id": "p0SOcIxRHhTOYNiwD",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pHUe5QHxcoqszknUq"
+					},
+					"name": "Alter Body",
+					"reference": "M41",
+					"tags": [
+						"Body Control"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Body Control"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"resist": "HT",
+					"casting_cost": "8",
+					"maintenance_cost": "6",
+					"casting_time": "2 min",
+					"duration": "1 hr",
+					"prereq_count": 10,
+					"points": 1
+				}
+			]
+		}
+	],
+	"notes": [
+		{
+			"id": "n5P8OFV84LWItIXbu",
+			"markdown": "The Escher clade of Anumans are specifically adapted to be highly capable biomancers and healers. They serve as the breeding sect of the Anumans, keeping the population at correct number."
+		}
+	],
+	"body_type": {
+		"name": "Humanoid, Tailed",
+		"roll": "3d",
+		"locations": [
+			{
+				"id": "eye",
+				"choice_name": "Eyes",
+				"table_name": "Eyes",
+				"hit_penalty": -9,
+				"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
+				"calc": {
+					"roll_range": "-"
+				}
+			},
+			{
+				"id": "skull",
+				"choice_name": "Skull",
+				"table_name": "Skull",
+				"slots": 2,
+				"hit_penalty": -7,
+				"dr_bonus": 2,
+				"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
+				"calc": {
+					"roll_range": "3-4"
+				}
+			},
+			{
+				"id": "face",
+				"choice_name": "Face",
+				"table_name": "Face",
+				"slots": 1,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
+				"calc": {
+					"roll_range": "5"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Right Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "6-7"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Right Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "8"
+				}
+			},
+			{
+				"id": "torso",
+				"choice_name": "Torso",
+				"table_name": "Torso",
+				"slots": 2,
+				"calc": {
+					"roll_range": "9-10"
+				}
+			},
+			{
+				"id": "groin",
+				"choice_name": "Groin",
+				"table_name": "Groin",
+				"slots": 1,
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
+				"calc": {
+					"roll_range": "11"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Left Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "12"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Left Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "13-14"
+				}
+			},
+			{
+				"id": "hand",
+				"choice_name": "Hand",
+				"table_name": "Hand",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
+				"calc": {
+					"roll_range": "15"
+				}
+			},
+			{
+				"id": "foot",
+				"choice_name": "Foot",
+				"table_name": "Foot",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "16"
+				}
+			},
+			{
+				"id": "neck",
+				"choice_name": "Neck",
+				"table_name": "Neck",
+				"slots": 2,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
+				"calc": {
+					"roll_range": "17-18"
+				}
+			},
+			{
+				"id": "vitals",
+				"choice_name": "Vitals",
+				"table_name": "Vitals",
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
+				"calc": {
+					"roll_range": "-"
+				}
+			},
+			{
+				"id": "tail",
+				"choice_name": "Tail",
+				"table_name": "Tail",
+				"slots": 2,
+				"hit_penalty": -3,
+				"description": "If a tail counts as an Extra Arm or a Striker, or is a fish\ntail, treat it as a limb (arm, leg) for crippling purposes;\notherwise, treat it as an extremity (hand, foot). A crippled\ntail affects balance. For a ground creature, this gives -1\nDX. For a swimmer or flyer, this gives -2 DX and halves\nMove. If the creature has no tail, or a very short one (like\na rabbit), treat as torso.",
+				"calc": {
+					"roll_range": "19-20"
+				}
+			}
+		]
+	}
+}

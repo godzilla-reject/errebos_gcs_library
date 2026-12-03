@@ -1,0 +1,199 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BzYysdGp_9m9eal_i",
+	"name": "The Liar Template",
+	"reference_highlight": "Birth-range: Emperor's Noon to War's Hold",
+	"local_notes": "Date Range: 1st of Mensis Seval to 24th of Star's Fall.",
+	"target_points": {
+		"max": 25
+	},
+	"traits": [
+		{
+			"id": "T40PHZRfo4fFwU5ka",
+			"name": "The Liar Constellation",
+			"children": [
+				{
+					"id": "tW7eBcd36AQMd6T8q",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tI6dwoBoTEQ-gfy0a"
+					},
+					"name": "Social Chameleon",
+					"reference": "B86",
+					"local_notes": "Exempt from reaction penalties due to differences in Rank or Status",
+					"tags": [
+						"Advantage",
+						"Mental"
+					],
+					"base_points": 5,
+					"features": [
+						{
+							"type": "reaction_bonus",
+							"situation": "from those who demand respect in situations where there would be no penalties due to differences in Rank or Status",
+							"amount": 1
+						}
+					],
+					"calc": {
+						"points": 5
+					}
+				},
+				{
+					"id": "tb6MupXCpEnKekPIV",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "t9xaV_eOxA05zZ854"
+					},
+					"name": "Pitiable",
+					"reference": "B22",
+					"tags": [
+						"Advantage",
+						"Physical",
+						"Social"
+					],
+					"base_points": 5,
+					"features": [
+						{
+							"type": "reaction_bonus",
+							"situation": "from those who consider you to be in a position of helplessness, weakness, or need (which never includes those with the Callous disadvantage)",
+							"amount": 3
+						}
+					],
+					"calc": {
+						"points": 5
+					}
+				},
+				{
+					"id": "tEWrPK4Zq6q056IoA",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Power Ups/Power Ups Traits.adq",
+						"id": "tXRvXWOP4bu4N3H-Q"
+					},
+					"name": "Talent (Talker)",
+					"reference": "PU3:16",
+					"tags": [
+						"Advantage",
+						"Mental",
+						"Talent"
+					],
+					"modifiers": [
+						{
+							"id": "M9ywey1YueRIfh50d",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "MmlUF0ioIFuQIYu8x"
+							},
+							"name": "Benefits",
+							"children": [
+								{
+									"id": "mK8cWu0Ghn492TgBL",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Power Ups/Power Ups Traits.adq",
+										"id": "mAIX256P8G58iLZcK"
+									},
+									"name": "Reaction Bonus",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "From investigators and anybody hiring you to investigate.",
+											"amount": 1,
+											"per_level": true
+										}
+									]
+								},
+								{
+									"id": "m1D4M1HjVu0tcdyUN",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Power Ups/Power Ups Traits.adq",
+										"id": "mRFqRwekb5S1IsZYh"
+									},
+									"name": "Alternative Benefit",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "Bonus to resist verbal influence attempts",
+											"amount": 1,
+											"per_level": true
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"points_per_level": 5,
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Detect Lies"
+							},
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Diplomacy"
+							},
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Fast-Talk"
+							},
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Savoir-Faire"
+							},
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 3,
+					"calc": {
+						"points": 15,
+						"level": 3,
+						"current_level": 3
+					}
+				}
+			],
+			"calc": {
+				"points": 25
+			}
+		}
+	]
+}

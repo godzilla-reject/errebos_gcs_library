@@ -1,0 +1,18 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BzYysdGp_9m9eal_i",
+	"name": "General Constellation Template",
+	"target_points": {
+		"max": 25
+	},
+	"traits": [
+		{
+			"id": "T40PHZRfo4fFwU5ka",
+			"name": "[[Name]] Constellation",
+			"calc": {
+				"points": 0
+			}
+		}
+	]
+}

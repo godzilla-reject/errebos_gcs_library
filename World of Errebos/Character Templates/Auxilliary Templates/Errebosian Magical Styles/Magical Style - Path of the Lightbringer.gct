@@ -1,0 +1,5071 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BSJe4SfLJCdHESk-g",
+	"name": "Magical Style - Path of the Lightbringer",
+	"traits": [
+		{
+			"id": "TDCBDvYcAOC4O6MTO",
+			"name": "Magical Style: Path of the Lightbringer",
+			"local_notes": "Style Prerequisites: Magery 1",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Magery"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"children": [
+				{
+					"id": "tyXPeAGd-oCE00hIT",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Thaumatology/Thaumatology Magical Styles/Magical Style - The Onyx Path.gct",
+						"id": "t86yqCSJEhIBicGrQ"
+					},
+					"name": "Magical Style Familiarity: Path of the Lightbringer",
+					"base_points": 1,
+					"calc": {
+						"points": 1
+					}
+				},
+				{
+					"id": "TbY3aX4ur4_pSdMfR",
+					"name": "Magical Style Perks: Path of the Lightbringer",
+					"local_notes": "You can buy 1 Style Perk per 10 CP in Style spells in addition to 1 General Magical Perk per 20 CP in other spells.",
+					"modifiers": [
+						{
+							"id": "mMXLGqyRRmxd8Eio2",
+							"name": "Discount",
+							"cost_adj": "-1"
+						}
+					],
+					"disabled": true,
+					"children": [
+						{
+							"id": "tUWbenasHAvfG4Flw",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "t-iBkh8ZRlYB5b9Hu"
+							},
+							"name": "Rote Alchemy (@Elixir@)",
+							"reference": "TMS29",
+							"local_notes": "Can brew one specific elixir without knowing Alchemy",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Elixir": "Alchemical Antidote"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tCfYx0Md9OI3wag1N",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "tuzwV4J8SsyOKB63O"
+							},
+							"name": "Improvised Magic (@School@)",
+							"reference": "TMS25",
+							"local_notes": "Switches on Spell Defaults (Thau 38) for the magic style",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"School": "Path of the Lightbringer"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tXquGKBGQIGzywvQg",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "t-iBkh8ZRlYB5b9Hu"
+							},
+							"name": "Rote Alchemy (@Elixir@)",
+							"reference": "TMS29",
+							"local_notes": "Can brew one specific elixir without knowing Alchemy",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Elixir": "Eternal Rest"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tV0Z6sqAgsJDZk9lU",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "t-iBkh8ZRlYB5b9Hu"
+							},
+							"name": "Rote Alchemy (@Elixir@)",
+							"reference": "TMS29",
+							"local_notes": "Can brew one specific elixir without knowing Alchemy",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Elixir": "Healing"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tVtgnieo-Hw-_N1WP",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "t-iBkh8ZRlYB5b9Hu"
+							},
+							"name": "Rote Alchemy (@Elixir@)",
+							"reference": "TMS29",
+							"local_notes": "Can brew one specific elixir without knowing Alchemy",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Elixir": "Health"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "t1a_XWqg0l5PgG1N7",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "t-iBkh8ZRlYB5b9Hu"
+							},
+							"name": "Rote Alchemy (@Elixir@)",
+							"reference": "TMS29",
+							"local_notes": "Can brew one specific elixir without knowing Alchemy",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Elixir": "Reanimation"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tj89UJWSNnqUwvklH",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "tap0qlrqxI0EYLczA"
+							},
+							"name": "Intuitive Cantrip, Corpse Smart",
+							"reference": "TMS26",
+							"local_notes": "Recognize undead on sight",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "t12RYFLJhAW4kP2mf",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "t-iBkh8ZRlYB5b9Hu"
+							},
+							"name": "Rote Alchemy (@Elixir@)",
+							"reference": "TMS29",
+							"local_notes": "Can brew one specific elixir without knowing Alchemy",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Elixir": "Regeneration"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tVZfGNlhwaYI8jKoP",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "tvjY2yFKkk5gc9cTK"
+							},
+							"name": "Mundane Magic (@Spell@ as @Skill@)",
+							"reference": "TMS28",
+							"local_notes": "Can cast spell that appears to be use of mundane skill",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Skill": "First Aid",
+								"Spell": "Healing"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tuzroMLFCioQmyG5k",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "tZE9llOeOII0FWX1M"
+							},
+							"name": "Mana Compensation (@School@)",
+							"reference": "TMS27",
+							"local_notes": "Penalty for casting in low mana area is 1 less",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"School": "Healing"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tPlFIuNMDqSAvYEo2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "t-iBkh8ZRlYB5b9Hu"
+							},
+							"name": "Rote Alchemy (@Elixir@)",
+							"reference": "TMS29",
+							"local_notes": "Can brew one specific elixir without knowing Alchemy",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Elixir": "Pain Resistance"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tFVgAcDkZB0RIqvyd",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "tq05z3szH9z5lw2gs"
+							},
+							"name": "Extra Option, Stabilizing Skill (@Skill@, @College@)",
+							"reference": "TMS24",
+							"local_notes": "Can use mundane skill to avoid critical failures for one college (see Thau 40), must have skill at 15+",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"College": "Healing",
+								"Skill": "First Aid"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tR82zhYe-y3sB5UAi",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "t-iBkh8ZRlYB5b9Hu"
+							},
+							"name": "Rote Alchemy (@Elixir@)",
+							"reference": "TMS29",
+							"local_notes": "Can brew one specific elixir without knowing Alchemy",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"replacements": {
+								"Elixir": "Fertility"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tMHzqdL3BHO6oSnJL",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "tZf39ypAY_Q2f3-En"
+							},
+							"name": "Sanctum",
+							"reference": "TMS30",
+							"local_notes": "Personal residence is a place of power",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"points_per_level": 1,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 0,
+								"level": 1,
+								"current_level": 0
+							}
+						},
+						{
+							"id": "tdUCEpRIN5A4v0Y9F",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
+								"id": "tA5HE0tNQl-0h4LDL"
+							},
+							"name": "Intuitive Cantrip, Aid",
+							"reference": "TMS25",
+							"local_notes": "Can perform First Aid without a kit",
+							"tags": [
+								"Magic Perk",
+								"Supernatural"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T0RjJUL7STZc96fsj",
+					"name": "Optional Traits",
+					"disabled": true,
+					"children": [
+						{
+							"id": "TionlnL9OE8oE4yln",
+							"name": "Attributes",
+							"container_type": "attributes",
+							"children": [
+								{
+									"id": "ta_FMdN_Fvqj4Du99",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Thaumatology/Thaumatology Magical Styles/Magical Style - The Onyx Path.gct",
+										"id": "tG2d2GZznljRapNuj"
+									},
+									"name": "Increased Intelligence",
+									"reference": "B15",
+									"tags": [
+										"Advantage",
+										"Attribute",
+										"Mental"
+									],
+									"points_per_level": 20,
+									"features": [
+										{
+											"type": "attribute_bonus",
+											"attribute": "iq",
+											"amount": 1,
+											"per_level": true
+										}
+									],
+									"can_level": true,
+									"levels": 1,
+									"calc": {
+										"points": 0,
+										"level": 1,
+										"current_level": 0
+									}
+								},
+								{
+									"id": "tooCFoVQWQti9wMEe",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "tERWfEKV80M6toQn3"
+									},
+									"name": "Increased Will",
+									"reference": "B16",
+									"tags": [
+										"Advantage",
+										"Attribute",
+										"Mental"
+									],
+									"points_per_level": 5,
+									"features": [
+										{
+											"type": "attribute_bonus",
+											"attribute": "will",
+											"amount": 1,
+											"per_level": true
+										}
+									],
+									"can_level": true,
+									"levels": 1,
+									"calc": {
+										"points": 0,
+										"level": 1,
+										"current_level": 0
+									}
+								}
+							],
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "TF946czsf9U_gRmel",
+							"name": "Advantages",
+							"children": [
+								{
+									"id": "tHAyr2r8INFZ6IE44",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "to1xtqqmTMVRyo0q3"
+									},
+									"name": "Healing",
+									"reference": "B59,P51,PSI14",
+									"tags": [
+										"Advantage",
+										"Exotic",
+										"Mental"
+									],
+									"modifiers": [
+										{
+											"id": "mbnBa09V1es9xBoal",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mMu1ys7mMElpF18pd"
+											},
+											"name": "Faith Healing",
+											"reference": "B59",
+											"cost_adj": "20%",
+											"disabled": true
+										},
+										{
+											"id": "mw_MZ6eVuyPeMQMbh",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mGdylvgka7eftRh0P"
+											},
+											"name": "Xenohealing",
+											"reference": "B59",
+											"local_notes": "All Mammals",
+											"cost_adj": "20%",
+											"disabled": true
+										},
+										{
+											"id": "mD8Jg9JavscC_xqlu",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mTvBGqQHPPfFjU3rj"
+											},
+											"name": "Xenohealing",
+											"reference": "B59",
+											"local_notes": "All Earthly Life",
+											"cost_adj": "40%",
+											"disabled": true
+										},
+										{
+											"id": "mrH9uEKDj3cWuTy11",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mtwg6U14DuHv2U0k0"
+											},
+											"name": "Xenohealing",
+											"reference": "B59",
+											"local_notes": "All Carbon-Based Life",
+											"cost_adj": "60%",
+											"disabled": true
+										},
+										{
+											"id": "m5hPGIhkjHJu-qA9w",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mHH-PUjYiL1SUkmix"
+											},
+											"name": "Xenohealing",
+											"reference": "B59",
+											"local_notes": "Anything Alive",
+											"cost_adj": "80%",
+											"disabled": true
+										},
+										{
+											"id": "mQDZkUJjC_JyJMqjU",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mKJHC7QbPi9JcdIum"
+											},
+											"name": "Xenohealing",
+											"reference": "B59",
+											"local_notes": "Anything Animate",
+											"cost_adj": "100%",
+											"disabled": true
+										},
+										{
+											"id": "m_4GRwGhChOEO3QZZ",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mJn200pE1s77dKHIE"
+											},
+											"name": "Disease Only",
+											"reference": "B59",
+											"cost_adj": "-40%",
+											"disabled": true
+										},
+										{
+											"id": "mXXrurEJCtuicl1fC",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "muQeWVXWNZNHTl30J"
+											},
+											"name": "Injuries Only",
+											"reference": "B59",
+											"cost_adj": "-20%",
+											"disabled": true
+										},
+										{
+											"id": "mfcxuJJ8jXe-uI3vq",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mtK5zyiAbixcTbNRJ"
+											},
+											"name": "Own Race Only",
+											"reference": "B59",
+											"cost_adj": "-20%",
+											"disabled": true
+										},
+										{
+											"id": "mOKmmI6DGAioPtdg1",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m-I2erlX4d5tlpGBS"
+											},
+											"name": "Psychic Healing",
+											"reference": "B59",
+											"cost_adj": "-10%",
+											"disabled": true
+										},
+										{
+											"id": "mU8X2gsFFnD2FA2Yc",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mQGtiFN3df79dVzr9"
+											},
+											"name": "Affects Self",
+											"reference": "P51",
+											"cost_adj": "50%",
+											"disabled": true
+										},
+										{
+											"id": "m_3G3XaiYiJYtMZzE",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m5yjY6874l2jq9mYa"
+											},
+											"name": "Cure Affliction",
+											"reference": "P51",
+											"cost_adj": "60%",
+											"disabled": true
+										},
+										{
+											"id": "mWgooNKACN_hxNT0y",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "murl--8JbJ5WYKaNf"
+											},
+											"name": "Affliction Only",
+											"reference": "P51",
+											"cost_adj": "-40%",
+											"disabled": true
+										},
+										{
+											"id": "mKDYQiTKXt6uR91eI",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mjD9leCaK9dmZ6Otk"
+											},
+											"name": "Capped",
+											"reference": "P51",
+											"local_notes": "2 FP",
+											"cost_adj": "-25%",
+											"disabled": true
+										},
+										{
+											"id": "m7jL4dSqGgEFx7igh",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m_YDK9_Vkiq_3QNes"
+											},
+											"name": "Capped",
+											"reference": "P51",
+											"local_notes": "4 FP",
+											"cost_adj": "-20%",
+											"disabled": true
+										},
+										{
+											"id": "miRrNM6cpeyfSKxHV",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m3-elklZhIpoA3XF6"
+											},
+											"name": "Capped",
+											"reference": "P51",
+											"local_notes": "6 FP",
+											"cost_adj": "-15%",
+											"disabled": true
+										},
+										{
+											"id": "mW1LAm9kTBjAkNHpY",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mLzEPBusgN0GVfc7x"
+											},
+											"name": "Capped",
+											"reference": "P51",
+											"local_notes": "8 FP",
+											"cost_adj": "-10%",
+											"disabled": true
+										},
+										{
+											"id": "mwL_nx2xHaqUDR3ni",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "meLrM6BBNbbiyCQby"
+											},
+											"name": "Capped",
+											"reference": "P51",
+											"local_notes": "10 FP",
+											"cost_adj": "-5%",
+											"disabled": true
+										},
+										{
+											"id": "mulrk5-Ks3qF9jcjo",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mUfT1ZF_7AEC47lEG"
+											},
+											"name": "Empathic",
+											"reference": "P51",
+											"cost_adj": "-50%",
+											"disabled": true
+										},
+										{
+											"id": "m1NN-LMDC8PRz1WpF",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mTyuZjZnRbni9IuIa"
+											},
+											"name": "Restore Limbs",
+											"reference": "PSI14",
+											"cost_adj": "80%",
+											"disabled": true
+										},
+										{
+											"id": "mNBziwFw7KVAEjcgs",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mxj51l7Y-8K3dMhJI"
+											},
+											"name": "Psychiatric Healing",
+											"reference": "PY103:8",
+											"tags": [
+												"Mad as Bones"
+											],
+											"cost_adj": "+100%",
+											"disabled": true
+										},
+										{
+											"id": "mGmPPffWl4EKnXOmp",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m_3CoarsWUmoDGO_L"
+											},
+											"name": "Psychiatric Healing Only",
+											"reference": "PY103:8",
+											"tags": [
+												"Mad as Bones"
+											],
+											"cost_adj": "+0%",
+											"disabled": true
+										}
+									],
+									"base_points": 30,
+									"calc": {
+										"points": 0
+									}
+								},
+								{
+									"id": "t7954pfxzqzjpnVgo",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "tmMr-dnpzIVaNE9_7"
+									},
+									"name": "Talent (Healer)",
+									"reference": "B90,PU3:11",
+									"tags": [
+										"Advantage",
+										"Mental",
+										"Talent"
+									],
+									"prereqs": {
+										"type": "prereq_list",
+										"all": true,
+										"prereqs": [
+											{
+												"type": "trait_prereq",
+												"has": false,
+												"name": {
+													"compare": "is",
+													"qualifier": "Talent (Healer)"
+												},
+												"level": {
+													"compare": "at_least",
+													"qualifier": 1
+												},
+												"notes": {
+													"compare": "contains",
+													"qualifier": "Modern"
+												}
+											}
+										]
+									},
+									"modifiers": [
+										{
+											"id": "mkheZxRqlcQSCno4O",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mMicMurY_HnqFZdE_"
+											},
+											"name": "Alternate Benefit",
+											"local_notes": "Bonus to HT rolls for a specific patient and condition if treated full time.",
+											"disabled": true
+										},
+										{
+											"id": "mgjlv-rbQzvk7ONkU",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mJa63SuhmnMhJtuLu"
+											},
+											"name": "Alternative Cost",
+											"cost_adj": "-1",
+											"affects": "levels_only",
+											"disabled": true
+										}
+									],
+									"points_per_level": 10,
+									"features": [
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is",
+												"qualifier": "Diagnosis"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is",
+												"qualifier": "Esoteric Medicine"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is",
+												"qualifier": "First Aid"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is",
+												"qualifier": "Pharmacy"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physiology"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is",
+												"qualifier": "Psychology"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is",
+												"qualifier": "Surgery"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is",
+												"qualifier": "Veterinary"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "skill_bonus",
+											"selection_type": "skills_with_name",
+											"name": {
+												"compare": "is"
+											},
+											"amount": 1,
+											"per_level": true
+										},
+										{
+											"type": "reaction_bonus",
+											"situation": "from patients",
+											"amount": 1,
+											"per_level": true
+										}
+									],
+									"can_level": true,
+									"levels": 1,
+									"calc": {
+										"points": 0,
+										"level": 1,
+										"current_level": 0
+									}
+								}
+							],
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "TcXu3zfANJagxUKSK",
+							"name": "Disadvantages",
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "SwpNuoKV0MpgnUmk6",
+			"name": "Required Skills",
+			"template_picker": {
+				"type": "count",
+				"qualifier": {
+					"compare": "is",
+					"qualifier": 4
+				}
+			},
+			"children": [
+				{
+					"id": "sS9IL95XJBLc0pTK9",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "s9mV--3lpIfXO7N6Z"
+					},
+					"name": "First Aid",
+					"reference": "B195",
+					"tags": [
+						"Everyman",
+						"Medical"
+					],
+					"difficulty": "iq/e",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Esoteric Medicine"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Physician"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Veterinary"
+							},
+							"modifier": -4
+						}
+					],
+					"tech_level": "",
+					"points": 1
+				},
+				{
+					"id": "sLOuvdPzsGIDaglNW",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sdjyVxpBGLKKkBeCm"
+					},
+					"name": "Diagnosis",
+					"reference": "B187",
+					"tags": [
+						"Medical"
+					],
+					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "First Aid"
+							},
+							"modifier": -8
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Physician"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Veterinary"
+							},
+							"modifier": -5
+						}
+					],
+					"tech_level": "",
+					"points": 1
+				},
+				{
+					"id": "s26aBu3WSq4rqRaJE",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sVSxt6kQGDV8RpNKB"
+					},
+					"name": "Physician",
+					"reference": "B213",
+					"tags": [
+						"Medical"
+					],
+					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -7
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "First Aid"
+							},
+							"modifier": -11
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Veterinary"
+							},
+							"modifier": -5
+						}
+					],
+					"tech_level": "",
+					"points": 1
+				},
+				{
+					"id": "s-neVkmGe2jVgpw7P",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sgrDrFiOdLC9njqnC"
+					},
+					"name": "Surgery",
+					"reference": "B223",
+					"tags": [
+						"Medical"
+					],
+					"difficulty": "iq/vh",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "First Aid"
+							},
+							"modifier": -12
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Physician"
+							},
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Physiology"
+							},
+							"modifier": -8
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Veterinary"
+							},
+							"modifier": -5
+						}
+					],
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "skill_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "first aid"
+								}
+							},
+							{
+								"type": "skill_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "physician"
+								}
+							}
+						]
+					},
+					"tech_level": "",
+					"points": 1
+				}
+			]
+		},
+		{
+			"id": "S63BT6EcIJJqJAMEi",
+			"name": "Optional Skills",
+			"children": [
+				{
+					"id": "sqpgZNUzBhzlzaxli",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sC3Hao70ucDyPFMyx"
+					},
+					"name": "Esoteric Medicine",
+					"reference": "B192,MA56",
+					"tags": [
+						"Esoteric",
+						"Medical"
+					],
+					"difficulty": "per/h",
+					"defaults": [
+						{
+							"type": "per",
+							"modifier": -6
+						}
+					],
+					"points": 1
+				},
+				{
+					"id": "shFNArKBBceb9suaW",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "suh8p7dvxGAH0tzsX"
+					},
+					"name": "Herb Lore",
+					"reference": "B199",
+					"tags": [
+						"Plant"
+					],
+					"difficulty": "iq/vh",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "skill_prereq",
+								"has": true,
+								"name": {
+									"compare": "contains",
+									"qualifier": "naturalist"
+								}
+							}
+						]
+					},
+					"tech_level": "",
+					"points": 1
+				},
+				{
+					"id": "sB0yLokT5iIarRDxU",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sJCoMrY7lztfm6mBX"
+					},
+					"name": "Naturalist",
+					"reference": "B211",
+					"tags": [
+						"Animal",
+						"Exploration",
+						"Natural Science",
+						"Outdoor",
+						"Plant"
+					],
+					"specialization": "Earthlike",
+					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Biology"
+							},
+							"modifier": -3
+						}
+					],
+					"points": 1
+				},
+				{
+					"id": "stne_c0MqTMJ-HRyo",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sa_ZE2rnayiRCI376"
+					},
+					"name": "Alchemy",
+					"reference": "B174",
+					"tags": [
+						"Magical",
+						"Natural Science",
+						"Occult"
+					],
+					"difficulty": "iq/vh",
+					"tech_level": "",
+					"points": 1
+				},
+				{
+					"id": "sIpImaBrSX7IeR8DR",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "s_q9U1zjeA1nsla4-"
+					},
+					"name": "Pharmacy",
+					"reference": "B213",
+					"tags": [
+						"Design",
+						"Invention",
+						"Medical",
+						"Plant"
+					],
+					"specialization": "Herbal",
+					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Biology"
+							},
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Herb Lore"
+							},
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Naturalist"
+							},
+							"modifier": -5
+						}
+					],
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "skill_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "naturalist"
+								}
+							}
+						]
+					},
+					"tech_level": "",
+					"points": 1
+				}
+			]
+		}
+	],
+	"spells": [
+		{
+			"id": "PrZRfY_-kDkeKqLyr",
+			"name": "Path of the Lightbringer - First Glow",
+			"template_picker": {
+				"type": "count",
+				"qualifier": {
+					"compare": "at_least",
+					"qualifier": 6
+				}
+			},
+			"children": [
+				{
+					"id": "pGikNRsh-38n8SE2f",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - The Least of Spells/Magic - The Least of Spells Spells.spl",
+						"id": "pC5Zl7jIhb1BxQkS2"
+					},
+					"name": "Shadowplay",
+					"reference": "MTLOS11",
+					"tags": [
+						"Illusion & Creation",
+						"Light & Darkness"
+					],
+					"difficulty": "iq/a",
+					"college": [
+						"Illusion & Creation",
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"casting_cost": "1",
+					"maintenance_cost": "Half",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"points": 1
+				},
+				{
+					"id": "pMNHtKAYb3DdfCqn1",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - The Least of Spells/Magic - The Least of Spells Spells.spl",
+						"id": "pbE6U92YRn41GtMsf"
+					},
+					"name": "Goggles",
+					"reference": "MTLOS12",
+					"tags": [
+						"Light & Darkness",
+						"Protection & Warning"
+					],
+					"difficulty": "iq/a",
+					"college": [
+						"Light & Darkness",
+						"Protection & Warning"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1",
+					"maintenance_cost": "Same",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"points": 1
+				},
+				{
+					"id": "pAQPHhawbiCfQps-Z",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - The Least of Spells/Magic - The Least of Spells Spells.spl",
+						"id": "pZq1RJ3MsTHQ_H0h1"
+					},
+					"name": "Aid",
+					"reference": "MTLOS10",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/a",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1",
+					"maintenance_cost": "Same",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"points": 1
+				},
+				{
+					"id": "pwbc7hME0kbG9p9Xj",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - The Least of Spells/Magic - The Least of Spells Spells.spl",
+						"id": "ph3gh2VlOtbs-kyJc"
+					},
+					"name": "Birth Control",
+					"reference": "MTLOS10",
+					"tags": [
+						"Body Control",
+						"Healing"
+					],
+					"difficulty": "iq/a",
+					"college": [
+						"Body Control",
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2",
+					"maintenance_cost": "1",
+					"casting_time": "7 sec",
+					"duration": "1 hr",
+					"points": 1
+				},
+				{
+					"id": "pvKEv014eyI4LmX8F",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pulCt4eOEOBjcij_o"
+					},
+					"name": "Light",
+					"reference": "M110",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1",
+					"maintenance_cost": "1",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"points": 1
+				},
+				{
+					"id": "pixyZZHirAppJhzzx",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - The Least of Spells/Magic - The Least of Spells Spells.spl",
+						"id": "pqq4MJCH_di82spYI"
+					},
+					"name": "Analgesic",
+					"reference": "MTLOS10",
+					"tags": [
+						"Body Control",
+						"Healing"
+					],
+					"difficulty": "iq/a",
+					"college": [
+						"Body Control",
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1",
+					"maintenance_cost": "Same",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"points": 1
+				},
+				{
+					"id": "pn9VYXh9DlzobMvIG",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - The Least of Spells/Magic - The Least of Spells Spells.spl",
+						"id": "pC02ZBJnbc96ZovOp"
+					},
+					"name": "Test",
+					"reference": "MTLOS10",
+					"tags": [
+						"Healing",
+						"Knowledge"
+					],
+					"difficulty": "iq/a",
+					"college": [
+						"Healing",
+						"Knowledge"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Information",
+					"casting_cost": "1",
+					"maintenance_cost": "-",
+					"casting_time": "30 sec",
+					"duration": "Instant",
+					"points": 1
+				},
+				{
+					"id": "ppnsNDL2AoMpQcer2",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - The Least of Spells/Magic - The Least of Spells Spells.spl",
+						"id": "pzQvHEvvVnqlHSO7v"
+					},
+					"name": "Aide",
+					"reference": "MTLOS10",
+					"local_notes": "At GM's option, may be available for other colleges.",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/a",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2",
+					"maintenance_cost": "1",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"points": 1
+				}
+			]
+		},
+		{
+			"id": "PRlnZz04VH8tQXxlQ",
+			"name": "Path of the Lightbringer - Second Glow",
+			"template_picker": {
+				"type": "count",
+				"qualifier": {
+					"compare": "at_least",
+					"qualifier": 4
+				}
+			},
+			"children": [
+				{
+					"id": "pvUw3l1y-sSf7C7FM",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pgt8vuw9vlMRz6S4r"
+					},
+					"name": "Body-Reading",
+					"reference": "M88",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Info",
+					"resist": "Will",
+					"casting_cost": "2",
+					"maintenance_cost": "-",
+					"casting_time": "30 sec",
+					"duration": "-",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "awaken"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "sense life"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "ppTD0rGYj_NN4kBH2",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pCEEU_ipOrJTqolKV"
+					},
+					"name": "Continual Light",
+					"reference": "M110",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2 moon, 4 torch, 6 day",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "2d days",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "light"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pwx5xqiInv7kcQ1hB",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pHpVNHCTFmL-U9e3N"
+					},
+					"name": "Bright Vision",
+					"reference": "M111",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2",
+					"maintenance_cost": "1",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": false,
+								"name": {
+									"compare": "is",
+									"qualifier": "blindness"
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "keen vision"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									},
+									{
+										"type": "spell_prereq",
+										"sub_type": "college",
+										"has": true,
+										"qualifier": {
+											"compare": "contains",
+											"qualifier": "Light & Darkness"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 5
+										}
+									}
+								]
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "p29fD_HEmHPB1ofn5",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "py5NV3nezgFJyALvc"
+					},
+					"name": "Neutralize Poison",
+					"reference": "M92",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "5",
+					"maintenance_cost": "-",
+					"casting_time": "30 sec",
+					"duration": "Permanent",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "skill_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "poisons"
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "test food"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									},
+									{
+										"type": "prereq_list",
+										"all": false,
+										"prereqs": [
+											{
+												"type": "trait_prereq",
+												"has": true,
+												"name": {
+													"compare": "is",
+													"qualifier": "magery"
+												},
+												"level": {
+													"compare": "at_least",
+													"qualifier": 3
+												},
+												"notes": {
+													"compare": "does_not_contain",
+													"qualifier": "one college"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": true,
+												"name": {
+													"compare": "is",
+													"qualifier": "magery"
+												},
+												"level": {
+													"compare": "at_least",
+													"qualifier": 3
+												},
+												"notes": {
+													"compare": "contains",
+													"qualifier": "one college (healing)"
+												}
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "cure disease"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pjKZ6hURezU0pguMy",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pqxqQMGXp3SCvlYdb"
+					},
+					"name": "Shape Light",
+					"reference": "M111",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2",
+					"maintenance_cost": "2",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "light"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pzYYYXGsQW8nHJYgS",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pQkXUNhdv4kCwU6Vq"
+					},
+					"name": "Colors",
+					"reference": "M110",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2",
+					"maintenance_cost": "1",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "light"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pYcqp_M4ZRxLv60KD",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p9cZwpj3ecuiJbEX1"
+					},
+					"name": "Night Vision",
+					"reference": "M111",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "3",
+					"maintenance_cost": "1",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "keen vision"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Light & Darkness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 5
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pWozfVLOXHX10QYM_",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "prqLZdK-t0sXJcQis"
+					},
+					"name": "Infravision",
+					"reference": "M111",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "3",
+					"maintenance_cost": "1",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "keen vision"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Light & Darkness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 5
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pC9FWbDy5bP_CTtJx",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pVnHzs7Fj3yoo2mV1"
+					},
+					"name": "Final Rest",
+					"reference": "M89",
+					"tags": [
+						"Healing",
+						"Necromancy"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing",
+						"Necromancy"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "20",
+					"maintenance_cost": "-",
+					"casting_time": "10 min",
+					"duration": "Permanent",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "spirit empathy"
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (necromancy)"
+										}
+									}
+								]
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pfqhqtV-0jhSy7pEK",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p11tgQIHStbuyIcNT"
+					},
+					"name": "Hawk Vision",
+					"reference": "M111",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2/level",
+					"maintenance_cost": "Half",
+					"casting_time": "2 sec",
+					"duration": "1 min",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": false,
+								"name": {
+									"compare": "is",
+									"qualifier": "blindness"
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "keen vision"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									},
+									{
+										"type": "spell_prereq",
+										"sub_type": "college",
+										"has": true,
+										"qualifier": {
+											"compare": "contains",
+											"qualifier": "Light & Darkness"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 5
+										}
+									}
+								]
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pvfKpqzYICqUeI-6X",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p5YDNW7_6x3_Jj84X"
+					},
+					"name": "Awaken",
+					"reference": "M90",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"casting_cost": "1",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "Permanent",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "lend vitality"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pW3mJkVX5RFRAZcZq",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pEIYaCGSgtmlGZndM"
+					},
+					"name": "Stop Bleeding",
+					"reference": "M91",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1 or 10",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "Permanent",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "lend vitality"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pPByOuP1OAiw0ACo-",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pDBqpOJAqLzWUid_i"
+					},
+					"name": "Relieve Sickness",
+					"reference": "M90",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"resist": "Subject spell",
+					"casting_cost": "2",
+					"maintenance_cost": "-",
+					"casting_time": "10 sec",
+					"duration": "10 min",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "lend vitality"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pJZr1rE2feQYzzh6j",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pd64geC28f2lBUQ8X"
+					},
+					"name": "Relieve Addiction",
+					"reference": "M92",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "6",
+					"maintenance_cost": "-",
+					"casting_time": "10 sec",
+					"duration": "1 day",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "neutralize poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "py54uEYT5pNxoO79f",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pCqwzS6IrSS4rmeqA"
+					},
+					"name": "Minor Healing",
+					"reference": "M91",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1-3",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "Permanent",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "lend vitality"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				}
+			]
+		},
+		{
+			"id": "PQzq257zsYbUUv-Fq",
+			"name": "Path of the Lightbringer - Third Glow",
+			"template_picker": {
+				"type": "count",
+				"qualifier": {
+					"compare": "at_least",
+					"qualifier": 4
+				}
+			},
+			"children": [
+				{
+					"id": "pLQcwgyF-HuPeqWie",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pzUGb8ipTDaz3q0am"
+					},
+					"name": "Major Healing",
+					"reference": "M91",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1-4",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "Permanent",
+					"prereq_count": 3,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "minor healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pRNfgctZFBUVSMFhB",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pM68XpwAbvFBcC4_E"
+					},
+					"name": "Gloom",
+					"reference": "M112",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"casting_cost": "Varies",
+					"maintenance_cost": "-",
+					"casting_time": "Varies",
+					"duration": "2d days",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "continual light"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pc7aD9Gf_eWW0dCE7",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pzUGb8ipTDaz3q0am"
+					},
+					"name": "Major Healing",
+					"reference": "M91",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1-4",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "Permanent",
+					"prereq_count": 3,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "minor healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "p35I2RZ0VvymZahlI",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p68Z17Yi9aOYFy-Hu"
+					},
+					"name": "Wall of Light",
+					"reference": "M113",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"casting_cost": "1-3",
+					"maintenance_cost": "Same",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "continual light"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "p3DgopSA8R51Cg5-_",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p8WRk_S4uWfsBmiLV"
+					},
+					"name": "Mirror",
+					"reference": "M112",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2",
+					"maintenance_cost": "2",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "colors"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pYJXWIw3lgHNACbtd",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pTWyI2_fVxIDbibua"
+					},
+					"name": "Remove Reflection",
+					"reference": "M113",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"resist": "Will",
+					"casting_cost": "2",
+					"maintenance_cost": "1",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "remove shadow"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pvUXl7mzkx0nhRgbA",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p7TGjygra5PE-16Jf"
+					},
+					"name": "Hide",
+					"reference": "M113",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1-5",
+					"maintenance_cost": "Same",
+					"casting_time": "5 sec",
+					"duration": "1 hr",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "blur"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "forgetfulness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pPuiF7Kg4meSN936R",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pe5IgMhJsU9ozq7-D"
+					},
+					"name": "Blackout",
+					"reference": "M112",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"casting_cost": "2",
+					"maintenance_cost": "Half",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 3,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "darkness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pX_ZxBPoWvrQ9KTFm",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pS9F6yfG9fFaWddbJ"
+					},
+					"name": "Light Jet",
+					"reference": "M112",
+					"local_notes": "blinds only when darkness penalty is -5 or more",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2",
+					"maintenance_cost": "1",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "continual light"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "shape light"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"weapons": [
+						{
+							"id": "wMzs4ySlemSVleLSJ",
+							"sv": 1,
+							"damage": {
+								"type": "Blinds"
+							},
+							"usage": "Jet",
+							"reach": "10",
+							"defaults": [
+								{
+									"type": "dx",
+									"modifier": -4
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Beam"
+									}
+								}
+							],
+							"calc": {
+								"damage": "Blinds"
+							}
+						}
+					],
+					"points": 1
+				},
+				{
+					"id": "pGZeZCkbZ5eaNIDyP",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pxjb3hhh_ssi3YRj3"
+					},
+					"name": "Blur",
+					"reference": "M113",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1-5",
+					"maintenance_cost": "Same",
+					"casting_time": "2 sec",
+					"duration": "1 min",
+					"prereq_count": 3,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "darkness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "gloom"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pTRqKplrErBVZsWm6",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pVN4sxGbV5XENcxGe"
+					},
+					"name": "Glow",
+					"reference": "M112",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"casting_cost": "Varies",
+					"maintenance_cost": "-",
+					"casting_time": "Varies",
+					"duration": "2d days",
+					"prereq_count": 2,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "continual light"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pnQjxYojtCo6MPfuC",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pK5KiZ8f8hstMfQ81"
+					},
+					"name": "Restore Memory",
+					"reference": "M92",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "3",
+					"maintenance_cost": "-",
+					"casting_time": "10 sec",
+					"duration": "Permanent",
+					"prereq_count": 3,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "attribute_prereq",
+								"has": true,
+								"qualifier": {
+									"compare": "at_least",
+									"qualifier": 11
+								},
+								"which": "iq"
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "awaken"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pfH_r1_0UBJP_cZ8t",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pleZ-lKCofKAmtwl_"
+					},
+					"name": "See Invisible",
+					"reference": "M113",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "4",
+					"maintenance_cost": "2",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 3,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "invisibility"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "dark vision"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									},
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "infravision"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									}
+								]
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pl985FkIqbVkjUiAL",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pq8PU1_moprglWyaz"
+					},
+					"name": "Resist Poison",
+					"reference": "M91",
+					"tags": [
+						"Healing",
+						"Protection & Warning"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing",
+						"Protection & Warning"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "4",
+					"maintenance_cost": "3",
+					"casting_time": "10 sec",
+					"duration": "1 hr",
+					"prereq_count": 3,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "vigor"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pq4jbH3CgEwgXrwCp",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pGwsbUPaEhgi-PHzb"
+					},
+					"name": "Resist Disease",
+					"reference": "M90",
+					"tags": [
+						"Healing",
+						"Protection & Warning"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing",
+						"Protection & Warning"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "4",
+					"maintenance_cost": "3",
+					"casting_time": "10 sec",
+					"duration": "1 hr",
+					"prereq_count": 3,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "remove contagion"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "vigor"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				}
+			]
+		},
+		{
+			"id": "P2J0LV8aWnDacmtd8",
+			"name": "Path of the Lightbringer - Fourth Glow",
+			"template_picker": {
+				"type": "count",
+				"qualifier": {
+					"compare": "at_least",
+					"qualifier": 4
+				}
+			},
+			"children": [
+				{
+					"id": "p4C612Df4-4q1lInW",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "puqUHq0u4xvGrh6kP"
+					},
+					"name": "Great Healing",
+					"reference": "M91",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "20",
+					"maintenance_cost": "-",
+					"casting_time": "1 min",
+					"duration": "Permanent",
+					"prereq_count": 4,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 3
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 3
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "major healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pe_lGnZOVgYOoLQfT",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p3ytzfL3_mMFVGCe1"
+					},
+					"name": "Restore Hearing",
+					"reference": "M92",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "Varies",
+					"maintenance_cost": "Half",
+					"casting_time": "5 sec",
+					"duration": "1 hr",
+					"prereq_count": 4,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "minor healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "keen hearing"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									},
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "strike deaf"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									}
+								]
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "po578pFTG21bQsrOg",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p-XcEhpYuinDwZ8H-"
+					},
+					"name": "Restore Speech",
+					"reference": "M93",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "5",
+					"maintenance_cost": "3",
+					"casting_time": "5 sec",
+					"duration": "1 hr",
+					"prereq_count": 6,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "great voice"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									},
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "strike dumb"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "minor healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pDMK57D-SLJbFWLY4",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "paFF8nm8dqIjMcWO9"
+					},
+					"name": "Body of Shadow",
+					"reference": "M114",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"resist": "HT",
+					"casting_cost": "6",
+					"maintenance_cost": "3",
+					"casting_time": "5 sec",
+					"duration": "1 min",
+					"prereq_count": 4,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 2
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 2
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (light & darkness)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "shape darkness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Movement"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 3
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pmJ-E_8SpFgiDm2fw",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p06S_bRaMZcxmOtJP"
+					},
+					"name": "Sunlight",
+					"reference": "M114",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"casting_cost": "2",
+					"maintenance_cost": "Half",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 4,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (light & darkness)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "glow"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "colors"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pBfW6CCyW7A0H7EeZ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pois8Km1cJ3EP6XHP"
+					},
+					"name": "Restore Sight",
+					"reference": "M92",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "Varies",
+					"maintenance_cost": "Half",
+					"casting_time": "5 sec",
+					"duration": "1 hr",
+					"prereq_count": 4,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "minor healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "keen vision"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									},
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "strike blind"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									}
+								]
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pMHXbofQxbLJp2R1r",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pgwuPqq8O-l5V7q1t"
+					},
+					"name": "Shape Darkness",
+					"reference": "M113",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"casting_cost": "2#",
+					"maintenance_cost": "Same",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 3,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "darkness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pCAfLc4muHC44WBSr",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pyXJmI90XvFp7gvxF"
+					},
+					"name": "Stop Paralysis",
+					"reference": "M93",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1 or 2",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "Permanent",
+					"prereq_count": 4,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "major healing"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									},
+									{
+										"type": "prereq_list",
+										"all": true,
+										"prereqs": [
+											{
+												"type": "prereq_list",
+												"all": true,
+												"prereqs": [
+													{
+														"type": "spell_prereq",
+														"sub_type": "name",
+														"has": true,
+														"qualifier": {
+															"compare": "is",
+															"qualifier": "minor healing"
+														},
+														"quantity": {
+															"compare": "at_least",
+															"qualifier": 1
+														}
+													}
+												]
+											},
+											{
+												"type": "spell_prereq",
+												"sub_type": "name",
+												"has": true,
+												"qualifier": {
+													"compare": "is",
+													"qualifier": "paralyze limb"
+												},
+												"quantity": {
+													"compare": "at_least",
+													"qualifier": 1
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "p6pcaX3DfqY_uYw4P",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pV92sIbv4RRS9HE6I"
+					},
+					"name": "Restoration",
+					"reference": "M93",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "15",
+					"maintenance_cost": "-",
+					"casting_time": "1 min",
+					"duration": "Permanent",
+					"prereq_count": 4,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "major healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "prereq_list",
+										"all": true,
+										"prereqs": [
+											{
+												"type": "spell_prereq",
+												"sub_type": "name",
+												"has": true,
+												"qualifier": {
+													"compare": "is",
+													"qualifier": "relieve paralysis"
+												},
+												"quantity": {
+													"compare": "at_least",
+													"qualifier": 1
+												}
+											}
+										]
+									},
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "contains",
+											"qualifier": "restore"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									}
+								]
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pDAU5vpsNGbX1A_Hd",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p61R4tEthp8JdUYyi"
+					},
+					"name": "Cure Disease",
+					"reference": "M91",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "4",
+					"maintenance_cost": "-",
+					"casting_time": "10 min",
+					"duration": "Permanent",
+					"prereq_count": 5,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "relieve sickness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "major healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				}
+			]
+		},
+		{
+			"id": "P1UAgdzmVCieg_ytE",
+			"name": "Path of the Lightbringer - Fifth Glow",
+			"template_picker": {
+				"type": "count",
+				"qualifier": {
+					"compare": "at_least",
+					"qualifier": 4
+				}
+			},
+			"children": [
+				{
+					"id": "pNjWr_Wf_KoZ_TWq4",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pXXaDCXNHzAq42DOB"
+					},
+					"name": "Halt Aging",
+					"reference": "M94",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "20",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "1 month",
+					"prereq_count": 8,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 2
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 2
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 8
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pi9qgsV4vtVwrSIgF",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "ppngIyR2U7nPA6sEj"
+					},
+					"name": "Invisibility",
+					"reference": "M114",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "5",
+					"maintenance_cost": "3",
+					"casting_time": "3 sec",
+					"duration": "1 min",
+					"prereq_count": 6,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Light & Darkness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 6
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "blur"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pgXfLuvoZToeKHqYf",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pLfPkf0iJ38n2sV-x"
+					},
+					"name": "Continual Sunlight",
+					"reference": "M114",
+					"tags": [
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"casting_cost": "3",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "2d days",
+					"prereq_count": 5,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "sunlight"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pdL9oAoqyacHO_TF7",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p-GIvo4jaoPp2CRZE"
+					},
+					"name": "Images of the Past",
+					"reference": "M107",
+					"tags": [
+						"Knowledge",
+						"Light & Darkness"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Knowledge",
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "3 + Time modifier",
+					"maintenance_cost": "Same",
+					"casting_time": "10 sec",
+					"duration": "1 min",
+					"prereq_count": 6,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "history"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "simple illusion"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 2
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 2
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (knowledge)"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 2
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (light & darkness)"
+										}
+									}
+								]
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pDoeefZzO1rGUTuSg",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "paTQWQR2U_Am-S2NI"
+					},
+					"name": "Youth",
+					"reference": "M94",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "100",
+					"maintenance_cost": "-",
+					"casting_time": "1",
+					"duration": "Instant; aging starts immediately",
+					"prereq_count": 9,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 3
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 3
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "halt aging"
+								},
+								"quantity": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pF42DK2Lp17vo_g71",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "psYgKcrkZesAwN006"
+					},
+					"name": "Relieve Madness",
+					"reference": "M92",
+					"tags": [
+						"Healing",
+						"Mind Control"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing",
+						"Mind Control"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"resist": "Madness or Permanent Madness",
+					"casting_cost": "2",
+					"maintenance_cost": "-",
+					"casting_time": "10 sec",
+					"duration": "10 min",
+					"prereq_count": 9,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "lend vitality"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "wisdom"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pqGBjRUfrCCNjAfqb",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p23dHSFVDNw-fy6bG"
+					},
+					"name": "Suspended Animation",
+					"reference": "M94",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"resist": "HT",
+					"casting_cost": "6",
+					"maintenance_cost": "-",
+					"casting_time": "30 sec",
+					"duration": "Until Awakened",
+					"prereq_count": 7,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "sleep"
+								},
+								"quantity": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 4
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pmG6ohUlPywm7p5L5",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pHD9Aa8V5bw0FH5dP"
+					},
+					"name": "Instant Regeneration",
+					"reference": "M93",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "80",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "Permanent",
+					"prereq_count": 6,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 3
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 3
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "regeneration"
+								},
+								"quantity": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "ptF8Ogtzd7oeq5JqF",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pzfE3xGL_tWPWdBzH"
+					},
+					"name": "Resurrection",
+					"reference": "M94",
+					"tags": [
+						"Healing",
+						"Necromancy"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Healing",
+						"Necromancy"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "300",
+					"maintenance_cost": "-",
+					"casting_time": "2 Hours",
+					"duration": "Permanent",
+					"prereq_count": 9,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "instant regeneration"
+								},
+								"quantity": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "summon spirit"
+								},
+								"quantity": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pg_UMSFcdAySh2cW-",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - Artillery Spells/Magic - Artillery Spells.spl",
+						"id": "pja3RJ8dKtVHLXbtO"
+					},
+					"name": "Sun's Arc",
+					"reference": "MAS18",
+					"reference_highlight": "Sun's Arc",
+					"tags": [
+						"Artillery",
+						"Light & Darkness"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "5/1d",
+					"casting_time": "1-3 sec",
+					"duration": "Instantaneous",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Light & Darkness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 10
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Light Jet"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Sunbolt"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "Magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 4
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pxx83iWGQzhXOVU-J",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - Artillery Spells/Magic - Artillery Spells.spl",
+						"id": "p2Lm-fNJYUSVM99Kq"
+					},
+					"name": "Sunburst",
+					"reference": "MAS18",
+					"reference_highlight": "Sunburst",
+					"tags": [
+						"Artillery",
+						"Light & Darkness"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Light & Darkness"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Missile",
+					"casting_cost": "2-2×Magery#",
+					"casting_time": "1-3 sec",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Light & Darkness"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 10
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Flash"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Sunbolt"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "Magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								}
+							}
+						]
+					},
+					"weapons": [
+						{
+							"id": "WxmiXyuBFX78xVJHn",
+							"sv": 1,
+							"damage": {
+								"type": "Special"
+							},
+							"accuracy": "1",
+							"range": "25/50",
+							"rate_of_fire": "1",
+							"defaults": [
+								{
+									"type": "dx",
+									"modifier": -4
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Projectile"
+									}
+								}
+							],
+							"calc": {
+								"damage": "Special"
+							}
+						}
+					],
+					"points": 1
+				},
+				{
+					"id": "puS5xq95yDx3ayUb0",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic - Artillery Spells/Magic - Artillery Spells.spl",
+						"id": "plbA84ysK3wLznQJO"
+					},
+					"name": "Disinfect",
+					"reference": "MAS17",
+					"reference_highlight": "Disinfect",
+					"tags": [
+						"Artillery",
+						"Healing"
+					],
+					"difficulty": "iq/vh",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Area",
+					"resist": "HT",
+					"casting_cost": "2/1d",
+					"casting_time": "1/2 base cost",
+					"duration": "Instantaneous",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Cure Disease"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Remove Contagion"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Healing"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 10
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "Magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 4
+								}
+							}
+						]
+					},
+					"points": 1
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"file_type": "ancestry",
+	"version": 5,
+	"name": "Anuman",
+	"common_options": {},
+	"gender_options": [
+		{
+			"weight": 1,
+			"value": {
+				"name": "Male"
+			}
+		},
+		{
+			"weight": 1,
+			"value": {
+				"name": "Female"
+			}
+		}
+	]
+}

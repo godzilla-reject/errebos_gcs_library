@@ -1,0 +1,272 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BzYysdGp_9m9eal_i",
+	"name": "The Mother Template",
+	"local_notes": "Birth-range: War's Toll to Time's Rift",
+	"target_points": {
+		"max": 25
+	},
+	"traits": [
+		{
+			"id": "T40PHZRfo4fFwU5ka",
+			"name": "The Mother Constellation",
+			"children": [
+				{
+					"id": "tP-F2Mr2XeKegBUBU",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "txfWfYkxkkcwmLAS4"
+					},
+					"name": "Empathy",
+					"reference": "B51,P48",
+					"tags": [
+						"Advantage",
+						"Mental"
+					],
+					"modifiers": [
+						{
+							"id": "mLVSLN6hj_EFrRL_o",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mOkTSWB4VFnxS1kXg"
+							},
+							"name": "Remote",
+							"reference": "P48",
+							"cost_adj": "50%",
+							"disabled": true
+						}
+					],
+					"base_points": 15,
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "detect lies"
+							},
+							"amount": 3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "fortune-telling"
+							},
+							"amount": 3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "psychology"
+							},
+							"amount": 3
+						}
+					],
+					"calc": {
+						"points": 15
+					}
+				},
+				{
+					"id": "t3a7J44dtkpeNWE3u",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tZTGYpVyvbfhURaxn"
+					},
+					"name": "Animal Empathy",
+					"reference": "B40,P48",
+					"tags": [
+						"Advantage",
+						"Mental"
+					],
+					"modifiers": [
+						{
+							"id": "m2ISo9a5QWP_aJ2uY",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "masecEPgg4VueKhOS"
+							},
+							"name": "Remote",
+							"reference": "P48",
+							"cost_adj": "50%",
+							"disabled": true
+						},
+						{
+							"id": "m0a2taHw5IT-XZhMT",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m5FHRNnbQPy2uCq80"
+							},
+							"name": "Specialized",
+							"reference": "B87",
+							"local_notes": "All aquatic animals",
+							"cost_adj": "-40%",
+							"disabled": true
+						},
+						{
+							"id": "m5mBLwrDpTGu-748x",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mH6fEt7Yp5fftlpai"
+							},
+							"name": "Specialized",
+							"reference": "B87",
+							"local_notes": "All land animals",
+							"cost_adj": "-40%",
+							"disabled": true
+						},
+						{
+							"id": "m_Bi-4ZDiJtCz4F3F",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mSoc8PLy3vGtE8LFb"
+							},
+							"name": "Specialized",
+							"reference": "B87",
+							"local_notes": "@One class: Mammals, Birds, etc.@",
+							"cost_adj": "-50%",
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One class@"
+							}
+						},
+						{
+							"id": "mNHa1JWBLT1-OloHo",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mPb5yzAX_9PswxxPo"
+							},
+							"name": "Specialized",
+							"reference": "B87",
+							"local_notes": "@One family: Felines, Parrots, etc.@",
+							"cost_adj": "-60%",
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One family@"
+							}
+						},
+						{
+							"id": "mgHoRMzZqLmZ5Je-0",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mw40SoSKMsftC66E0"
+							},
+							"name": "Specialized",
+							"reference": "B87",
+							"local_notes": "@One species: House Cats, Macaws, etc.@",
+							"cost_adj": "-80%",
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One species@"
+							}
+						}
+					],
+					"base_points": 5,
+					"calc": {
+						"points": 5
+					}
+				},
+				{
+					"id": "thYABkwfN5qw6cvnS",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "txsH3nErsYg29kxhp"
+					},
+					"name": "Plant Empathy",
+					"reference": "B75,P48",
+					"tags": [
+						"Advantage",
+						"Mental"
+					],
+					"modifiers": [
+						{
+							"id": "m9jnT4pFUoWkeRcrX",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mq1JEhR71XxpD5v0K"
+							},
+							"name": "Remote",
+							"reference": "P48",
+							"cost_adj": "50%",
+							"disabled": true
+						},
+						{
+							"id": "mn1tPIaouQh7fzbyo",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m4sm_dvxU43NntUOy"
+							},
+							"name": "Specialized",
+							"reference": "P77",
+							"local_notes": "All terrestrial plants",
+							"cost_adj": "-40%",
+							"disabled": true
+						},
+						{
+							"id": "mgI7lfY7GE9WKkgKn",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mSugr4MFaytLymB1i"
+							},
+							"name": "Specialized",
+							"reference": "P77",
+							"local_notes": "All aquatic plants",
+							"cost_adj": "-40%",
+							"disabled": true
+						},
+						{
+							"id": "mgNWWts-1w361RMMV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mc5I--zNxvxpMF72m"
+							},
+							"name": "Specialized",
+							"reference": "P77",
+							"local_notes": "@Large Subset: Herbs, Trees@",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "mu6LCF863oJNKkLto",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mirzqtzRf11pTbHFv"
+							},
+							"name": "Specialized",
+							"reference": "P77",
+							"local_notes": "@Small Subset: Evergreens, Medicinals@",
+							"cost_adj": "-60%",
+							"disabled": true
+						}
+					],
+					"base_points": 5,
+					"calc": {
+						"points": 5
+					}
+				}
+			],
+			"calc": {
+				"points": 25
+			}
+		}
+	]
+}

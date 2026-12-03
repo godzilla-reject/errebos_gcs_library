@@ -1,0 +1,2236 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BFvL0iRB7Rh_qon5h",
+	"name": "The Mage",
+	"target_points": {
+		"min": 60,
+		"max": 75
+	},
+	"traits": [
+		{
+			"id": "Tj8DJvod0fYkSs2Tw",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+				"id": "TqAkCPd12rV_FhiuN"
+			},
+			"name": "Mage Archetype",
+			"children": [
+				{
+					"id": "TSpPRfHtMih00ZJMZ",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "TADmZWzLd8jkbGuxW"
+					},
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "taJBmnFA85cq5_hYT",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tmp8yecgaZq9TOk59"
+							},
+							"name": "@Type@ Rank",
+							"reference": "B29",
+							"tags": [
+								"Advantage",
+								"Social"
+							],
+							"replacements": {
+								"Type": "Mage Guild"
+							},
+							"modifiers": [
+								{
+									"id": "mP9SQ84lkj-YAogAZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mNe37SgtxC8eULCFo"
+									},
+									"name": "Replaces Status",
+									"reference": "B29",
+									"cost_adj": "5",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m90UPskLKnQPCko8i",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mbMcdbaNtxtcYULba"
+									},
+									"name": "Courtesy",
+									"reference": "B29",
+									"cost_adj": "-4",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"points_per_level": 5,
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 10,
+								"level": 2,
+								"current_level": 2
+							}
+						},
+						{
+							"id": "ttDc9jQwAF-cM2Le1",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tpnv8EEpAS6Er2pwK"
+							},
+							"name": "Magery",
+							"reference": "B66",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "moJ4wEuT-P6YpGVND",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mtwqU3fcOaem8bFIH"
+									},
+									"name": "Dance",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mcHfN81c_sJ54Ux0i",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mG_rA5DrXWcLN8dZF"
+									},
+									"name": "Dark-Aspected",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m_j7p_ouIlcm9Udow",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "meoXcTrcKPP1HMolT"
+									},
+									"name": "Day-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mUj5Lh20SmwmWpSIN",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJoCDS10Dkj6fKZT-"
+									},
+									"name": "Musical",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "myxYeaAzTBg1N9os0",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwfZ4hw25U-iVWCdM"
+									},
+									"name": "Night-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m9jtbWYA7cf9jw0l6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mN8R9OfbWfzCzuG3Z"
+									},
+									"name": "One College",
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mtQ6uGPvXujYOK3x2",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPWIeUq0LCgtchmGn"
+									},
+									"name": "Solitary",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mfh3cv8ti0dAiKwca",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9blqDrTqxaidYCW2"
+									},
+									"name": "Song",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "thaumatology"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 15,
+								"level": 1,
+								"current_level": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 25
+					}
+				},
+				{
+					"id": "TR4GfdFmoTXwrD7Rl",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "Ta9F5hxjUiUnjd-i8"
+					},
+					"name": "Attributes",
+					"container_type": "attributes",
+					"children": [
+						{
+							"id": "tzSC7wrUNJQ1gRWKA",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Errebos Traits.adq",
+								"id": "tZZP5e6kA82V0GfPS"
+							},
+							"name": "Increased Potential",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Metaphysical"
+							],
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "pt",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 20,
+								"level": 2,
+								"current_level": 2
+							}
+						},
+						{
+							"id": "tvAjkfD-D9OwVLksz",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Errebos Traits.adq",
+								"id": "tk34AisToSnQdBnqd"
+							},
+							"name": "Extra Mana Points",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Metaphysical"
+							],
+							"points_per_level": 3,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "mp",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 5,
+							"calc": {
+								"points": 15,
+								"level": 5,
+								"current_level": 5
+							}
+						}
+					],
+					"calc": {
+						"points": 35
+					}
+				},
+				{
+					"id": "T-K5R8Y3h2CwOOiIE",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T8yAcHvqVxg--BYX7"
+					},
+					"name": "Disadvantages",
+					"children": [
+						{
+							"id": "t7PpPGq8srXH5gcqW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t1HUGl4o498iCyvrw"
+							},
+							"name": "Duty (@Duty@)",
+							"reference": "B133",
+							"tags": [
+								"Disadvantage",
+								"Social"
+							],
+							"replacements": {
+								"Duty": "Mage Guild"
+							},
+							"modifiers": [
+								{
+									"id": "M1ps5kShOtggFdbbA",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "Mj0nfAjCFkqJZhzsS"
+									},
+									"name": "Frequency",
+									"children": [
+										{
+											"id": "m95MTXIUaHuolGa8R",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mNOIsy4nln4ChGyeA"
+											},
+											"name": "Quite rarely",
+											"local_notes": "6-",
+											"cost_adj": "-2",
+											"disabled": true
+										},
+										{
+											"id": "mJQXkezQ51cwDWd-5",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "me6d4OmtvXBBFf1I5"
+											},
+											"name": "Fairly often",
+											"local_notes": "9-",
+											"cost_adj": "-5",
+											"disabled": true
+										},
+										{
+											"id": "maPNAi_aO5aAcN2hd",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mQbdS1_NDXIpJsDz2"
+											},
+											"name": "Quite often",
+											"local_notes": "12-",
+											"cost_adj": "-10",
+											"disabled": true
+										},
+										{
+											"id": "m_uLYRxo9yuyBhXgf",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mdFcqZm9tAsXoCxoj"
+											},
+											"name": "Almost all the time",
+											"local_notes": "15- or always on duty",
+											"cost_adj": "-15"
+										}
+									]
+								},
+								{
+									"id": "mojYybjvqfFpchLaV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "misi_VpkNq8LGn4-3"
+									},
+									"name": "Extremely Hazardous",
+									"cost_adj": "-5",
+									"disabled": true
+								},
+								{
+									"id": "md83sMIWII_vNXwki",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mQP9bjfs9rfd7TxRl"
+									},
+									"name": "Involuntary",
+									"cost_adj": "-5",
+									"disabled": true
+								},
+								{
+									"id": "mFs8BayCGEtyE7Nml",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mnvKL9if2GK0x6d26"
+									},
+									"name": "Nonhazardous",
+									"cost_adj": "5",
+									"disabled": true
+								}
+							],
+							"calc": {
+								"points": -15
+							}
+						}
+					],
+					"calc": {
+						"points": -15
+					}
+				},
+				{
+					"id": "TdQyMljJBL8LLiKcH",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T_kI1uJ7xcuzvPfid"
+					},
+					"name": "Languages and Culture",
+					"children": [
+						{
+							"id": "tv8DiE5NTx7Y7P_8s",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tw1Ad0oSMw2ATM4X1"
+							},
+							"name": "Language: @Language@",
+							"reference": "B24",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										},
+										"level": {
+											"compare": "at_least"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Language": "Spelltongue"
+							},
+							"modifiers": [
+								{
+									"id": "mXxL6_64Cf5sTWHWq",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m90gyWfoFCwhuguRP"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-6",
+									"disabled": true
+								},
+								{
+									"id": "mhh0cFP5X2R38Yubo",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mV0rSv1Gy7ewmWN9R"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mQcNPuCcfpn2yWLPj",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mug1KQtWB_7W1tX4Y"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mDHnRa9cUl2kZVIC-",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgrc2vgOzAxWOZZkh"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2"
+								},
+								{
+									"id": "mWFFjUsXxId5b01ux",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwuNCQGVTYqtk7HoN"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3",
+									"disabled": true
+								},
+								{
+									"id": "mdTcNpp-ueJHTx84W",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "ms1sy-pok847luQ-Z"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mK-zFszdjCisYVbjU",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mvnaY2g__eAf4A1Nq"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "m1-Sh_7DAlD3GryYa",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mqRs0mpk9UnRqT6OY"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "m2_ySWkULd7eb66PT",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mHNFSyWAL4HOlu5DK"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 5
+							}
+						}
+					],
+					"calc": {
+						"points": 5
+					}
+				},
+				{
+					"id": "Tm4rtiMrnWXAwoxz9",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "T4kYa7cmcDbGJQLrI"
+					},
+					"name": "Perks",
+					"children": [
+						{
+							"id": "tuHfp8Iyo7wiL8Mlu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "ts9hOD5V9mQFk64hc"
+							},
+							"name": "License (@Type@)",
+							"reference": "PU2:18",
+							"tags": [
+								"Perk",
+								"Social"
+							],
+							"replacements": {
+								"Type": "Practicing Mage"
+							},
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 1
+					}
+				},
+				{
+					"id": "TNS15xTp7tFzO4E7j",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "TuiNaNbsfUw7ChyMx"
+					},
+					"name": "Quirks",
+					"children": [
+						{
+							"id": "tzrw8L6SRULZAsnhI",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tOgiYDuQxhhlD5LuB"
+							},
+							"name": "Spell Signature",
+							"reference": "PU6:34",
+							"local_notes": "@Subject@",
+							"tags": [
+								"Quirk",
+								"Supernatural"
+							],
+							"base_points": -1,
+							"calc": {
+								"points": -1
+							}
+						}
+					],
+					"calc": {
+						"points": -1
+					}
+				}
+			],
+			"calc": {
+				"points": 50
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "SjRL29jOKic0nhKII",
+			"source": {
+				"library": "/test",
+				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+				"id": "SFIwCNzZ297bS-LQ7"
+			},
+			"name": "Mage Archetype Skills",
+			"children": [
+				{
+					"id": "S1AL-PSquwkliKKj6",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SaiskfijpP8uGWH3o"
+					},
+					"name": "Combat",
+					"children": [
+						{
+							"id": "SDz25uNLOOZa7BACz",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SnQw3v2lxW0H4WqM5"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sVFGCFmJAMjMvS6jt",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sOyWJEm6hrSyj4al_"
+									},
+									"name": "Innate Attack",
+									"reference": "B201",
+									"tags": [
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"specialization": "Beam",
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"modifier": -2
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sGfx_zRMBLJeknRKU",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "srCc5hZzKUhInxl3K"
+									},
+									"name": "Innate Attack",
+									"reference": "B201",
+									"tags": [
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"specialization": "Gaze",
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"modifier": -2
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sEPHiUUffy39A863_",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "s6rCvCSMxy5vSy3gd"
+									},
+									"name": "Innate Attack",
+									"reference": "B201",
+									"tags": [
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"specialization": "Breath",
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"modifier": -2
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sIQrPxyh5O-e5bZ3J",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sJvwPKtI422-KNEiv"
+									},
+									"name": "Innate Attack",
+									"reference": "B201",
+									"tags": [
+										"Combat",
+										"Ranged Combat",
+										"Weapon"
+									],
+									"specialization": "Projectile",
+									"difficulty": "dx/e",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"modifier": -2
+										}
+									],
+									"points": 1
+								}
+							]
+						},
+						{
+							"id": "SejNC-ip0BTddgPIh",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S385F3SqFVir1mkuw"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "Szjhb4ViNCWCisWF2",
+					"source": {
+						"library": "/test",
+						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+						"id": "SRkl4pz1Ak7vT5j5l"
+					},
+					"name": "Knowledge",
+					"children": [
+						{
+							"id": "SMn5gjtGqkftkusHr",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "SgUaxHhqH51XNKy1-"
+							},
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sxF90dSAJqkuqvifZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sGkpZOHz0g5ARAcej"
+									},
+									"name": "Thaumatology",
+									"reference": "B225",
+									"tags": [
+										"Magical",
+										"Occult"
+									],
+									"difficulty": "iq/vh",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -7
+										}
+									],
+									"points": 1
+								}
+							]
+						},
+						{
+							"id": "S3Yp7h96cYjwH0CNy",
+							"source": {
+								"library": "/test",
+								"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
+								"id": "S6jVuLQgaGChjp3q9"
+							},
+							"name": "Techniques"
+						}
+					]
+				}
+			]
+		}
+	],
+	"spells": [
+		{
+			"id": "POTPDFH6gYENiJ8Kt",
+			"name": "Healing Spells",
+			"children": [
+				{
+					"id": "pSJnLAF4-cZSMvzcQ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pa3BvhMG2R31rnvP1"
+					},
+					"name": "Lend Energy",
+					"reference": "M89",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "1/pt",
+					"maintenance_cost": "-",
+					"casting_time": "1 sec",
+					"duration": "Permanent",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "empathy"
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pwG45yoe0LPYNDhX_",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "p0egxfyUPAzxaHzW0"
+					},
+					"name": "Recover Energy",
+					"reference": "M89",
+					"tags": [
+						"Healing"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Healing"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Special",
+					"casting_cost": "0",
+					"maintenance_cost": "0",
+					"casting_time": "1 sec",
+					"duration": "Special",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": false,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "does_not_contain",
+											"qualifier": "one college"
+										}
+									},
+									{
+										"type": "trait_prereq",
+										"has": true,
+										"name": {
+											"compare": "is",
+											"qualifier": "magery"
+										},
+										"level": {
+											"compare": "at_least",
+											"qualifier": 1
+										},
+										"notes": {
+											"compare": "contains",
+											"qualifier": "one college (healing)"
+										}
+									}
+								]
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "lend energy"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				}
+			]
+		},
+		{
+			"id": "PgdVPI9PEbH_iw4Iw",
+			"name": "Knowledge Spells",
+			"children": [
+				{
+					"id": "ptOaCsxauKirzaKb9",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pZS-gKursopjtli-7"
+					},
+					"name": "Detect Magic",
+					"reference": "M101",
+					"tags": [
+						"Knowledge"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Knowledge"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "2",
+					"maintenance_cost": "-",
+					"casting_time": "5 sec",
+					"duration": "Instant",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (knowledge)"
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pAD2c0up5-wRSoCKL",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pJHNnI-0SDE24qt3V"
+					},
+					"name": "Mage Sight",
+					"reference": "M102",
+					"tags": [
+						"Knowledge"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Knowledge"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Regular",
+					"casting_cost": "3",
+					"maintenance_cost": "2",
+					"casting_time": "1 sec",
+					"duration": "1 min",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "detect magic"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				},
+				{
+					"id": "pjQBlkf0iKgxxipmN",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Magic/Magic Spells.spl",
+						"id": "pfdsKxo-SH31RU0sy"
+					},
+					"name": "Sense Mana",
+					"reference": "M101",
+					"tags": [
+						"Knowledge"
+					],
+					"difficulty": "iq/h",
+					"college": [
+						"Knowledge"
+					],
+					"power_source": "Arcane",
+					"spell_class": "Info",
+					"casting_cost": "3",
+					"maintenance_cost": "-",
+					"casting_time": "5 sec",
+					"duration": "Instant",
+					"prereq_count": 1,
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "detect magic"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					},
+					"points": 1
+				}
+			]
+		},
+		{
+			"id": "PI0NgU0i5cir7flH2",
+			"name": "Other Spells",
+			"local_notes": "Spend another 15 points on spells of your choice. These 15 points can also be spent on a magical style."
+		}
+	],
+	"equipment": [
+		{
+			"id": "ezfzEA6mO7_pbgJ5r",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+				"id": "eFzP9JD9-OG9V7oxp"
+			},
+			"description": "Clothing",
+			"reference": "DFA110",
+			"local_notes": "Starting clothes (free)",
+			"tags": [
+				"Clothes"
+			],
+			"base_weight": "2 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "2 lb",
+				"extended_weight": "2 lb"
+			}
+		},
+		{
+			"id": "ewVrxFo3ORrm_QFHa",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Basic Delver Package.gct",
+				"id": "eKTHTzc3n3QpJtzDh"
+			},
+			"description": "Small Belt Knife",
+			"reference": "PY106:11",
+			"tags": [
+				"Melee Weapon",
+				"Missile Weapon"
+			],
+			"base_value": "15",
+			"base_weight": "0.25 lb",
+			"weapons": [
+				{
+					"id": "wSAEQiqVBXuECKUhP",
+					"sv": 1,
+					"damage": {
+						"type": "cut",
+						"st": "sw",
+						"base": "-3"
+					},
+					"strength": "5",
+					"usage": "Swung",
+					"reach": "C,1",
+					"parry": "-1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Knife"
+							},
+							"modifier": -1
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sword!"
+							},
+							"modifier": -1
+						}
+					],
+					"calc": {
+						"damage": "sw-3 cut"
+					}
+				},
+				{
+					"id": "w0e8NG1hsSqIbgvBJ",
+					"sv": 1,
+					"damage": {
+						"type": "imp",
+						"st": "thr",
+						"base": "-1"
+					},
+					"strength": "5",
+					"usage": "Thrust",
+					"reach": "C",
+					"parry": "-1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Knife"
+							},
+							"modifier": -1
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sword!"
+							},
+							"modifier": -1
+						}
+					],
+					"calc": {
+						"damage": "thr-1 imp"
+					}
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 15,
+				"extended_value": 15,
+				"weight": "0.25 lb",
+				"extended_weight": "0.25 lb"
+			}
+		},
+		{
+			"id": "EKeRKv-mDyDJDG3qZ",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Cartographer's Package.gct",
+				"id": "Es3AbV_DnidgA_vpn"
+			},
+			"description": "Scroll Case",
+			"reference": "DFA114",
+			"local_notes": "Waterproof; Fireproof; Requires a Ready to open or close; 1d seconds to find a specific scroll; Comes with a shoulder strap",
+			"tags": [
+				"Scholarly Gear"
+			],
+			"base_value": "75",
+			"base_weight": "1 lb",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "contained_quantity_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_most",
+							"qualifier": 20
+						}
+					}
+				]
+			},
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "eMI3b4GkQiiY5QTEN",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Cartographer's Package.gct",
+						"id": "eBrm6t8AgJxkExVm0"
+					},
+					"description": "Paper",
+					"reference": "DFA112",
+					"local_notes": "Single sheet",
+					"tags": [
+						"Scholarly Gear",
+						"Writing Equipment"
+					],
+					"base_value": "1",
+					"base_weight": "0.05 lb",
+					"quantity": 20,
+					"equipped": true,
+					"calc": {
+						"value": 1,
+						"extended_value": 20,
+						"weight": "0.05 lb",
+						"extended_weight": "1 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 75,
+				"extended_value": 95,
+				"weight": "1 lb",
+				"extended_weight": "2 lb"
+			}
+		},
+		{
+			"id": "EF0p3d82rBgQ3-2Lo",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Cartographer's Package.gct",
+				"id": "EJIMxpibqhMutSkc7"
+			},
+			"description": "Haversack",
+			"reference": "PY106:11",
+			"local_notes": "Worn on Shoulder",
+			"tags": [
+				"Container"
+			],
+			"base_value": "30",
+			"base_weight": "1 lb",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "contained_weight_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_most",
+							"qualifier": "10 lb"
+						}
+					}
+				]
+			},
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "e3ATM2VCABNxj7T_o",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Cartographer's Package.gct",
+						"id": "elU3dma1FQXYj3kKa"
+					},
+					"description": "Chalk",
+					"reference": "DFA112",
+					"tags": [
+						"Tools"
+					],
+					"base_value": "1",
+					"base_weight": "0.25 lb",
+					"quantity": 2,
+					"equipped": true,
+					"calc": {
+						"value": 1,
+						"extended_value": 2,
+						"weight": "0.25 lb",
+						"extended_weight": "0.5 lb"
+					}
+				},
+				{
+					"id": "e8LrGW8-naKBjawu3",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Cartographer's Package.gct",
+						"id": "edgRDU_y-e7GVKo_K"
+					},
+					"description": "Glow Vial",
+					"reference": "DFA115",
+					"local_notes": "Drop separate pill into vial to create light in 2 yard radius for 12 hours; Includes lanyard",
+					"tags": [
+						"Chemicals",
+						"Concoctions",
+						"Utility"
+					],
+					"base_value": "30",
+					"base_weight": "0.5 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 30,
+						"extended_value": 30,
+						"weight": "0.5 lb",
+						"extended_weight": "0.5 lb"
+					}
+				},
+				{
+					"id": "e6oJan_9S7SHl_oB0",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Cartographer's Package.gct",
+						"id": "e7X3JTkTF2468aduK"
+					},
+					"description": "Scribe’s Kit",
+					"reference": "DFA112",
+					"tags": [
+						"Writing Equipment"
+					],
+					"base_value": "50",
+					"base_weight": "2 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 50,
+						"extended_value": 50,
+						"weight": "2 lb",
+						"extended_weight": "2 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 30,
+				"extended_value": 112,
+				"weight": "1 lb",
+				"extended_weight": "4 lb"
+			}
+		},
+		{
+			"id": "Eo1jS42tQ3wDLAJGd",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+				"id": "EWhoTmrnOhFXUcaep"
+			},
+			"description": "Backpack, Small",
+			"reference": "DFA111",
+			"tags": [
+				"Camping and Survival Gear"
+			],
+			"base_value": "60",
+			"base_weight": "3 lb",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "contained_weight_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_most",
+							"qualifier": "40 lb"
+						}
+					}
+				]
+			},
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "eS2Ekq1N7qF_qsR1i",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "eHASnaoJysc9mRpYv"
+					},
+					"description": "Torch",
+					"reference": "DFA111",
+					"local_notes": "Eliminates darkness penalties in a 2 yard radius; Requires a hand; Burns for 1 hour",
+					"tags": [
+						"Light Sources"
+					],
+					"base_value": "3",
+					"base_weight": "1 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 3,
+						"extended_value": 3,
+						"weight": "1 lb",
+						"extended_weight": "1 lb"
+					}
+				},
+				{
+					"id": "eKeskZibNf68cnblm",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Basic Delver Package.gct",
+						"id": "eO8bTIB7ktWJaeoJv"
+					},
+					"description": "Blanket",
+					"reference": "DFA111",
+					"tags": [
+						"Camping and Survival Gear"
+					],
+					"base_value": "20",
+					"base_weight": "4 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 20,
+						"extended_value": 20,
+						"weight": "4 lb",
+						"extended_weight": "4 lb"
+					}
+				},
+				{
+					"id": "euNFAjvYKY4ov51iA",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "ea73dWpKBYSar80nD"
+					},
+					"description": "Rations",
+					"reference": "DFA111",
+					"local_notes": "One meal",
+					"tags": [
+						"Camping and Survival Gear"
+					],
+					"base_value": "2",
+					"base_weight": "0.5 lb",
+					"quantity": 6,
+					"equipped": true,
+					"calc": {
+						"value": 2,
+						"extended_value": 12,
+						"weight": "0.5 lb",
+						"extended_weight": "3 lb"
+					}
+				},
+				{
+					"id": "eMnYHJgYiigjfWkE4",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "eyWictamhA0BjDyHO"
+					},
+					"description": "Personal Basics",
+					"reference": "DFA111",
+					"local_notes": "Basic equipment for camping; -2 to Survival rolls without it",
+					"tags": [
+						"Camping and Survival Gear"
+					],
+					"base_value": "5",
+					"base_weight": "1 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 5,
+						"extended_value": 5,
+						"weight": "1 lb",
+						"extended_weight": "1 lb"
+					}
+				},
+				{
+					"id": "eRmAsV9WcSO0JiRnp",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "e14Vl6T0462d5fUfl"
+					},
+					"description": "Rope, 3/8”",
+					"reference": "DFA111",
+					"local_notes": "10 yards; Supports 300 lb",
+					"tags": [
+						"Miscellaneous Hardware"
+					],
+					"base_value": "5",
+					"base_weight": "1.5 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 5,
+						"extended_value": 5,
+						"weight": "1.5 lb",
+						"extended_weight": "1.5 lb"
+					}
+				},
+				{
+					"id": "ESP-lWzDZLHoo325K",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+						"id": "Eix6finKqIDx7_vuM"
+					},
+					"description": "Canteen",
+					"reference": "DFA111",
+					"local_notes": "Holds 1 quart of liquid",
+					"tags": [
+						"Camping and Survival Gear"
+					],
+					"base_value": "10",
+					"base_weight": "1 lb",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "contained_weight_prereq",
+								"has": true,
+								"qualifier": {
+									"compare": "at_most",
+									"qualifier": "2 lb"
+								}
+							}
+						]
+					},
+					"quantity": 1,
+					"equipped": true,
+					"children": [
+						{
+							"id": "eViyQOeaSLp-bdXFw",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+								"id": "enmknU1mnMHCMGJ53"
+							},
+							"description": "Water",
+							"reference": "DFA111",
+							"local_notes": "1 Quart",
+							"tags": [
+								"Camping and Survival Gear"
+							],
+							"base_weight": "2 lb",
+							"quantity": 1,
+							"equipped": true,
+							"calc": {
+								"value": 0,
+								"extended_value": 0,
+								"weight": "2 lb",
+								"extended_weight": "2 lb"
+							}
+						}
+					],
+					"calc": {
+						"value": 10,
+						"extended_value": 10,
+						"weight": "1 lb",
+						"extended_weight": "3 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 60,
+				"extended_value": 115,
+				"weight": "3 lb",
+				"extended_weight": "16.5 lb"
+			}
+		},
+		{
+			"id": "EpuqmKe5dpUg7Q8cn",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Medical Package, Small.gct",
+				"id": "E3CisoBZxHheDHSEv"
+			},
+			"description": "Pouch",
+			"reference": "DFA111",
+			"tags": [
+				"Camping and Survival Gear"
+			],
+			"base_value": "10",
+			"base_weight": "0.2 lb",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "contained_weight_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_most",
+							"qualifier": "3 lb"
+						}
+					}
+				]
+			},
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "eYs46KWiB5XVEchwi",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Medical Package, Small.gct",
+						"id": "eqhJX1Ci-uBrVAeVu"
+					},
+					"description": "Bandages",
+					"reference": "DFA111",
+					"local_notes": "Basic equipment for First Aid",
+					"tags": [
+						"Medical Gear"
+					],
+					"base_value": "10",
+					"base_weight": "1 lb",
+					"max_uses": 6,
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 10,
+						"extended_value": 10,
+						"weight": "1 lb",
+						"extended_weight": "1 lb"
+					}
+				},
+				{
+					"id": "e7K19ztIUK12Q30_Z",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Loadouts/Medical Package, Small.gct",
+						"id": "ecG6P8PJK-sG-Yb0V"
+					},
+					"description": "First Aid Kit",
+					"reference": "DFA111",
+					"tags": [
+						"Medical Gear"
+					],
+					"base_value": "50",
+					"base_weight": "2 lb",
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "First Aid"
+							},
+							"amount": 1
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 50,
+						"extended_value": 50,
+						"weight": "2 lb",
+						"extended_weight": "2 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 10,
+				"extended_value": 70,
+				"weight": "0.2 lb",
+				"extended_weight": "3.2 lb"
+			}
+		},
+		{
+			"id": "EHXvhgwQ3X_N_bsWc",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Loadouts/Sample Starting Equipment.gct",
+				"id": "EAkPqWrbb6xrGnPal"
+			},
+			"description": "Pouch",
+			"reference": "DFA111",
+			"tags": [
+				"Camping and Survival Gear"
+			],
+			"base_value": "10",
+			"base_weight": "0.2 lb",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "contained_weight_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_most",
+							"qualifier": "3 lb"
+						}
+					}
+				]
+			},
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 10,
+				"extended_value": 10,
+				"weight": "0.2 lb",
+				"extended_weight": "0.2 lb"
+			}
+		},
+		{
+			"id": "E3Zlcs-awmzR9tC4g",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+				"id": "EDrfcLM6UTd3eEga0"
+			},
+			"description": "Light Cloth Armor Suit",
+			"reference": "DFA108",
+			"tags": [
+				"Armor"
+			],
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "ePRY1-_TjtM6jsUHn",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "e1FD6c-vK3q51ApqT"
+					},
+					"description": "Light Cloth Body Armor",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Body Armor"
+					],
+					"base_value": "53",
+					"base_weight": "6.3 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"groin",
+								"neck",
+								"torso",
+								"vitals"
+							],
+							"amount": 1
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 53,
+						"extended_value": 53,
+						"weight": "6.3 lb",
+						"extended_weight": "6.3 lb"
+					}
+				},
+				{
+					"id": "eKefYkcIW4oQ1DYvJ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "e1FhIrpSuDWABcJD2"
+					},
+					"description": "Light Cloth Boots",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Footwear"
+					],
+					"base_value": "17",
+					"base_weight": "2.1 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"foot"
+							],
+							"amount": 1
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 17,
+						"extended_value": 17,
+						"weight": "2.1 lb",
+						"extended_weight": "2.1 lb"
+					}
+				},
+				{
+					"id": "eMvIN3MO9FkCTuJy1",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "e62Bs6XWo9ZvVM665"
+					},
+					"description": "Light Cloth Gloves",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Gloves"
+					],
+					"base_value": "5",
+					"base_weight": "0.6 lb",
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Traps"
+							},
+							"amount": -3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sleight of Hand"
+							},
+							"amount": -3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Pickpocket"
+							},
+							"amount": -3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Lockpicking"
+							},
+							"amount": -3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Knot-Tying"
+							},
+							"amount": -3
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"hand"
+							],
+							"amount": 1
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 5,
+						"extended_value": 5,
+						"weight": "0.6 lb",
+						"extended_weight": "0.6 lb"
+					}
+				},
+				{
+					"id": "e6t4daVCIMaDc0lSL",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "eMkcuibbztVBsfmkM"
+					},
+					"description": "Light Cloth Helmet",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Headgear"
+					],
+					"base_value": "13",
+					"base_weight": "1.5 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"skull"
+							],
+							"amount": 1
+						}
+					],
+					"modifiers": [
+						{
+							"id": "f6OyjDyqFjBIM9EMu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+								"id": "fMZLUmQvhaPBYLD4z"
+							},
+							"name": "Full Face Coverage",
+							"reference": "DFA108",
+							"local_notes": "Can't see your side hexes, even if you have Peripheral Vision",
+							"cost": "+5",
+							"weight": "+0.6 lb",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"face"
+									],
+									"amount": 1
+								},
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"eye"
+									],
+									"amount": 1
+								},
+								{
+									"type": "attribute_bonus",
+									"attribute": "hearing",
+									"amount": -4
+								}
+							],
+							"disabled": true
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 13,
+						"extended_value": 13,
+						"weight": "1.5 lb",
+						"extended_weight": "1.5 lb"
+					}
+				},
+				{
+					"id": "efmWEqwhtONyet_cA",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "ea5oWKLQtqMhHIN1t"
+					},
+					"description": "Light Cloth Leggings",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Limb Armor"
+					],
+					"base_value": "37",
+					"base_weight": "4.5 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"leg"
+							],
+							"amount": 1
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 37,
+						"extended_value": 37,
+						"weight": "4.5 lb",
+						"extended_weight": "4.5 lb"
+					}
+				},
+				{
+					"id": "ejEqLkIMc70VpoNXg",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Equipment.eqp",
+						"id": "eVg0TPYrhQs32YGiJ"
+					},
+					"description": "Light Cloth Sleeves",
+					"reference": "DFA108",
+					"tags": [
+						"Armor",
+						"Limb Armor"
+					],
+					"base_value": "25",
+					"base_weight": "3 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"arm"
+							],
+							"amount": 1
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 25,
+						"extended_value": 25,
+						"weight": "3 lb",
+						"extended_weight": "3 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 0,
+				"extended_value": 150,
+				"weight": "0 lb",
+				"extended_weight": "18 lb"
+			}
+		}
+	]
+}

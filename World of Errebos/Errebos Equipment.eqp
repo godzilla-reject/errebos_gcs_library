@@ -1,0 +1,468 @@
+{
+	"file_type": "equipment_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "EwtGhcikpifzemALS",
+			"container_type": "group",
+			"description": "Currency: Empire of Erreb",
+			"tags": [
+				"Money: Errebosian Coins"
+			],
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "ekcSwhTaXVi3k6X1E",
+					"description": "Cupren",
+					"local_notes": "Copper Coin",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "1",
+					"base_weight": "0.008",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 1,
+						"extended_value": 1,
+						"weight": "0.008 lb",
+						"extended_weight": "0.008 lb"
+					}
+				},
+				{
+					"id": "efM42mfBI9gl_7cE0",
+					"description": "Cupral",
+					"local_notes": "Copper Slug",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "4",
+					"base_weight": "0.032",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 4,
+						"extended_value": 4,
+						"weight": "0.032 lb",
+						"extended_weight": "0.032 lb"
+					}
+				},
+				{
+					"id": "eCJXD2alNPRXdoyp0",
+					"description": "Argen",
+					"local_notes": "Silver Coin",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "20",
+					"base_weight": "0.004",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 20,
+						"extended_value": 20,
+						"weight": "0.004 lb",
+						"extended_weight": "0.004 lb"
+					}
+				},
+				{
+					"id": "eMHTlzsaOQYcXQ6YL",
+					"description": "Auren",
+					"local_notes": "Gold Coin",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "200",
+					"base_weight": "0.004",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 200,
+						"extended_value": 200,
+						"weight": "0.004 lb",
+						"extended_weight": "0.004 lb"
+					}
+				},
+				{
+					"id": "etIlktjJhSjPQkp-4",
+					"description": "Lectren",
+					"local_notes": "Electrum Coin",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "400",
+					"base_weight": "0.004",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 400,
+						"extended_value": 400,
+						"weight": "0.004 lb",
+						"extended_weight": "0.004 lb"
+					}
+				},
+				{
+					"id": "ebY4Hmmbku1AWp9UH",
+					"description": "Aurel",
+					"local_notes": "Gold Slug",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "800",
+					"base_weight": "0.016",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 800,
+						"extended_value": 800,
+						"weight": "0.016 lb",
+						"extended_weight": "0.016 lb"
+					}
+				},
+				{
+					"id": "ez33sN9kpwooT75Zi",
+					"description": "Ohren",
+					"local_notes": "Arcanite Coin",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "1000",
+					"base_weight": "0.006",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 1000,
+						"extended_value": 1000,
+						"weight": "0.006 lb",
+						"extended_weight": "0.006 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 0,
+				"extended_value": 2425,
+				"weight": "0 lb",
+				"extended_weight": "0.074 lb"
+			}
+		},
+		{
+			"id": "EdLnnW6_pzpU0HRpm",
+			"container_type": "group",
+			"description": "Currency: United Technate of Ulban",
+			"tags": [
+				"Money: Errebosian Coins"
+			],
+			"quantity": 1,
+			"equipped": true,
+			"children": [
+				{
+					"id": "e87XvqwlztlV9LCdP",
+					"description": "Scrip",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "0.01",
+					"base_weight": "0.008",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 0.01,
+						"extended_value": 0.01,
+						"weight": "0.008 lb",
+						"extended_weight": "0.008 lb"
+					}
+				},
+				{
+					"id": "etfW-TYtzWywxJmFw",
+					"description": "Two-Scrip",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "0.02",
+					"base_weight": "0.008",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 0.02,
+						"extended_value": 0.02,
+						"weight": "0.008 lb",
+						"extended_weight": "0.008 lb"
+					}
+				},
+				{
+					"id": "exNSQRqrVFNVaO1eK",
+					"description": "Five-Scrip",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "0.05",
+					"base_weight": "0.008",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 0.05,
+						"extended_value": 0.05,
+						"weight": "0.008 lb",
+						"extended_weight": "0.008 lb"
+					}
+				},
+				{
+					"id": "eGMwa8JaeCMQY90ho",
+					"description": "Quarter-Mark",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "0.25",
+					"base_weight": "0.008",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 0.25,
+						"extended_value": 0.25,
+						"weight": "0.008 lb",
+						"extended_weight": "0.008 lb"
+					}
+				},
+				{
+					"id": "eTPht5728rJQyTIPV",
+					"description": "Half-Mark",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "0.5",
+					"base_weight": "0.008",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 0.5,
+						"extended_value": 0.5,
+						"weight": "0.008 lb",
+						"extended_weight": "0.008 lb"
+					}
+				},
+				{
+					"id": "e__WsqNu6Sj9ksJbY",
+					"description": "Mark",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "1",
+					"base_weight": "0.004",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 1,
+						"extended_value": 1,
+						"weight": "0.004 lb",
+						"extended_weight": "0.004 lb"
+					}
+				},
+				{
+					"id": "ebO6EJnjz3I3vznp9",
+					"description": "Two-Mark",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "2",
+					"base_weight": "0.004",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 2,
+						"extended_value": 2,
+						"weight": "0.004 lb",
+						"extended_weight": "0.004 lb"
+					}
+				},
+				{
+					"id": "eV35VopqVJBQu2NIM",
+					"description": "Five-Mark",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "5",
+					"base_weight": "0.004",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 5,
+						"extended_value": 5,
+						"weight": "0.004 lb",
+						"extended_weight": "0.004 lb"
+					}
+				},
+				{
+					"id": "eay6_SpmR_tPDlCvR",
+					"description": "Ten-Mark",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "10",
+					"base_weight": "0.004",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 10,
+						"extended_value": 10,
+						"weight": "0.004 lb",
+						"extended_weight": "0.004 lb"
+					}
+				},
+				{
+					"id": "eh5Z-YFaZfJKTpGZQ",
+					"description": "Twenty-Mark",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "20",
+					"base_weight": "0.004",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 20,
+						"extended_value": 20,
+						"weight": "0.004 lb",
+						"extended_weight": "0.004 lb"
+					}
+				},
+				{
+					"id": "eOUNTOK11tHWhQBqj",
+					"description": "Fifty-Mark",
+					"tags": [
+						"Money: Errebosian Coins"
+					],
+					"base_value": "50",
+					"base_weight": "0.004",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 50,
+						"extended_value": 50,
+						"weight": "0.004 lb",
+						"extended_weight": "0.004 lb"
+					}
+				}
+			],
+			"calc": {
+				"value": 0,
+				"extended_value": 88.83,
+				"weight": "0 lb",
+				"extended_weight": "0.064 lb"
+			}
+		},
+		{
+			"id": "eDPSAvbQ0vkzMhO4l",
+			"description": "Ultra Greatsword",
+			"tech_level": "3",
+			"legality_class": "4",
+			"tags": [
+				"Melee Weapon"
+			],
+			"base_value": "1600",
+			"base_weight": "20",
+			"weapons": [
+				{
+					"id": "whGjNe0zpanDB1A1G",
+					"sv": 1,
+					"damage": {
+						"type": "cut",
+						"st": "sw",
+						"base": "5"
+					},
+					"strength": "14†",
+					"usage": "Swing",
+					"reach": "1-3",
+					"parry": "0U",
+					"block": "0",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Two-Handed Sword"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"damage": "sw+5 cut"
+					}
+				},
+				{
+					"id": "wE45CHkTlYXpkIeVv",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "4"
+					},
+					"strength": "14†",
+					"usage": "Thrust",
+					"reach": "1-3",
+					"parry": "0U",
+					"block": "0",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Two-Handed Sword"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"damage": "thr+4 cr"
+					}
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 1600,
+				"extended_value": 1600,
+				"weight": "20 lb",
+				"extended_weight": "20 lb"
+			}
+		}
+	]
+}

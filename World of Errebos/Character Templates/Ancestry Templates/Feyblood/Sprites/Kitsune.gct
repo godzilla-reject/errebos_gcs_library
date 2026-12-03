@@ -1,0 +1,1981 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BolcObiTZMw1b0Er5",
+	"name": "Kitsune",
+	"target_points": {
+		"max": 50
+	},
+	"traits": [
+		{
+			"id": "Tt2tUiSBTi0NdukrB",
+			"name": "Kitsune",
+			"ancestry": "Human",
+			"container_type": "ancestry",
+			"children": [
+				{
+					"id": "Te4VvaIreQQNCM9WC",
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "t8hgdIfzBKInyFHki",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tap6QZdAg9aCR_Tvf"
+							},
+							"name": "Detect",
+							"reference": "B48,P47,PSI14",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Mental",
+								"Physical"
+							],
+							"replacements": {
+								"Common Substance/Condition": "Magic"
+							},
+							"modifiers": [
+								{
+									"id": "moD6QwIwqOnWC8I7U",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mnsNPa2hsUzfnbkKY"
+									},
+									"name": "@Rare Substance/Condition@",
+									"reference": "B48",
+									"cost_adj": "5",
+									"disabled": true
+								},
+								{
+									"id": "m63vjWZ_4F6QefuvZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mDvDpqyCGkfgiLw0x"
+									},
+									"name": "@Occasional Substance/Condition@",
+									"reference": "B48",
+									"cost_adj": "10",
+									"disabled": true
+								},
+								{
+									"id": "mvrVb3Bb3JqJ8f9pi",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mdsnlWJ_-US-lQZ-S"
+									},
+									"name": "@Common Substance/Condition@",
+									"reference": "B48",
+									"cost_adj": "20"
+								},
+								{
+									"id": "m1XOw_HY2Olp3AXW2",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mntz253Yj9gk03Tgr"
+									},
+									"name": "@Very Common Substance/Condition@",
+									"reference": "B48",
+									"cost_adj": "30",
+									"disabled": true
+								},
+								{
+									"id": "mf-wuAUGSP9j1GSQQ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPPmEWFiFW4xnAUQC"
+									},
+									"name": "Precise",
+									"reference": "B48",
+									"cost_adj": "100%",
+									"disabled": true
+								},
+								{
+									"id": "mqNWskYTFZoT7K-jg",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mm7NFTGMT7WAVUoUK"
+									},
+									"name": "Signal Detection",
+									"reference": "B48",
+									"disabled": true
+								},
+								{
+									"id": "mJLT6SHLvp4sWljJS",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3Gi0baQ4JRyWUrQ9"
+									},
+									"name": "Vague",
+									"reference": "B48",
+									"cost_adj": "-50%",
+									"disabled": true
+								},
+								{
+									"id": "mjSMwtIL5R9XzjS2P",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mGdSFXcLrAT2nxDSA"
+									},
+									"name": "Analyzing",
+									"reference": "P47",
+									"cost_adj": "100%",
+									"disabled": true
+								},
+								{
+									"id": "mQ3e-oZsK63jync1t",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m7xnF5_vszgFiXnBl"
+									},
+									"name": "Lock-On",
+									"reference": "PSI14",
+									"cost_adj": "50%",
+									"disabled": true
+								},
+								{
+									"id": "mtSAhRPcSO69jcuIk",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgaprlX_XNaG30HrT"
+									},
+									"name": "Precise, Nontargeting",
+									"reference": "PSI14",
+									"cost_adj": "90%",
+									"disabled": true
+								},
+								{
+									"id": "mXdH0acptn7cs_0e5",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mIxoaFOb0BoMgiDhw"
+									},
+									"name": "Analysis Only",
+									"reference": "PSI14",
+									"cost_adj": "-50%",
+									"disabled": true
+								},
+								{
+									"id": "mYCNpo5hmTil_m7yq",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mq_xs1pOJ_lu7rYHd"
+									},
+									"name": "Cannot Analyze",
+									"reference": "PSI14",
+									"cost_adj": "-10%",
+									"disabled": true
+								}
+							],
+							"calc": {
+								"points": 20
+							}
+						},
+						{
+							"id": "tadAV5WDvSTBC5xjt",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tpnv8EEpAS6Er2pwK"
+							},
+							"name": "Magery",
+							"reference": "B66",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "mNSXKKdjSTqUAmKOA",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mtwqU3fcOaem8bFIH"
+									},
+									"name": "Dance",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mlioNqtYEGnQtIZRV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mG_rA5DrXWcLN8dZF"
+									},
+									"name": "Dark-Aspected",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mlBE7fwF_YcnTLTwJ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "meoXcTrcKPP1HMolT"
+									},
+									"name": "Day-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mN8qocd_-pSklJeX9",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJoCDS10Dkj6fKZT-"
+									},
+									"name": "Musical",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mHEqm6oFst9uADte6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwfZ4hw25U-iVWCdM"
+									},
+									"name": "Night-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mP_HpjR05TkgrkHbz",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mN8R9OfbWfzCzuG3Z"
+									},
+									"name": "One College",
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mfyQWu0E8jusV8J3O",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPWIeUq0LCgtchmGn"
+									},
+									"name": "Solitary",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mMnpj-xvt9Se_ypLN",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9blqDrTqxaidYCW2"
+									},
+									"name": "Song",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "thaumatology"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"calc": {
+								"points": 5,
+								"level": 0,
+								"current_level": 0
+							}
+						},
+						{
+							"id": "tEEoEsovAH4BUso2N",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tqyRvrXKWtUMlIEQe"
+							},
+							"name": "Alternate Form (@Form@)",
+							"reference": "B83",
+							"local_notes": "<script>entity.exists ? \"\" : \"Set levels equal to how much more the form costs than your base form, if it's your most expensive form\"</script>",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Physical"
+							],
+							"replacements": {
+								"Form": "Fox"
+							},
+							"modifiers": [
+								{
+									"id": "mnbMua04-hAbRXjMp",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mhWix3XezU6yjuhRe"
+									},
+									"name": "Only one alternate form",
+									"reference": "B84",
+									"reference_highlight": "If you have a single Alternate Form",
+									"cost_adj": "-10%",
+									"affects": "levels_only"
+								},
+								{
+									"id": "mezmeIVgOT4alfHL-",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mz87VPNn5Q7CVrEob"
+									},
+									"name": "Cosmetic",
+									"reference": "B84",
+									"cost_adj": "-50%",
+									"affects": "base_only",
+									"disabled": true
+								},
+								{
+									"id": "mu3hQ3H5ptaHZdlcX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9Fel4NlgxR0_3TRc"
+									},
+									"name": "Absorptive Change",
+									"reference": "P75",
+									"local_notes": "@Level of Absorptive Change. 1 None, 2, Light, 3, Medium, 4, Heavy, 5, Extra Heavy@",
+									"cost_adj": "5%",
+									"affects": "base_only",
+									"levels": 1,
+									"disabled": true
+								},
+								{
+									"id": "mXunjEu4lCOxqDGcI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mLt6pWvn-Zo3LlEfa"
+									},
+									"name": "Active Change",
+									"reference": "P75",
+									"cost_adj": "20%",
+									"affects": "base_only",
+									"disabled": true
+								},
+								{
+									"id": "mVM_E7VX94etdTkCL",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m0r1LFX4nWKS8Gbpo"
+									},
+									"name": "Non-Reciprocal Damage",
+									"reference": "P75",
+									"cost_adj": "50%",
+									"affects": "base_only",
+									"disabled": true
+								},
+								{
+									"id": "mvHJNJoP5vQLfQsNE",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mq6kg6TTUqUu4QCtX"
+									},
+									"name": "Once On, Stays On",
+									"reference": "P75",
+									"cost_adj": "50%",
+									"affects": "base_only",
+									"disabled": true
+								},
+								{
+									"id": "mNmkZjEDxtfUORydl",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mTzNRvbg6L5qeZzWr"
+									},
+									"name": "Reciprocal Rest",
+									"reference": "P75",
+									"cost_adj": "30%",
+									"affects": "base_only",
+									"disabled": true
+								},
+								{
+									"id": "mF4vJwOmMMHF7kvvk",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZdOX58LdojEAftgW"
+									},
+									"name": "Projected Form",
+									"reference": "P75",
+									"cost_adj": "-50%",
+									"affects": "base_only",
+									"disabled": true
+								},
+								{
+									"id": "moiPKbPTL0_zKtd34",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mp7YPYBQH0LtrfqCU"
+									},
+									"name": "Takes Extra Time",
+									"reference": "B115",
+									"cost_adj": "-10%",
+									"affects": "base_only",
+									"levels": 1,
+									"disabled": true
+								},
+								{
+									"id": "mfUk4MEdIU1zbeMGz",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Powers/Powers Modifiers.adm",
+										"id": "mTvkmxweTpZMphMq8"
+									},
+									"name": "Magical",
+									"reference": "P27",
+									"local_notes": "Requires ambient Mana, and vulnerable to anti-powers.",
+									"cost_adj": "-10%"
+								}
+							],
+							"base_points": 15,
+							"points_per_level": 1,
+							"can_level": true,
+							"calc": {
+								"points": 14,
+								"resolved_notes": "Set levels equal to how much more the form costs than your base form, if it's your most expensive form",
+								"level": 0,
+								"current_level": 0
+							}
+						},
+						{
+							"id": "TJo81x7ahJ_Pw3FOJ",
+							"name": "Alternative Forms",
+							"container_type": "alternative_abilities",
+							"alternative_slots": 1,
+							"children": [
+								{
+									"id": "T8ptz7yZAuQ_vX-cq",
+									"name": "Fox Form",
+									"disabled": true,
+									"ancestry": "Human",
+									"container_type": "ancestry",
+									"children": [
+										{
+											"id": "TrzDhbGO37_Z9jkOY",
+											"name": "Advantages",
+											"children": [
+												{
+													"id": "ti8XQmHrvYtkWSME5",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "t6XtSYhM7yan5_B73"
+													},
+													"name": "Acute Hearing",
+													"reference": "B35",
+													"tags": [
+														"Advantage",
+														"Physical"
+													],
+													"points_per_level": 2,
+													"features": [
+														{
+															"type": "attribute_bonus",
+															"attribute": "hearing",
+															"amount": 1,
+															"per_level": true
+														}
+													],
+													"can_level": true,
+													"levels": 2,
+													"calc": {
+														"points": 0,
+														"level": 2,
+														"current_level": 0
+													}
+												},
+												{
+													"id": "tbRNMbA4_ILyeW4Zz",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "tkdGzhkqoMAQbknEc"
+													},
+													"name": "Acute Vision",
+													"reference": "B35",
+													"tags": [
+														"Advantage",
+														"Physical"
+													],
+													"points_per_level": 2,
+													"features": [
+														{
+															"type": "attribute_bonus",
+															"attribute": "vision",
+															"amount": 1,
+															"per_level": true
+														}
+													],
+													"can_level": true,
+													"levels": 2,
+													"calc": {
+														"points": 0,
+														"level": 2,
+														"current_level": 0
+													}
+												},
+												{
+													"id": "t_E4jeakMHELSq-uC",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "tk0ZKpvgqpE35AZcM"
+													},
+													"name": "Night Vision",
+													"reference": "B71,P87",
+													"tags": [
+														"Advantage",
+														"Physical"
+													],
+													"points_per_level": 1,
+													"can_level": true,
+													"levels": 5,
+													"calc": {
+														"points": 0,
+														"level": 5,
+														"current_level": 0
+													}
+												}
+											],
+											"calc": {
+												"points": 0
+											}
+										},
+										{
+											"id": "ToTPsBtFPPyvgjDTA",
+											"name": "Attributes",
+											"container_type": "attributes",
+											"children": [
+												{
+													"id": "tWp8JmKPZ-xmMPTXn",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "thI3hK3riuknUwkHF"
+													},
+													"name": "Decreased Strength",
+													"reference": "B14",
+													"tags": [
+														"Attribute",
+														"Disadvantage",
+														"Physical"
+													],
+													"points_per_level": -10,
+													"features": [
+														{
+															"type": "attribute_bonus",
+															"attribute": "st",
+															"amount": -1,
+															"per_level": true
+														}
+													],
+													"can_level": true,
+													"levels": 6,
+													"calc": {
+														"points": 0,
+														"level": 6,
+														"current_level": 0
+													}
+												},
+												{
+													"id": "tF44F2nO1WDKlhriO",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "tGWOSEE6SmBHACE6Y"
+													},
+													"name": "Increased Dexterity",
+													"reference": "B15",
+													"tags": [
+														"Advantage",
+														"Attribute",
+														"Physical"
+													],
+													"points_per_level": 20,
+													"features": [
+														{
+															"type": "attribute_bonus",
+															"attribute": "dx",
+															"amount": 1,
+															"per_level": true
+														}
+													],
+													"can_level": true,
+													"levels": 2,
+													"calc": {
+														"points": 0,
+														"level": 2,
+														"current_level": 0
+													}
+												},
+												{
+													"id": "tyoeVEoM8OXihsVzn",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "t9JmDbmYS-RXMN3vt"
+													},
+													"name": "Decreased Size Modifier",
+													"reference": "B19",
+													"tags": [
+														"Attribute",
+														"Disadvantage",
+														"Physical"
+													],
+													"features": [
+														{
+															"type": "attribute_bonus",
+															"attribute": "sm",
+															"amount": -1,
+															"per_level": true
+														}
+													],
+													"can_level": true,
+													"levels": 2,
+													"calc": {
+														"points": 0,
+														"level": 2,
+														"current_level": 0
+													}
+												}
+											],
+											"calc": {
+												"points": 0
+											}
+										},
+										{
+											"id": "TEnmktQhrvpfVp_5B",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Furries/Races/Kitsune.gct",
+												"id": "TsDy9Q7Gi_D9iIN3_"
+											},
+											"name": "Meta-Trait: Quadruped",
+											"reference": "B263",
+											"container_type": "meta_trait",
+											"children": [
+												{
+													"id": "tBb9NX2YmHr77UgQZ",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "tLFklg798TKhdKuDn"
+													},
+													"name": "Extra Legs",
+													"reference": "B54",
+													"tags": [
+														"Advantage",
+														"Exotic",
+														"Physical"
+													],
+													"replacements": {
+														"3 or 4": "4"
+													},
+													"modifiers": [
+														{
+															"id": "m2bDl89eXisZbFR7Z",
+															"source": {
+																"library": "richardwilkes/gcs_master_library",
+																"path": "Basic Set/Basic Set Traits.adq",
+																"id": "mGMvEtEMFU7NoL59y"
+															},
+															"name": "@3 or 4@",
+															"reference": "B54",
+															"cost_adj": "5"
+														},
+														{
+															"id": "mDsO_Ykk9ubp2dgcu",
+															"source": {
+																"library": "richardwilkes/gcs_master_library",
+																"path": "Basic Set/Basic Set Traits.adq",
+																"id": "mPK2Jg8pgQHbx52ay"
+															},
+															"name": "@5 or 6@",
+															"reference": "B55",
+															"cost_adj": "10",
+															"disabled": true
+														},
+														{
+															"id": "mkzpr3R5x5uKQsMrY",
+															"source": {
+																"library": "richardwilkes/gcs_master_library",
+																"path": "Basic Set/Basic Set Traits.adq",
+																"id": "m8ZsB5btB62_W1Dd1"
+															},
+															"name": "@7+@",
+															"reference": "B55",
+															"cost_adj": "15",
+															"disabled": true
+														},
+														{
+															"id": "mkLzqmUCO29qtf_Xy",
+															"source": {
+																"library": "richardwilkes/gcs_master_library",
+																"path": "Basic Set/Basic Set Traits.adq",
+																"id": "mzQWDnMbFkCzQlWHb"
+															},
+															"name": "Long",
+															"reference": "B55",
+															"cost_adj": "100%",
+															"levels": 1,
+															"disabled": true
+														},
+														{
+															"id": "m8J09PVEFrnfBgI_w",
+															"source": {
+																"library": "richardwilkes/gcs_master_library",
+																"path": "Basic Set/Basic Set Traits.adq",
+																"id": "ma9WhBurFpDR3fk45"
+															},
+															"name": "Cannot Kick",
+															"reference": "B55",
+															"cost_adj": "-50%",
+															"disabled": true
+														},
+														{
+															"id": "m8kkl3tie-5Tv7g6d",
+															"source": {
+																"library": "richardwilkes/gcs_master_library",
+																"path": "Basic Set/Basic Set Traits.adq",
+																"id": "m8qCtjMDD4DYUKpfQ"
+															},
+															"name": "Extra Flexible",
+															"reference": "MATG27",
+															"cost_adj": "50%",
+															"disabled": true
+														},
+														{
+															"id": "mWslSuWiodYs19JmW",
+															"source": {
+																"library": "richardwilkes/gcs_master_library",
+																"path": "Basic Set/Basic Set Traits.adq",
+																"id": "mvnhXsgyXFJ4vvAS8"
+															},
+															"name": "Prehensile Feet",
+															"reference": "MATG28",
+															"cost_adj": "20%",
+															"disabled": true
+														}
+													],
+													"preconfigured": true,
+													"calc": {
+														"points": 0
+													}
+												},
+												{
+													"id": "t9ilUREShlrPfwJNy",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "tRew_hxLFtYOx0922"
+													},
+													"name": "Horizontal",
+													"reference": "B139",
+													"tags": [
+														"Disadvantage",
+														"Exotic",
+														"Physical"
+													],
+													"base_points": -10,
+													"calc": {
+														"points": 0
+													}
+												},
+												{
+													"id": "tGz4puk5lBtv2kw61",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "tvkUum_V1i7jyVLOV"
+													},
+													"name": "No Fine Manipulators",
+													"reference": "B145",
+													"tags": [
+														"Disadvantage",
+														"Exotic",
+														"Physical"
+													],
+													"base_points": -30,
+													"features": [
+														{
+															"type": "cost_reduction",
+															"attribute": "st",
+															"percentage": 40
+														},
+														{
+															"type": "cost_reduction",
+															"attribute": "dx",
+															"percentage": 40
+														}
+													],
+													"calc": {
+														"points": 0
+													}
+												}
+											],
+											"calc": {
+												"points": 0
+											}
+										},
+										{
+											"id": "TF-iwviOfBTlLYUrR",
+											"name": "Perks",
+											"children": [
+												{
+													"id": "tACebB7tmw6Vk1_5t",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "tsPqY8NyZ8sJbkdS-"
+													},
+													"name": "Fur",
+													"reference": "B101",
+													"tags": [
+														"Exotic",
+														"Perk",
+														"Physical"
+													],
+													"base_points": 1,
+													"calc": {
+														"points": 0
+													}
+												},
+												{
+													"id": "tmCdpf3xSNrycNtNC",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "touwUIFalnae02BUl"
+													},
+													"name": "Temperature Tolerance",
+													"reference": "B93",
+													"local_notes": "<script>\nif (entity.exists) {\n  var degreesHotter = 0;\n  var degreesColder = 0;\n  const hotMod = self.findActiveModifier(\"Hot\");\n  const coldMod = self.findActiveModifier(\"Cold\");\n  const degreesHotterMod = self.findActiveModifier(\"Degrees Hotter\");\n  const degreesColderMod = self.findActiveModifier(\"Degrees Colder\");\n  if (hotMod) {\n    degreesHotter = $ht * self.level;\n  }\n  if (coldMod) {\n    degreesColder = $ht *self.level;\n  } \n  if (degreesHotterMod) {\n    degreesHotter = degreesHotterMod.level;\n  }\n  if (degreesColderMod) {\n    degreesColder = degreesColderMod.level;\n  }\n  if (degreesHotter == 0 && degreesColder == 0) {\n    degreesHotter = $ht *self.level / 2;\n    degreesColder = $ht *self.level / 2;\n  }\n  var strings = [];\n  if (degreesHotter != 0) {\n    strings.push(degreesHotter + \"° hotter\");\n  }\n  if (degreesColder != 0) {\n    strings.push(degreesColder +\"° colder\");;\n  }\n  strings.join(\" and \")\n} else {\n  \"Will calculate how much the comfort zone is expanded when added to a character sheet\"\n}\n</script>",
+													"tags": [
+														"Advantage",
+														"Physical"
+													],
+													"prereqs": {
+														"type": "prereq_list",
+														"all": true,
+														"prereqs": [
+															{
+																"type": "script_prereq",
+																"script": "var msgs = [];\nvar modifierCount = 0;\nconst hotMod = self.findActiveModifier(\"Hot\");\nconst coldMod = self.findActiveModifier(\"Cold\");\nconst degreesHotterMod = self.findActiveModifier(\"Degrees Hotter\");\nconst degreesColderMod = self.findActiveModifier(\"Degrees Colder\");\nif (hotMod) {\n  modifierCount++;\n}\nif (coldMod) {\n  modifierCount++;\n}\nif (degreesHotterMod || degreesColderMod) {\n  modifierCount++;\n}\nif (modifierCount > 1) {\n  msgs.push(\"Hot, Cold, and Degrees Hotter/Colder must not be mixed\")\n}\nif (entity.exists) {\n  const expectedLevels = $ht * self.level;\n  var foundLevels = 0;\n  if (degreesHotterMod) {\n    foundLevels += degreesHotterMod.level;\n  }\n  if (degreesColderMod) {\n    foundLevels += degreesColderMod.level;\n  }\n  if (foundLevels != 0 && expectedLevels != foundLevels) {\n    msgs.push(`Total levels of Degrees Hotter and Degrees Colder should be ${expectedLevels} not ${foundLevels}`)\n  }\n}\nmsgs.join(\"\\n* \")"
+															}
+														]
+													},
+													"modifiers": [
+														{
+															"id": "mz2Jwm6rBHf5zZsxQ",
+															"source": {
+																"library": "richardwilkes/gcs_master_library",
+																"path": "Basic Set/Basic Set Traits.adq",
+																"id": "ml9yhPLP19lCoOpbb"
+															},
+															"name": "Cold"
+														}
+													],
+													"preconfigured": true,
+													"points_per_level": 1,
+													"can_level": true,
+													"levels": 3,
+													"calc": {
+														"points": 0,
+														"resolved_notes": "Will calculate how much the comfort zone is expanded when added to a character sheet",
+														"level": 3,
+														"current_level": 0
+													}
+												}
+											],
+											"calc": {
+												"points": 0
+											}
+										}
+									],
+									"calc": {
+										"points": 0
+									}
+								}
+							],
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "t00SQZ-boPUaWLXkb",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+								"id": "texzV9MU9763o190r"
+							},
+							"name": "Speak With Animals",
+							"reference": "B87",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Mental"
+							],
+							"modifiers": [
+								{
+									"id": "mkMoSZSUCb9PGNTyz",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+										"id": "maQQiUpZDVSz0hkph"
+									},
+									"name": "Specialized",
+									"reference": "B87",
+									"local_notes": "All aquatic animals",
+									"cost_adj": "-40%",
+									"disabled": true
+								},
+								{
+									"id": "mEhoUdMkKzWxf1j06",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+										"id": "mH40L5K_UJ_vaWUad"
+									},
+									"name": "Specialized",
+									"reference": "B87",
+									"local_notes": "All land animals",
+									"cost_adj": "-40%",
+									"disabled": true
+								},
+								{
+									"id": "mHpDXcFRbHcaR-WOg",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+										"id": "mbA-8_9zFemgJL4at"
+									},
+									"name": "Specialized",
+									"reference": "B87",
+									"local_notes": "@One class: Mammals, Birds, etc.@",
+									"cost_adj": "-50%",
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One class@"
+									}
+								},
+								{
+									"id": "mOpMxasv8mBw2OLYP",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+										"id": "mX7rmU0pb1y-0hn0V"
+									},
+									"name": "Specialized",
+									"reference": "B87",
+									"local_notes": "@One family: Felines, Parrots, etc.@",
+									"cost_adj": "-60%",
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One family@"
+									}
+								},
+								{
+									"id": "m7_YZ1_ivNBNKMw-I",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+										"id": "mWY0cte2Lg6U2rCLm"
+									},
+									"name": "Specialized",
+									"reference": "B87",
+									"local_notes": "Foxes",
+									"cost_adj": "-80%"
+								},
+								{
+									"id": "m9nHpYn_wIEFxoYE7",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+										"id": "mbSGLZ4EX8LcQnoLT"
+									},
+									"name": "Sapience",
+									"reference": "P77",
+									"cost_adj": "40%",
+									"disabled": true
+								},
+								{
+									"id": "mE6TRmkUeBGyWF1-R",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+										"id": "m1xcvgAREE8fqh10Z"
+									},
+									"name": "Universal",
+									"reference": "P77",
+									"cost_adj": "20%",
+									"disabled": true
+								}
+							],
+							"base_points": 25,
+							"calc": {
+								"points": 5
+							}
+						},
+						{
+							"id": "tsQ_8s4aVhDdCIAYj",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tUJz4wvVveMiGDX0R"
+							},
+							"name": "Extended Lifespan",
+							"reference": "B53",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Physical"
+							],
+							"points_per_level": 2,
+							"can_level": true,
+							"levels": 4,
+							"calc": {
+								"points": 8,
+								"level": 4,
+								"current_level": 4
+							}
+						},
+						{
+							"id": "tvApLoDtUwPZJ9pcx",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+								"id": "tdnnxKOhmrxQ5DVxo"
+							},
+							"name": "Teeth, Sharp",
+							"reference": "B91",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"weapons": [
+								{
+									"id": "wl9m0T-kM6QTO0e8I",
+									"sv": 1,
+									"damage": {
+										"type": "cut",
+										"st": "thr",
+										"base": "-1"
+									},
+									"usage": "Bite",
+									"reach": "C",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											}
+										},
+										{
+											"type": "dx"
+										}
+									],
+									"calc": {
+										"damage": "thr-1 cut"
+									}
+								}
+							],
+							"calc": {
+								"points": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 53
+					}
+				},
+				{
+					"id": "TNpQtfEhjpg4hE6mV",
+					"name": "Attributes",
+					"container_type": "attributes",
+					"children": [
+						{
+							"id": "t-nU6Bgoo3RNmWzzM",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tGWOSEE6SmBHACE6Y"
+							},
+							"name": "Increased Dexterity",
+							"reference": "B15",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Physical"
+							],
+							"modifiers": [
+								{
+									"id": "mNQccgchlLH9gJh2C",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mGNK9-KVdILSggamo"
+									},
+									"name": "No Fine Manipulators",
+									"cost_adj": "-40%",
+									"disabled": true
+								}
+							],
+							"points_per_level": 20,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "dx",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 20,
+								"level": 1,
+								"current_level": 1
+							}
+						},
+						{
+							"id": "tTDjREGW9MOecyh35",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Pyramid Magazine/Pyramid 115/Half-Fox.gct",
+								"id": "ttL35mcEoy0jbnct1"
+							},
+							"name": "Increased Perception",
+							"reference": "B16",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Mental",
+								"Physical"
+							],
+							"points_per_level": 5,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "per",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 10,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
+					"calc": {
+						"points": 30
+					}
+				},
+				{
+					"id": "ThP39_zK9n5ojyQA0",
+					"name": "Disadvantages",
+					"children": [
+						{
+							"id": "tsyGmPKmLurtxHjWQ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tgZ_USe8H3_wWhOHm"
+							},
+							"name": "Vulnerability",
+							"reference": "B161",
+							"tags": [
+								"Disadvantage",
+								"Exotic",
+								"Physical"
+							],
+							"replacements": {
+								"Attack Form": "Gold"
+							},
+							"modifiers": [
+								{
+									"id": "Mfy6vmPXJ6n2-tr-m",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "MmwqWrfMAqRDdavTi"
+									},
+									"name": "Rarity",
+									"children": [
+										{
+											"id": "mDKhvho4RzXonA_F-",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mfk6rSJWt4pIzdJ01"
+											},
+											"name": "Rare",
+											"reference": "B161,B46",
+											"local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.",
+											"nameables": {
+												"Attack Form": {
+													"label": "Attack Form",
+													"tooltip": "The attack form that does extra damage to you.",
+													"options": [
+														"Charged Particle Beams",
+														"Dragon's Fire",
+														"Piercing Lead",
+														"Ultraviolet Lasers",
+														"Silver",
+														"Blessed Weapons"
+													],
+													"free_form": true,
+													"not_blank": true
+												}
+											},
+											"cost_adj": "-5",
+											"hide_notes": true
+										},
+										{
+											"id": "m0GXTEP8_CcqcfXUG",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "macTZ6qZnx5YsgWhf"
+											},
+											"name": "Occasional",
+											"reference": "B161,B46",
+											"local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+											"nameables": {
+												"Attack Form": {
+													"label": "Attack Form",
+													"tooltip": "The attack form that does extra damage to you.",
+													"options": [
+														"Steel",
+														"Lead",
+														"Particle Beams",
+														"Lasers",
+														"Disintegrators",
+														"Shaped Charges",
+														"Magical Electricity",
+														"Piercing Metal"
+													],
+													"free_form": true,
+													"not_blank": true
+												}
+											},
+											"cost_adj": "-10",
+											"hide_notes": true,
+											"disabled": true
+										},
+										{
+											"id": "m5ndihH1mrWtjqro0",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mVQCV3j1Qd8i0iIic"
+											},
+											"name": "Common",
+											"reference": "B161,B46",
+											"local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+											"nameables": {
+												"Attack Form": {
+													"label": "Attack Form",
+													"tooltip": "The attack form that does extra damage to you.",
+													"options": [
+														"Burning",
+														"Corrosion",
+														"Crushing",
+														"Cutting",
+														"Impaling",
+														"Piercing",
+														"Toxic",
+														"Metal",
+														"Stone",
+														"Water",
+														"Wood",
+														"Flesh",
+														"Acid",
+														"Cold",
+														"Electricity",
+														"Heat & Fire",
+														"Magical Energy"
+													],
+													"free_form": true,
+													"not_blank": true
+												}
+											},
+											"cost_adj": "-15",
+											"hide_notes": true,
+											"disabled": true
+										},
+										{
+											"id": "mAos3KS_eCNQkE0Lq",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m0k_B7kxaUb7C7jQ_"
+											},
+											"name": "Very Common",
+											"reference": "B161,B46",
+											"local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+											"nameables": {
+												"Attack Form": {
+													"label": "Attack Form",
+													"tooltip": "The attack form that does extra damage to you.",
+													"options": [
+														"Ranged Attacks",
+														"Melee Attacks",
+														"Physical Attacks",
+														"Energy Attacks",
+														"Chi",
+														"Magic",
+														"Psionics"
+													],
+													"free_form": true,
+													"not_blank": true
+												}
+											},
+											"cost_adj": "-20",
+											"hide_notes": true,
+											"disabled": true
+										}
+									]
+								},
+								{
+									"id": "MQ8cXeO6GpGqnfRFN",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "MamCAhXrCzdeu1OTV"
+									},
+									"name": "Wounding Multiplier",
+									"children": [
+										{
+											"id": "mtapwQOwOoOWahTas",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mxpugsJd-GlgrAJXL"
+											},
+											"name": "x2",
+											"reference": "B161",
+											"cost_adj": "x2",
+											"show_in_title": true,
+											"disabled": true
+										},
+										{
+											"id": "mTYiNNeykVUARxGpl",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m64VC6Q-jCWRXz6m4"
+											},
+											"name": "x3",
+											"reference": "B161",
+											"cost_adj": "x3",
+											"show_in_title": true
+										},
+										{
+											"id": "mCq6goe838G_DQ_oQ",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mKWWc-wDXwKFD4tb6"
+											},
+											"name": "x4",
+											"reference": "B161",
+											"cost_adj": "x4",
+											"show_in_title": true,
+											"disabled": true
+										}
+									]
+								},
+								{
+									"id": "m_0gxWyrie5H_naXo",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZcBVnYnVWOlrg7X7"
+									},
+									"name": "Fatigue Only",
+									"reference": "B161",
+									"local_notes": "Extra FP loss instead of HP injury, from FP-draining attacks or mundane causes like hot weather",
+									"cost_adj": "-50%",
+									"hide_notes": true,
+									"disabled": true
+								}
+							],
+							"features": [
+								{
+									"type": "title_note",
+									"text": "@Attack Form@",
+									"before_built_in": true
+								}
+							],
+							"calc": {
+								"points": -15
+							}
+						},
+						{
+							"id": "tfV1VCDDNjJzk9W9x",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tijmxMEy4B1uAVMr9"
+							},
+							"name": "Extra Sleep",
+							"reference": "B136",
+							"local_notes": "Require 1 hour/level more sleep for a full night's rest (max 4)",
+							"tags": [
+								"Disadvantage",
+								"Physical"
+							],
+							"points_per_level": -2,
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": -4,
+								"level": 2,
+								"current_level": 2
+							}
+						},
+						{
+							"id": "tH9tLHJWV0BUTRLFv",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tu0KYjUBLw84B4gKc"
+							},
+							"name": "Trickster",
+							"reference": "B159",
+							"local_notes": "Make a self-control roll each day. If you fail, you must try to trick a dangerous subject: a skilled warrior, a dangerous monster, a whole group of reasonably competent opponents, etc. If you resist, you get a cumulative -1 per day to your self-control roll until you finally fail a roll!",
+							"tags": [
+								"Disadvantage",
+								"Mental"
+							],
+							"cr": 12,
+							"base_points": -15,
+							"calc": {
+								"points": -15
+							}
+						}
+					],
+					"calc": {
+						"points": -34
+					}
+				},
+				{
+					"id": "T79jFkONDO4hosEVz",
+					"name": "Features",
+					"children": [
+						{
+							"id": "tJlxg9v4boQeVGtgp",
+							"name": "Kitsune Tails",
+							"local_notes": "Kitsune begin life with four tails, gaining another for each level of Magery they gain.",
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TK_xl6fxB086aOT-I",
+					"name": "Languages and Culture",
+					"children": [
+						{
+							"id": "tAKWjGdAplI6hZXNW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "toXBQ8q4Nek5lsLPF"
+							},
+							"name": "Cultural Familiarity (@Native Culture@)",
+							"reference": "B23",
+							"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+							"tags": [
+								"Advantage",
+								"Mental"
+							],
+							"replacements": {
+								"Native Culture": "Kitsune"
+							},
+							"modifiers": [
+								{
+									"id": "mS0DsKg5YsrTLIr83",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m2NchOqhS7uI1eNRx"
+									},
+									"name": "Alien",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mwISp8OZTetuWJ22t",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgnNtq3ZgVTuwYN_S"
+									},
+									"name": "Native",
+									"cost_adj": "-1"
+								}
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tjdLu8O2VXufBqrbl",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tw1Ad0oSMw2ATM4X1"
+							},
+							"name": "Language: @Native Language@",
+							"reference": "B24",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										},
+										"level": {
+											"compare": "at_least"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Native Language": "Feyvan"
+							},
+							"modifiers": [
+								{
+									"id": "mJ3uuFcLGe7bXifzu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mV63Dck2I2wOKX_p7"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-6"
+								},
+								{
+									"id": "mHES8nsxOGks9oOpo",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mIBYOqhLaft504czt"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mj3pDTJdzZ0V6Lz7c",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mNZGhDJ2TwbycuhR5"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mI4ToI4H7tqpD8iyR",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3lmFOfj6clz8tTG-"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "m4tks37cjsP1HwxH5",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mKoqpVF_xjeufXg9Y"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								},
+								{
+									"id": "m6nQMr6WIl3KhgWFu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mRo0AcD8wxuNwUSBB"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "m6r7TzmZgGJmf6XgA",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfwoP1n10PvXvv3qE"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mJBS2-eg1vPiwYEZt",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "muhrighhZefzOnVbU"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "m5E-p48iuhPd5ZjFK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZfp6UZcSefbQ7dDS"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T7YL-agfO-TRvOMDZ",
+					"name": "Perks",
+					"children": [
+						{
+							"id": "t6GdeKBPRlooeVBQs",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "t6zkdqZmFdmchCw2l"
+							},
+							"name": "Extended Hearing (Low)",
+							"reference": "PU2:14",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						},
+						{
+							"id": "tVyW57Z-1VYAWJZBJ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tGTxHNpWiz7DTYFZp"
+							},
+							"name": "Extended Hearing (High)",
+							"reference": "PU2:14",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 2
+					}
+				},
+				{
+					"id": "ToIFvncStMpUqI7xg",
+					"name": "Quirks",
+					"children": [
+						{
+							"id": "twLxfb_qrW9OHyILW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tzAmr-uxwsYXoYxkn"
+							},
+							"name": "Hedonist",
+							"reference": "PU6:28",
+							"tags": [
+								"Mental",
+								"Quirk"
+							],
+							"base_points": -1,
+							"calc": {
+								"points": -1
+							}
+						},
+						{
+							"id": "tiyb3Yjmtxrst0VUd",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tZ5M_NYxebUIx89tu"
+							},
+							"name": "Flirtatious",
+							"reference": "PU6:28",
+							"tags": [
+								"Mental",
+								"Quirk"
+							],
+							"base_points": -1,
+							"calc": {
+								"points": -1
+							}
+						}
+					],
+					"calc": {
+						"points": -2
+					}
+				}
+			],
+			"calc": {
+				"points": 49
+			}
+		}
+	],
+	"body_type": {
+		"name": "Humanoid",
+		"roll": "3d",
+		"locations": [
+			{
+				"id": "eye",
+				"choice_name": "Eyes",
+				"table_name": "Eyes",
+				"hit_penalty": -9,
+				"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
+				"calc": {
+					"roll_range": "-"
+				}
+			},
+			{
+				"id": "skull",
+				"choice_name": "Skull",
+				"table_name": "Skull",
+				"slots": 2,
+				"hit_penalty": -7,
+				"dr_bonus": 2,
+				"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
+				"calc": {
+					"roll_range": "3-4"
+				}
+			},
+			{
+				"id": "face",
+				"choice_name": "Face",
+				"table_name": "Face",
+				"slots": 1,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
+				"calc": {
+					"roll_range": "5"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Right Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "6-7"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Right Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "8"
+				}
+			},
+			{
+				"id": "torso",
+				"choice_name": "Torso",
+				"table_name": "Torso",
+				"slots": 2,
+				"calc": {
+					"roll_range": "9-10"
+				}
+			},
+			{
+				"id": "groin",
+				"choice_name": "Groin",
+				"table_name": "Groin",
+				"slots": 1,
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
+				"calc": {
+					"roll_range": "11"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Left Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "12"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Left Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "13-14"
+				}
+			},
+			{
+				"id": "hand",
+				"choice_name": "Hand",
+				"table_name": "Hand",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
+				"calc": {
+					"roll_range": "15"
+				}
+			},
+			{
+				"id": "foot",
+				"choice_name": "Foot",
+				"table_name": "Foot",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "16"
+				}
+			},
+			{
+				"id": "neck",
+				"choice_name": "Neck",
+				"table_name": "Neck",
+				"slots": 2,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
+				"calc": {
+					"roll_range": "17-18"
+				}
+			},
+			{
+				"id": "vitals",
+				"choice_name": "Vitals",
+				"table_name": "Vitals",
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
+				"calc": {
+					"roll_range": "-"
+				}
+			}
+		]
+	}
+}

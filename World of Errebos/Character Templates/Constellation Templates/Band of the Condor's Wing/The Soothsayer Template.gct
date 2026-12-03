@@ -1,0 +1,128 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BzYysdGp_9m9eal_i",
+	"name": "The Soothsayer Template",
+	"local_notes": "Birth-range: Time's Burden to Emperor's Even",
+	"target_points": {
+		"max": 25
+	},
+	"traits": [
+		{
+			"id": "T40PHZRfo4fFwU5ka",
+			"name": "The Soothsayer Constellation",
+			"children": [
+				{
+					"id": "tFBEcHoGm1XcXrpu3",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tmpWRV6eHZjNeEvlU"
+					},
+					"name": "Precognition",
+					"reference": "B77,P68,PSI16",
+					"tags": [
+						"Advantage",
+						"Mental",
+						"Supernatural"
+					],
+					"modifiers": [
+						{
+							"id": "mtsWGEP55BF35gZNr",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m1J5xCQ4oOE6GP9g5"
+							},
+							"name": "Can't See Own Death",
+							"reference": "B77",
+							"cost_adj": "-60%",
+							"disabled": true
+						},
+						{
+							"id": "mqd641dVjBbiKDyZD",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m3CBk8cqs6Spm0_fV"
+							},
+							"name": "One Event",
+							"reference": "B77",
+							"local_notes": "@Event Type@",
+							"cost_adj": "-40%",
+							"disabled": true
+						},
+						{
+							"id": "mog-BA1FfwCcw7LrS",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "msiLjwlEIi-a9iTUK"
+							},
+							"name": "Directed",
+							"reference": "P68",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "mHnaKT0884Oq2-6tQ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mVAiB5GDn_Fxzfvcq"
+							},
+							"name": "Active Only",
+							"reference": "P69",
+							"cost_adj": "-60%",
+							"disabled": true
+						},
+						{
+							"id": "muCENUFH-q_aLCxQD",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mIM06dK_s23s9bBuw"
+							},
+							"name": "Passive Only",
+							"reference": "P69",
+							"cost_adj": "-20%",
+							"disabled": true
+						},
+						{
+							"id": "my9zYosmoyBnyYr7B",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mtFgcJmN7cr5z72iu"
+							},
+							"name": "Dreaming",
+							"reference": "PSI16",
+							"cost_adj": "-70%",
+							"disabled": true
+						},
+						{
+							"id": "mbVYYDVKEZkeA3eDB",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m3B8IXjC95fGn6VDr"
+							},
+							"name": "Dreaming",
+							"reference": "PSI16",
+							"local_notes": "Combined with Active Only or Can't See Own Death",
+							"cost_adj": "-20%",
+							"disabled": true
+						}
+					],
+					"base_points": 25,
+					"calc": {
+						"points": 25
+					}
+				}
+			],
+			"calc": {
+				"points": 25
+			}
+		}
+	]
+}
