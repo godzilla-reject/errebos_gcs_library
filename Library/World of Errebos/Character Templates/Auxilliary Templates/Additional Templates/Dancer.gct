@@ -1,0 +1,704 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BolcObiTZMw1b0Er5",
+	"name": "Dancer",
+	"target_points": {
+		"min": 0,
+		"max": 75
+	},
+	"traits": [
+		{
+			"id": "Tt2tUiSBTi0NdukrB",
+			"name": "Dancer",
+			"children": [
+				{
+					"id": "Te4VvaIreQQNCM9WC",
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "tKeDa141pHrJyw8JV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tE_Ykx9nKvsgBGb6L"
+							},
+							"name": "Ambidexterity",
+							"reference": "B39",
+							"tags": [
+								"Advantage",
+								"Physical"
+							],
+							"base_points": 5,
+							"calc": {
+								"points": 5
+							}
+						},
+						{
+							"id": "tWmhDX25iF0CYqKN2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tpnv8EEpAS6Er2pwK"
+							},
+							"name": "Magery",
+							"reference": "B66",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "mMSXjr7DjuDa88Vsm",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mtwqU3fcOaem8bFIH"
+									},
+									"name": "Dance",
+									"cost_adj": "-40%",
+									"affects": "levels_only"
+								},
+								{
+									"id": "mr3acyVPUsPJUf97b",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mG_rA5DrXWcLN8dZF"
+									},
+									"name": "Dark-Aspected",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m9D66gbanji58_GiK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "meoXcTrcKPP1HMolT"
+									},
+									"name": "Day-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mez8vlJXXTkr-E_Q4",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJoCDS10Dkj6fKZT-"
+									},
+									"name": "Musical",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m2oqTRhzOf-JFsNHb",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwfZ4hw25U-iVWCdM"
+									},
+									"name": "Night-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mQUpu9mXR1OYCGf-P",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mN8R9OfbWfzCzuG3Z"
+									},
+									"name": "One College",
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mF-EtFn1yUadQNxue",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPWIeUq0LCgtchmGn"
+									},
+									"name": "Solitary",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mycXnPimBHPxbDLvM",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9blqDrTqxaidYCW2"
+									},
+									"name": "Song",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "thaumatology"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 11,
+								"level": 1,
+								"current_level": 1
+							}
+						},
+						{
+							"id": "tYqznzug-cnNEujn2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tJdU1eRxGXXze9VvG"
+							},
+							"name": "Talent (Allure)",
+							"reference": "PU3:6",
+							"tags": [
+								"Advantage",
+								"Physical",
+								"Talent"
+							],
+							"points_per_level": 5,
+							"features": [
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "Dancing"
+									},
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "Erotic Art"
+									},
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "Makeup"
+									},
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "Sex Appeal"
+									},
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "Singing"
+									},
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "reaction_bonus",
+									"situation": "From anyone attracted to your specific combination of race and sex; people who might employ you as an actress, courtesan, or model.",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 3,
+							"calc": {
+								"points": 15,
+								"level": 3,
+								"current_level": 3
+							}
+						}
+					],
+					"calc": {
+						"points": 31
+					}
+				},
+				{
+					"id": "T79jFkONDO4hosEVz",
+					"name": "Features",
+					"children": [
+						{
+							"id": "tUNGBvZ13QRg_XJA6",
+							"name": "Magery Restriction",
+							"local_notes": "A Dancer can never have Magery that is not Dance-aspected.",
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T7YL-agfO-TRvOMDZ",
+					"name": "Perks",
+					"children": [
+						{
+							"id": "tqwPuUXSM9vxF6n4A",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tbPaWfvqHrxRQyu8G"
+							},
+							"name": "Dancing Feints",
+							"local_notes": "You can Feint with the Dancing Skill.",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						},
+						{
+							"id": "txoCXJgr7OLwYPCu3",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tbPaWfvqHrxRQyu8G"
+							},
+							"name": "Dancing Evades",
+							"local_notes": "You can Evade with the Dancing Skill.",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 2
+					}
+				}
+			],
+			"calc": {
+				"points": 33
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "S601jInUWjBKSbCuw",
+			"name": "Dancer Skills",
+			"children": [
+				{
+					"id": "SNJ8LprEw7Z-eymL-",
+					"name": "Combat",
+					"children": [
+						{
+							"id": "SXy3RWeWXR5QsLcR2",
+							"name": "Skills"
+						},
+						{
+							"id": "Sul_uRCJE1NeV0lhD",
+							"name": "Techniques",
+							"children": [
+								{
+									"id": "q80_SWNljQj-DolNj",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Martial Arts/Martial Arts Skills.skl",
+										"id": "qzgTuuqAJK80lqN6d"
+									},
+									"name": "Evade",
+									"tags": [
+										"Combat",
+										"Melee Combat",
+										"Technique",
+										"Weapon"
+									],
+									"difficulty": "a",
+									"default": {
+										"type": "skill",
+										"name": {
+											"compare": "is",
+											"qualifier": "Dancing"
+										}
+									},
+									"limit": 5,
+									"points": 3
+								},
+								{
+									"id": "qNy8gvtywLXlVE1q6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Martial Arts/Martial Arts Skills.skl",
+										"id": "qiYEUG-NHMy-HJ8xl"
+									},
+									"name": "Feint",
+									"reference": "MA73",
+									"tags": [
+										"Combat",
+										"Melee Combat",
+										"Technique",
+										"Weapon"
+									],
+									"replacements": {
+										"Unarmed or Melee Weapon Skill": "Dancing"
+									},
+									"difficulty": "h",
+									"default": {
+										"type": "skill",
+										"name": {
+											"compare": "is",
+											"qualifier": "@Unarmed or Melee Weapon Skill@"
+										}
+									},
+									"limit": 4,
+									"points": 3
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "SO1p9IHoGrXvgeX64",
+					"name": "Social",
+					"children": [
+						{
+							"id": "SGv4y27BypJyifuwg",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "sUTrETiHYw5PuCa1_",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sksrUWDcZ36TbMPjP"
+									},
+									"name": "Dancing",
+									"reference": "B187",
+									"tags": [
+										"Arts",
+										"Entertainment"
+									],
+									"difficulty": "dx/a",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -5
+										}
+									],
+									"points": 3
+								},
+								{
+									"id": "sdD7o8dQb11AaBdmM",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sLAU6vDBL4XaQNS0z"
+									},
+									"name": "Sex Appeal",
+									"reference": "B219",
+									"tags": [
+										"Social"
+									],
+									"difficulty": "ht/a",
+									"defaults": [
+										{
+											"type": "ht",
+											"modifier": -3
+										}
+									],
+									"points": 3
+								},
+								{
+									"id": "saJ18YQCAdzSS05h2",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "srxSMYwpMihXMmD5a"
+									},
+									"name": "Erotic Art",
+									"reference": "B192",
+									"tags": [
+										"Social"
+									],
+									"difficulty": "dx/a",
+									"defaults": [
+										{
+											"type": "dx",
+											"modifier": -5
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acrobatics"
+											},
+											"modifier": -5
+										}
+									],
+									"points": 3
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "SXrEAUz88QSc6rlU4",
+					"name": "Utility",
+					"children": [
+						{
+							"id": "Sv9LEXt2ulOvd1eid",
+							"name": "Skills",
+							"children": [
+								{
+									"id": "s3p6JN8VJKLAHu5YJ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "snPJCUJooMh6l1Da2"
+									},
+									"name": "Singing",
+									"reference": "B220",
+									"tags": [
+										"Arts",
+										"Entertainment"
+									],
+									"difficulty": "ht/e",
+									"defaults": [
+										{
+											"type": "ht",
+											"modifier": -4
+										}
+									],
+									"points": 1
+								},
+								{
+									"id": "sedRyKEOTqdc0OLVz",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Skills.skl",
+										"id": "sKEtlI01C6NwlefQR"
+									},
+									"name": "Makeup",
+									"reference": "B206",
+									"tags": [
+										"Arts",
+										"Entertainment"
+									],
+									"difficulty": "iq/e",
+									"defaults": [
+										{
+											"type": "iq",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Disguise"
+											},
+											"modifier": -2
+										}
+									],
+									"tech_level": "",
+									"points": 1
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	],
+	"body_type": {
+		"name": "Humanoid",
+		"roll": "3d",
+		"locations": [
+			{
+				"id": "eye",
+				"choice_name": "Eyes",
+				"table_name": "Eyes",
+				"hit_penalty": -9,
+				"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
+				"calc": {
+					"roll_range": "-"
+				}
+			},
+			{
+				"id": "skull",
+				"choice_name": "Skull",
+				"table_name": "Skull",
+				"slots": 2,
+				"hit_penalty": -7,
+				"dr_bonus": 2,
+				"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
+				"calc": {
+					"roll_range": "3-4"
+				}
+			},
+			{
+				"id": "face",
+				"choice_name": "Face",
+				"table_name": "Face",
+				"slots": 1,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
+				"calc": {
+					"roll_range": "5"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Right Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "6-7"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Right Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "8"
+				}
+			},
+			{
+				"id": "torso",
+				"choice_name": "Torso",
+				"table_name": "Torso",
+				"slots": 2,
+				"calc": {
+					"roll_range": "9-10"
+				}
+			},
+			{
+				"id": "groin",
+				"choice_name": "Groin",
+				"table_name": "Groin",
+				"slots": 1,
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
+				"calc": {
+					"roll_range": "11"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Left Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "12"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Left Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "13-14"
+				}
+			},
+			{
+				"id": "hand",
+				"choice_name": "Hand",
+				"table_name": "Hand",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
+				"calc": {
+					"roll_range": "15"
+				}
+			},
+			{
+				"id": "foot",
+				"choice_name": "Foot",
+				"table_name": "Foot",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "16"
+				}
+			},
+			{
+				"id": "neck",
+				"choice_name": "Neck",
+				"table_name": "Neck",
+				"slots": 2,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
+				"calc": {
+					"roll_range": "17-18"
+				}
+			},
+			{
+				"id": "vitals",
+				"choice_name": "Vitals",
+				"table_name": "Vitals",
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
+				"calc": {
+					"roll_range": "-"
+				}
+			}
+		]
+	}
+}

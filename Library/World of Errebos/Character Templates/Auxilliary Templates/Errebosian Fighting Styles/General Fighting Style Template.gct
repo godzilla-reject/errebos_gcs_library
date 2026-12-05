@@ -1,0 +1,58 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "By1BlGdNwAF5VtL92",
+	"traits": [
+		{
+			"id": "T2OO53PMsgyY39jf6",
+			"name": "Fighting Style: Style Name",
+			"children": [
+				{
+					"id": "tDGSvxrcUJcwEhUV9",
+					"name": "Style Familiarity: Style Name",
+					"base_points": 1,
+					"calc": {
+						"points": 1
+					}
+				},
+				{
+					"id": "Tk2uZHtobhqsVNkap",
+					"name": "Fighting Style Perks: Style Name",
+					"local_notes": "You can buy 1 Style Perk per 10 CP in Style skills and techniques",
+					"modifiers": [
+						{
+							"id": "mebH9KPE_avncy6s5",
+							"name": "Discount",
+							"cost_adj": "-1"
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "Skqh1FwGj3muUeku4",
+			"name": "Style Skills",
+			"children": [
+				{
+					"id": "S5IFg9Mn7WsPcfJJL",
+					"name": "Required Skills",
+					"template_picker": {
+						"type": "count"
+					}
+				},
+				{
+					"id": "SWTVrTwNQtsmE-vpH",
+					"name": "Optional Skills"
+				}
+			]
+		}
+	]
+}

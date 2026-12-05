@@ -1253,6 +1253,13 @@
 			]
 		}
 	],
+	"spells": [
+		{
+			"id": "PNMGdvhUdiyUM3OXn",
+			"name": "Godly Spells",
+			"local_notes": "Select 10 points worth of spells granted to you by your god. "
+		}
+	],
 	"equipment": [
 		{
 			"id": "E1B4JTdZy-gXaO7g7",
@@ -2218,7 +2225,7 @@
 	"notes": [
 		{
 			"id": "n1D4ys2V8udK2Ooje",
-			"markdown": "Spend 10 points on spells from your god."
+			"markdown": "Clerics, just like Mages, are spellcasters. Unlike Mages, however, they do *not* rely on Spelltongue and/or Spellsign to cast. Instead, they act as a conduit for their deity's divine influence, with the spell expressing through them naturally.\n\nDue to their body being a conduit, however, a Cleric's spellcasting capability is still bound by their Potential. Other such powers, such as their True Faith or their status as Blessed, are not, however.\n\nYou, as one such Cleric, are beholden to your deity's whims, and whatever that entails. "
 		}
 	]
 }

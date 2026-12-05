@@ -1,0 +1,720 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "By1BlGdNwAF5VtL92",
+	"name": "Anuman Ribbon Dancing",
+	"local_notes": "Prerequisite: Anuman",
+	"traits": [
+		{
+			"id": "T2OO53PMsgyY39jf6",
+			"name": "Fighting Style: Anuman Ribbon Dancing",
+			"children": [
+				{
+					"id": "tDGSvxrcUJcwEhUV9",
+					"name": "Style Familiarity: Anuman Ribbon Dancing",
+					"base_points": 1,
+					"calc": {
+						"points": 1
+					}
+				},
+				{
+					"id": "Tk2uZHtobhqsVNkap",
+					"name": "Fighting Style Perks: Anuman Ribbon Dancing",
+					"local_notes": "You can buy 1 Style Perk per 10 CP in Style skills and techniques",
+					"modifiers": [
+						{
+							"id": "mebH9KPE_avncy6s5",
+							"name": "Discount",
+							"cost_adj": "-1"
+						}
+					],
+					"children": [
+						{
+							"id": "tqDn0xo2FSrE1L8zR",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tcS7RcczdamsT97uU"
+							},
+							"name": "Iron Arms",
+							"reference": "MA50",
+							"local_notes": "May add up to 2 levels, granting up to 2 DR to arms OR Striker (manually add striker and increase cost by 4 points)",
+							"tags": [
+								"Cinematic",
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"disabled": true,
+							"base_points": 1,
+							"points_per_level": 2,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to ST and HT to resist injury from Arm Lock, Wrench Arm and similar techniques",
+									"amount": 3
+								},
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"arm"
+									],
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"calc": {
+								"points": 0,
+								"level": 0,
+								"current_level": 0
+							}
+						},
+						{
+							"id": "tk_xNO5b4R9v3Tu56",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tFZ9YkAw0OmP3Fwz1"
+							},
+							"name": "Iron Hands",
+							"reference": "MA50",
+							"local_notes": "May add 1 level, granting an additional DR to hands\nMay also purchase Blunt Claws for 3 points",
+							"tags": [
+								"Cinematic",
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"disabled": true,
+							"base_points": 1,
+							"points_per_level": 1,
+							"features": [
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"hand"
+									],
+									"amount": 1
+								},
+								{
+									"type": "dr_bonus",
+									"locations": [
+										"hand"
+									],
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"calc": {
+								"points": 0,
+								"level": 0,
+								"current_level": 0
+							}
+						},
+						{
+							"id": "tYtx844u2cpp-9PoD",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tkVsbjWdnjKn5-E8O"
+							},
+							"name": "Technique Mastery (@Technique@)",
+							"reference": "MA52",
+							"local_notes": "Increases your maximum level in a technique",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Technique": "Binding"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tssSxHwmI7XMK7Hg6",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tJh4coqWXK3V5DxTS"
+							},
+							"name": "Unique Technique (@Technique@)",
+							"reference": "PU2:21",
+							"tags": [
+								"Perk"
+							],
+							"replacements": {
+								"Technique": "Binding"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tG5zQxrnqF3zwuCuy",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tGwUnYoUZ6OulMZYp"
+							},
+							"name": "Rapid Retraction (Bites)",
+							"reference": "PU2:7",
+							"tags": [
+								"Perk",
+								"Physical"
+							],
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tnIrWx4M4CJh7ydh-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tXhB1YEtxrzarLhO6"
+							},
+							"name": "Armor Familiarity (@Skill@)",
+							"reference": "MA49",
+							"local_notes": "Let you ignore one encumbrance level",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Skill": "Karate"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tV2jvHxZLTxQlEzDF",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Traits.adq",
+								"id": "tXhB1YEtxrzarLhO6"
+							},
+							"name": "Armor Familiarity (@Skill@)",
+							"reference": "MA49",
+							"local_notes": "Let you ignore one encumbrance level",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"replacements": {
+								"Skill": "Judo"
+							},
+							"disabled": true,
+							"base_points": 1,
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "Skqh1FwGj3muUeku4",
+			"name": "Anuman Ribbon Dancing Skills",
+			"children": [
+				{
+					"id": "S5IFg9Mn7WsPcfJJL",
+					"name": "Required Skills",
+					"template_picker": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 3
+						}
+					},
+					"children": [
+						{
+							"id": "s6MhO3ySAFXR13zY4",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "sksrUWDcZ36TbMPjP"
+							},
+							"name": "Dancing",
+							"reference": "B187",
+							"tags": [
+								"Arts",
+								"Entertainment"
+							],
+							"difficulty": "dx/a",
+							"defaults": [
+								{
+									"type": "dx",
+									"modifier": -5
+								}
+							],
+							"points": 1
+						},
+						{
+							"id": "sdwPx6ZLXeQFGZO3t",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "sU4bjpp9TsvnRavPN"
+							},
+							"name": "Karate",
+							"reference": "B203,MA57",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "dx/h",
+							"encumbrance_penalty_multiplier": 1,
+							"features": [
+								{
+									"type": "weapon_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1,
+									"per_die": true
+								},
+								{
+									"type": "weapon_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									},
+									"level": {
+										"compare": "at_least",
+										"qualifier": 1
+									},
+									"amount": 1,
+									"per_die": true
+								}
+							],
+							"points": 1
+						},
+						{
+							"id": "sFw4pn7MkDUYA5hoQ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "sWVqswxT3hi7db0kD"
+							},
+							"name": "Judo",
+							"reference": "B203,MA57",
+							"local_notes": "Allows parrying two different attacks per turn, one with each hand.",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "dx/h",
+							"encumbrance_penalty_multiplier": 1,
+							"weapons": [
+								{
+									"id": "waljouZDFrjhZw6le",
+									"sv": 1,
+									"damage": {
+										"type": "cr",
+										"st": "thr",
+										"base": "-1"
+									},
+									"usage": "Throw",
+									"reach": "C,1",
+									"parry": "0F",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Judo"
+											}
+										}
+									],
+									"calc": {
+										"damage": "thr-1 cr"
+									}
+								}
+							],
+							"points": 1
+						}
+					]
+				},
+				{
+					"id": "SWTVrTwNQtsmE-vpH",
+					"name": "Optional Skills",
+					"children": [
+						{
+							"id": "qswEOpMMHG1_KJtod",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qjQu-vE1ZRsmiA6gH"
+							},
+							"name": "Judo Throw",
+							"reference": "MA75",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Judo"
+								}
+							},
+							"limit": 0,
+							"points": 2
+						},
+						{
+							"id": "qKNgOYrQh8tmaaJye",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "q-gbVpQmgGuH7H1dh"
+							},
+							"name": "Hand-Clap Parry",
+							"reference": "MA84",
+							"tags": [
+								"Cinematic Techniques",
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "parry",
+								"name": {
+									"compare": "is",
+									"qualifier": "Judo"
+								},
+								"modifier": -5
+							},
+							"limit": 0,
+							"points": 2
+						},
+						{
+							"id": "qSRhNapY8OEzrsJ9b",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "qejpSeVSRZK4yn5A5"
+							},
+							"name": "Arm Lock",
+							"reference": "B230,MA65",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "a",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Judo"
+								}
+							},
+							"limit": 4,
+							"points": 1
+						},
+						{
+							"id": "qeYjA-cJMTACpVyy2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "qBgFxhKRyO0vadTY8"
+							},
+							"name": "Sweeping Kick",
+							"reference": "B232,MA81",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Judo"
+								},
+								"modifier": -3
+							},
+							"limit": 0,
+							"points": 2
+						},
+						{
+							"id": "qVMwG5aa8jXsFiQVB",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "qzzNl3FAiQVmjN6y2"
+							},
+							"name": "Disarming",
+							"reference": "B230,MA70",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Karate"
+								}
+							},
+							"limit": 5,
+							"points": 2
+						},
+						{
+							"id": "q5k33ok1CQ7GvAUqK",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qimaRN-H4trGer0Dl"
+							},
+							"name": "Spinning Punch",
+							"reference": "MA79",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Karate"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 2
+						},
+						{
+							"id": "q2LEtnHL_iXH-CuRD",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qDYgX1ZB0dCrI54Wd"
+							},
+							"name": "Breakfall",
+							"reference": "MA68",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "a",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Judo"
+								}
+							},
+							"limit": 5,
+							"points": 1
+						},
+						{
+							"id": "qu7YK5uGYiJk5W__t",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qPJ4QoBtK-uD8zvuX"
+							},
+							"name": "Exotic Hand Strike",
+							"reference": "MA71",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "a",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Karate"
+								},
+								"modifier": -1
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qyipqMbNSn5W9bJqH",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qWymRDaAxdXimVqAF"
+							},
+							"name": "Elbow Strike",
+							"reference": "MA71",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "a",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Karate"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 1
+						},
+						{
+							"id": "qTElz0O5mIPiydNFx",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qIH2E-PoSZUWECHR2"
+							},
+							"name": "Hammer Fist (Karate)",
+							"reference": "MA73",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Technique",
+								"Weapon"
+							],
+							"difficulty": "a",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Karate"
+								},
+								"modifier": -1
+							},
+							"limit": 0,
+							"weapons": [
+								{
+									"id": "w3WuzUbOLlUPxx_-D",
+									"sv": 1,
+									"damage": {
+										"type": "cr",
+										"st": "thr",
+										"base_leveled": "-2"
+									},
+									"reach": "1",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Hammer Fist (Karate)"
+											}
+										}
+									],
+									"calc": {
+										"damage": "thr-2 per level  cr"
+									}
+								}
+							],
+							"points": 1
+						},
+						{
+							"id": "qGtC66EEamVz8duoM",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qUL35fv6DTBrlk_Oa"
+							},
+							"name": "Whirlwind Attack",
+							"reference": "MA89",
+							"tags": [
+								"Cinematic Techniques",
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Karate"
+								},
+								"modifier": -5
+							},
+							"limit": 0,
+							"points": 2
+						},
+						{
+							"id": "qbzC_o-06QQozCe5s",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Martial Arts/Martial Arts Skills.skl",
+								"id": "qHAUxt7l1DUIb73Lx"
+							},
+							"name": "Binding",
+							"reference": "MA82",
+							"tags": [
+								"Cinematic Techniques",
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Judo"
+								}
+							},
+							"limit": 4,
+							"points": 2
+						}
+					]
+				}
+			]
+		}
+	]
+}

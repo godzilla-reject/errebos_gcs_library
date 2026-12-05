@@ -27,59 +27,6 @@
 					"name": "Advantages",
 					"children": [
 						{
-							"id": "taJBmnFA85cq5_hYT",
-							"source": {
-								"library": "richardwilkes/gcs_master_library",
-								"path": "Basic Set/Basic Set Traits.adq",
-								"id": "tmp8yecgaZq9TOk59"
-							},
-							"name": "@Type@ Rank",
-							"reference": "B29",
-							"tags": [
-								"Advantage",
-								"Social"
-							],
-							"replacements": {
-								"Type": "Mage Guild"
-							},
-							"modifiers": [
-								{
-									"id": "mP9SQ84lkj-YAogAZ",
-									"source": {
-										"library": "richardwilkes/gcs_master_library",
-										"path": "Basic Set/Basic Set Traits.adq",
-										"id": "mNe37SgtxC8eULCFo"
-									},
-									"name": "Replaces Status",
-									"reference": "B29",
-									"cost_adj": "5",
-									"affects": "levels_only",
-									"disabled": true
-								},
-								{
-									"id": "m90UPskLKnQPCko8i",
-									"source": {
-										"library": "richardwilkes/gcs_master_library",
-										"path": "Basic Set/Basic Set Traits.adq",
-										"id": "mbMcdbaNtxtcYULba"
-									},
-									"name": "Courtesy",
-									"reference": "B29",
-									"cost_adj": "-4",
-									"affects": "levels_only",
-									"disabled": true
-								}
-							],
-							"points_per_level": 5,
-							"can_level": true,
-							"levels": 2,
-							"calc": {
-								"points": 10,
-								"level": 2,
-								"current_level": 2
-							}
-						},
-						{
 							"id": "ttDc9jQwAF-cM2Le1",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
@@ -222,7 +169,7 @@
 						}
 					],
 					"calc": {
-						"points": 25
+						"points": 15
 					}
 				},
 				{
@@ -258,11 +205,11 @@
 								}
 							],
 							"can_level": true,
-							"levels": 2,
+							"levels": 1,
 							"calc": {
-								"points": 20,
-								"level": 2,
-								"current_level": 2
+								"points": 10,
+								"level": 1,
+								"current_level": 1
 							}
 						},
 						{
@@ -297,7 +244,7 @@
 						}
 					],
 					"calc": {
-						"points": 35
+						"points": 25
 					}
 				},
 				{
@@ -308,123 +255,8 @@
 						"id": "T8yAcHvqVxg--BYX7"
 					},
 					"name": "Disadvantages",
-					"children": [
-						{
-							"id": "t7PpPGq8srXH5gcqW",
-							"source": {
-								"library": "richardwilkes/gcs_master_library",
-								"path": "Basic Set/Basic Set Traits.adq",
-								"id": "t1HUGl4o498iCyvrw"
-							},
-							"name": "Duty (@Duty@)",
-							"reference": "B133",
-							"tags": [
-								"Disadvantage",
-								"Social"
-							],
-							"replacements": {
-								"Duty": "Mage Guild"
-							},
-							"modifiers": [
-								{
-									"id": "M1ps5kShOtggFdbbA",
-									"source": {
-										"library": "richardwilkes/gcs_master_library",
-										"path": "Basic Set/Basic Set Traits.adq",
-										"id": "Mj0nfAjCFkqJZhzsS"
-									},
-									"name": "Frequency",
-									"children": [
-										{
-											"id": "m95MTXIUaHuolGa8R",
-											"source": {
-												"library": "richardwilkes/gcs_master_library",
-												"path": "Basic Set/Basic Set Traits.adq",
-												"id": "mNOIsy4nln4ChGyeA"
-											},
-											"name": "Quite rarely",
-											"local_notes": "6-",
-											"cost_adj": "-2",
-											"disabled": true
-										},
-										{
-											"id": "mJQXkezQ51cwDWd-5",
-											"source": {
-												"library": "richardwilkes/gcs_master_library",
-												"path": "Basic Set/Basic Set Traits.adq",
-												"id": "me6d4OmtvXBBFf1I5"
-											},
-											"name": "Fairly often",
-											"local_notes": "9-",
-											"cost_adj": "-5",
-											"disabled": true
-										},
-										{
-											"id": "maPNAi_aO5aAcN2hd",
-											"source": {
-												"library": "richardwilkes/gcs_master_library",
-												"path": "Basic Set/Basic Set Traits.adq",
-												"id": "mQbdS1_NDXIpJsDz2"
-											},
-											"name": "Quite often",
-											"local_notes": "12-",
-											"cost_adj": "-10",
-											"disabled": true
-										},
-										{
-											"id": "m_uLYRxo9yuyBhXgf",
-											"source": {
-												"library": "richardwilkes/gcs_master_library",
-												"path": "Basic Set/Basic Set Traits.adq",
-												"id": "mdFcqZm9tAsXoCxoj"
-											},
-											"name": "Almost all the time",
-											"local_notes": "15- or always on duty",
-											"cost_adj": "-15"
-										}
-									]
-								},
-								{
-									"id": "mojYybjvqfFpchLaV",
-									"source": {
-										"library": "richardwilkes/gcs_master_library",
-										"path": "Basic Set/Basic Set Traits.adq",
-										"id": "misi_VpkNq8LGn4-3"
-									},
-									"name": "Extremely Hazardous",
-									"cost_adj": "-5",
-									"disabled": true
-								},
-								{
-									"id": "md83sMIWII_vNXwki",
-									"source": {
-										"library": "richardwilkes/gcs_master_library",
-										"path": "Basic Set/Basic Set Traits.adq",
-										"id": "mQP9bjfs9rfd7TxRl"
-									},
-									"name": "Involuntary",
-									"cost_adj": "-5",
-									"disabled": true
-								},
-								{
-									"id": "mFs8BayCGEtyE7Nml",
-									"source": {
-										"library": "richardwilkes/gcs_master_library",
-										"path": "Basic Set/Basic Set Traits.adq",
-										"id": "mnvKL9if2GK0x6d26"
-									},
-									"name": "Nonhazardous",
-									"cost_adj": "5",
-									"disabled": true
-								}
-							],
-							"calc": {
-								"points": -15
-							}
-						}
-					],
 					"calc": {
-						"points": -15
+						"points": 0
 					}
 				},
 				{
@@ -437,7 +269,7 @@
 					"name": "Languages and Culture",
 					"children": [
 						{
-							"id": "tv8DiE5NTx7Y7P_8s",
+							"id": "tOY-n4bZdW6D0O7Lf",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -472,7 +304,7 @@
 							},
 							"modifiers": [
 								{
-									"id": "mXxL6_64Cf5sTWHWq",
+									"id": "mi5MmrPLdhYsWhbtO",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "Basic Set/Basic Set Traits.adq",
@@ -484,7 +316,7 @@
 									"disabled": true
 								},
 								{
-									"id": "mhh0cFP5X2R38Yubo",
+									"id": "mmPPohcWyDXAdlRh2",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "Basic Set/Basic Set Traits.adq",
@@ -496,7 +328,7 @@
 									"disabled": true
 								},
 								{
-									"id": "mQcNPuCcfpn2yWLPj",
+									"id": "mHyfKcI6Ah3ccwWhQ",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "Basic Set/Basic Set Traits.adq",
@@ -509,7 +341,7 @@
 									"disabled": true
 								},
 								{
-									"id": "mDHnRa9cUl2kZVIC-",
+									"id": "mPTrMVovqZUQttnEY",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "Basic Set/Basic Set Traits.adq",
@@ -518,10 +350,11 @@
 									"name": "Spoken",
 									"reference": "B24",
 									"local_notes": "Accented",
-									"cost_adj": "2"
+									"cost_adj": "2",
+									"disabled": true
 								},
 								{
-									"id": "mWFFjUsXxId5b01ux",
+									"id": "miJSRHsWNAcZnDhx8",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "Basic Set/Basic Set Traits.adq",
@@ -530,11 +363,10 @@
 									"name": "Spoken",
 									"reference": "B24",
 									"local_notes": "Native",
-									"cost_adj": "3",
-									"disabled": true
+									"cost_adj": "3"
 								},
 								{
-									"id": "mdTcNpp-ueJHTx84W",
+									"id": "m5pt37BWiLYOZR4p-",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "Basic Set/Basic Set Traits.adq",
@@ -546,7 +378,7 @@
 									"disabled": true
 								},
 								{
-									"id": "mK-zFszdjCisYVbjU",
+									"id": "mBEH2vcn-ioaegrAP",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "Basic Set/Basic Set Traits.adq",
@@ -559,7 +391,7 @@
 									"disabled": true
 								},
 								{
-									"id": "m1-Sh_7DAlD3GryYa",
+									"id": "m5JkHFza85V87ZTIu",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "Basic Set/Basic Set Traits.adq",
@@ -572,7 +404,7 @@
 									"disabled": true
 								},
 								{
-									"id": "m2_ySWkULd7eb66PT",
+									"id": "mJrKBAkeh1kP7QJ31",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "Basic Set/Basic Set Traits.adq",
@@ -585,12 +417,100 @@
 								}
 							],
 							"calc": {
-								"points": 5
+								"points": 6
+							}
+						},
+						{
+							"id": "tmZraYTe77IBM45R-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tIVg_lDwVVBMBIa1F"
+							},
+							"name": "Sign Language: @Language@",
+							"reference": "B25",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental",
+								"Physical"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Language": "Spellsign"
+							},
+							"modifiers": [
+								{
+									"id": "mDd2uOVgDn3CQ9hcr",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mjZ5oxNfYe-3hj0iW"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-3",
+									"disabled": true
+								},
+								{
+									"id": "mhztay5ALsckUy9OH",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mHK3e3fIPlIvwiF6U"
+									},
+									"name": "Signed",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mX2la4ULBYYBjdGb2",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mVRbwalBT-9UuNeD7"
+									},
+									"name": "Signed",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mnlPzpUydna_xgZUu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mm9zw5_lP97O_o2bb"
+									},
+									"name": "Signed",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 3
 							}
 						}
 					],
 					"calc": {
-						"points": 5
+						"points": 9
 					}
 				},
 				{
@@ -603,21 +523,18 @@
 					"name": "Perks",
 					"children": [
 						{
-							"id": "tuHfp8Iyo7wiL8Mlu",
+							"id": "tl7bowNuWw0dWDCR0",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Power Ups/Power Ups Traits.adq",
-								"id": "ts9hOD5V9mQFk64hc"
+								"id": "tj6GpiczzzYuUt1Ez"
 							},
-							"name": "License (@Type@)",
-							"reference": "PU2:18",
+							"name": "Autotrance",
+							"reference": "PU2:12",
 							"tags": [
-								"Perk",
-								"Social"
+								"Mental",
+								"Perk"
 							],
-							"replacements": {
-								"Type": "Practicing Mage"
-							},
 							"base_points": 1,
 							"calc": {
 								"points": 1
@@ -636,29 +553,8 @@
 						"id": "TuiNaNbsfUw7ChyMx"
 					},
 					"name": "Quirks",
-					"children": [
-						{
-							"id": "tzrw8L6SRULZAsnhI",
-							"source": {
-								"library": "richardwilkes/gcs_master_library",
-								"path": "Power Ups/Power Ups Traits.adq",
-								"id": "tOgiYDuQxhhlD5LuB"
-							},
-							"name": "Spell Signature",
-							"reference": "PU6:34",
-							"local_notes": "@Subject@",
-							"tags": [
-								"Quirk",
-								"Supernatural"
-							],
-							"base_points": -1,
-							"calc": {
-								"points": -1
-							}
-						}
-					],
 					"calc": {
-						"points": -1
+						"points": 0
 					}
 				}
 			],
@@ -2231,6 +2127,12 @@
 				"weight": "0 lb",
 				"extended_weight": "18 lb"
 			}
+		}
+	],
+	"notes": [
+		{
+			"id": "nBTYTA1f2IMPc5rNO",
+			"markdown": "Learned magic, or *spellform*, is, in theory, so simple anyone could do it: through a set series of phrases (which are spoken in an esoteric language called *Spelltongue*) and an exact set of gestures (which are all actually signs in *another* equally esoteric sign language called *Spellsign*), one expresses their internal *mana* externally, creating a predetermined magical effect. This is commonly known as *casting a spell*. \n\nIn practice though, much like how not everyone can swing a sword well enough to kill someone, not everyone can just naturally intuit spellcasting. \n\nYou, however, are a *mage*, and it is your *job* to do so, and do it *correctly*. \n\n***Note***: In most places, it is **highly illegal** to practice magic openly (in civilized areas) without registration and certification. In order to be a *magister*, which is a licensed and practicing spellcaster, take the **Magister** template."
 		}
 	]
 }

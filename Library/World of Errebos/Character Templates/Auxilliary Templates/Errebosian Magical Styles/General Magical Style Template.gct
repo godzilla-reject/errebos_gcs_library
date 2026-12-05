@@ -1,0 +1,108 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BSJe4SfLJCdHESk-g",
+	"name": "Magical Style - Erotomancy",
+	"traits": [
+		{
+			"id": "TDCBDvYcAOC4O6MTO",
+			"name": "Magical Style: Style Name",
+			"local_notes": "Style Prerequisites:",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Magery"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"children": [
+				{
+					"id": "tyXPeAGd-oCE00hIT",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Thaumatology/Thaumatology Magical Styles/Magical Style - The Onyx Path.gct",
+						"id": "t86yqCSJEhIBicGrQ"
+					},
+					"name": "Magical Style Familiarity: Style Name",
+					"base_points": 1,
+					"calc": {
+						"points": 1
+					}
+				},
+				{
+					"id": "TbY3aX4ur4_pSdMfR",
+					"name": "Magical Style Perks: Style Name",
+					"local_notes": "You can buy 1 Style Perk per 10 CP in Style spells.",
+					"modifiers": [
+						{
+							"id": "mMXLGqyRRmxd8Eio2",
+							"name": "Discount",
+							"cost_adj": "-1"
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T0RjJUL7STZc96fsj",
+					"name": "Optional Traits",
+					"children": [
+						{
+							"id": "TionlnL9OE8oE4yln",
+							"name": "Attributes",
+							"container_type": "attributes",
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "TF946czsf9U_gRmel",
+							"name": "Advantages",
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "TcXu3zfANJagxUKSK",
+							"name": "Disadvantages",
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "SwpNuoKV0MpgnUmk6",
+			"name": "Required Skills",
+			"template_picker": {
+				"type": "count"
+			}
+		},
+		{
+			"id": "S63BT6EcIJJqJAMEi",
+			"name": "Optional Skills"
+		}
+	]
+}

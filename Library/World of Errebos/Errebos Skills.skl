@@ -1,5 +1,59 @@
 {
 	"file_type": "skill_list",
 	"version": 5,
-	"rows": []
+	"rows": [
+		{
+			"id": "qHXktAswC_74odpfX",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Martial Arts/Martial Arts Skills.skl",
+				"id": "qzgTuuqAJK80lqN6d"
+			},
+			"name": "Evade",
+			"tags": [
+				"Combat",
+				"Melee Combat",
+				"Technique",
+				"Weapon"
+			],
+			"difficulty": "a",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Dancing"
+				}
+			},
+			"limit": 5,
+			"points": 1
+		},
+		{
+			"id": "qGKl2czQNw3W-Lhdv",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Martial Arts/Martial Arts Skills.skl",
+				"id": "qiYEUG-NHMy-HJ8xl"
+			},
+			"name": "Feint",
+			"tags": [
+				"Combat",
+				"Melee Combat",
+				"Technique",
+				"Weapon"
+			],
+			"replacements": {
+				"Unarmed or Melee Weapon Skill": "Dancing"
+			},
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Unarmed or Melee Weapon Skill@"
+				}
+			},
+			"limit": 4,
+			"points": 3
+		}
+	]
 }

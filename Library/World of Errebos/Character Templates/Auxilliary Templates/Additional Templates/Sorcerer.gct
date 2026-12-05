@@ -1,0 +1,839 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BolcObiTZMw1b0Er5",
+	"name": "Sorcerer",
+	"target_points": {
+		"min": 25,
+		"max": 75
+	},
+	"traits": [
+		{
+			"id": "Tt2tUiSBTi0NdukrB",
+			"name": "Sorcerer",
+			"children": [
+				{
+					"id": "Te4VvaIreQQNCM9WC",
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "tPXjKFzASlls9J8pv",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tpnv8EEpAS6Er2pwK"
+							},
+							"name": "Magery",
+							"reference": "B66",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "mKV7b23voJp1QuEO7",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mtwqU3fcOaem8bFIH"
+									},
+									"name": "Dance",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "my518lei99NqvtllK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mG_rA5DrXWcLN8dZF"
+									},
+									"name": "Dark-Aspected",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mXoW6qOy3cMUWCM3z",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "meoXcTrcKPP1HMolT"
+									},
+									"name": "Day-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m4SSkDJ-BNlSS9Yui",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJoCDS10Dkj6fKZT-"
+									},
+									"name": "Musical",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m9vgX6uFKCs97AfiP",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwfZ4hw25U-iVWCdM"
+									},
+									"name": "Night-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mkzO6hGfIaKYwowqK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mN8R9OfbWfzCzuG3Z"
+									},
+									"name": "One College",
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mE4L79HUeksX9c421",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPWIeUq0LCgtchmGn"
+									},
+									"name": "Solitary",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mNjeiCDt-qYmN99Cp",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9blqDrTqxaidYCW2"
+									},
+									"name": "Song",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "thaumatology"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 15,
+								"level": 1,
+								"current_level": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 15
+					}
+				},
+				{
+					"id": "TK_xl6fxB086aOT-I",
+					"name": "Languages and Culture",
+					"children": [
+						{
+							"id": "t4TO63oOp8a2o72bu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tw1Ad0oSMw2ATM4X1"
+							},
+							"name": "Language: @Language@",
+							"reference": "B24",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										},
+										"level": {
+											"compare": "at_least"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Language": "Spelltongue"
+							},
+							"modifiers": [
+								{
+									"id": "m2j5vUHSVZ09JS9SF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m90gyWfoFCwhuguRP"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-6",
+									"disabled": true
+								},
+								{
+									"id": "mHlsz8Si44ekd6MKv",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mV0rSv1Gy7ewmWN9R"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mjPmf3NDlrTOjfJcp",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mug1KQtWB_7W1tX4Y"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "myxopgt4vTi95ELtC",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgrc2vgOzAxWOZZkh"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "m1j2_bln7NR6mQdM_",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwuNCQGVTYqtk7HoN"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								},
+								{
+									"id": "m8GpjDL84bKhteH1U",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "ms1sy-pok847luQ-Z"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mhrmATCLEvDa022WH",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mvnaY2g__eAf4A1Nq"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mbDoNrGRPvpJDCD4p",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mqRs0mpk9UnRqT6OY"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mqTMwaY95_PnyVx8w",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mHNFSyWAL4HOlu5DK"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 6
+							}
+						},
+						{
+							"id": "tCqe3nAPMuAGLTjiI",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tIVg_lDwVVBMBIa1F"
+							},
+							"name": "Sign Language: @Language@",
+							"reference": "B25",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental",
+								"Physical"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Language": "Spellsign"
+							},
+							"modifiers": [
+								{
+									"id": "mPlEdXDKZyDKKtgDH",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mjZ5oxNfYe-3hj0iW"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-3",
+									"disabled": true
+								},
+								{
+									"id": "mx7JU4iyWhRoHOq3C",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mHK3e3fIPlIvwiF6U"
+									},
+									"name": "Signed",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "ma_Xa_7v548q7Eins",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mVRbwalBT-9UuNeD7"
+									},
+									"name": "Signed",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mZyy1fEjgyc6E3llL",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mm9zw5_lP97O_o2bb"
+									},
+									"name": "Signed",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 3
+							}
+						}
+					],
+					"calc": {
+						"points": 9
+					}
+				},
+				{
+					"id": "TRhBznkfCb8BT3ots",
+					"name": "Perks",
+					"children": [
+						{
+							"id": "t-MwP8rdHFo6SiHLJ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups Traits.adq",
+								"id": "tj6GpiczzzYuUt1Ez"
+							},
+							"name": "Autotrance",
+							"reference": "PU2:12",
+							"tags": [
+								"Mental",
+								"Perk"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 1
+					}
+				}
+			],
+			"calc": {
+				"points": 25
+			}
+		},
+		{
+			"id": "Tr4cvQ_2SI1IAFCaU",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+				"id": "T1L8Wvine1ghkZOwr"
+			},
+			"name": "Sorcery",
+			"container_type": "alternative_abilities",
+			"alternative_slots": 1,
+			"children": [
+				{
+					"id": "tbi5GiIXWkFpNI96Y",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+						"id": "t7ua9r_tAVyY63u0x"
+					},
+					"name": "Sorcerous Empowerment",
+					"reference": "TSOR4",
+					"tags": [
+						"Mental",
+						"Supernatural"
+					],
+					"modifiers": [
+						{
+							"id": "mJbHusvOgXYIHB7q5",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mBj6iKb8ztzX7lv_l"
+							},
+							"name": "Limited Colleges (1 College) (@College@)",
+							"reference": "TSOR4",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mR_iLIn5R1fjblg_s",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mEjxs7-UQ3HSfBtNM"
+							},
+							"name": "Limited Colleges (2 Colleges) (@Colleges@)",
+							"reference": "TSOR4",
+							"cost_adj": "-30%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mGSn_TWohrlDGF28w",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mQF-RQUUxIILOlHc3"
+							},
+							"name": "Limited Colleges (3 Colleges) (@Colleges@)",
+							"reference": "TSOR4",
+							"cost_adj": "-20%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mE23wSZri2p0jztY3",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mh91YUIGkb4PfzEaM"
+							},
+							"name": "Limited Colleges (4 Colleges) (@Colleges@)",
+							"reference": "TSOR4",
+							"cost_adj": "-10%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mmopAHXQrCcLSiBzo",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mt0n8Jf9l8NWdGtir"
+							},
+							"name": "Limited Scope",
+							"reference": "TSOR4",
+							"local_notes": "The GM may limit Sorcerous Empowerment in a way that doesn't line up with normal colleges",
+							"cost_adj": "-20%",
+							"disabled": true
+						}
+					],
+					"base_points": 10,
+					"points_per_level": 10,
+					"can_level": true,
+					"levels": 4,
+					"calc": {
+						"points": 50,
+						"level": 4,
+						"current_level": 4
+					}
+				}
+			],
+			"calc": {
+				"points": 50
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "S601jInUWjBKSbCuw",
+			"name": "General",
+			"children": [
+				{
+					"id": "SNJ8LprEw7Z-eymL-",
+					"name": "Combat",
+					"children": [
+						{
+							"id": "SXy3RWeWXR5QsLcR2",
+							"name": "Skills"
+						},
+						{
+							"id": "Sul_uRCJE1NeV0lhD",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SfWXvLgyIEqqUiM8F",
+					"name": "Exploration",
+					"children": [
+						{
+							"id": "Sx4OgtN4ohrzQbu-m",
+							"name": "Skills"
+						},
+						{
+							"id": "S4sKk663V91q5vGkn",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SraXOuhTqLsuEAYc7",
+					"name": "Knowledge",
+					"children": [
+						{
+							"id": "SqOOn1JtkgxItYO6v",
+							"name": "Skills"
+						},
+						{
+							"id": "SIf-R6oFeyZhxQTP0",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SOF7WqO96QN62YEWf",
+					"name": "Medical",
+					"children": [
+						{
+							"id": "S66NjYbl6c2Qr5161",
+							"name": "Skills"
+						},
+						{
+							"id": "SRNQdczLgefRLCZGy",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SwX44IZDGJFfpbog3",
+					"name": "Professional",
+					"children": [
+						{
+							"id": "SpZwM4hCW3WRqhKX1",
+							"name": "Skills"
+						},
+						{
+							"id": "Sun5SCdV86JgWzCkl",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SO1p9IHoGrXvgeX64",
+					"name": "Social",
+					"children": [
+						{
+							"id": "SGv4y27BypJyifuwg",
+							"name": "Skills"
+						},
+						{
+							"id": "S34kk0uQEN_cp1B0W",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SFFUjfhYrc5BVBu2h",
+					"name": "Medical",
+					"children": [
+						{
+							"id": "SvboJ4uOrnJKNuCrk",
+							"name": "Skills"
+						},
+						{
+							"id": "SYk2uN2poVY4v37M1",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SXrEAUz88QSc6rlU4",
+					"name": "Utility",
+					"children": [
+						{
+							"id": "Sv9LEXt2ulOvd1eid",
+							"name": "Skills"
+						},
+						{
+							"id": "SruDWc2ADZXViN66q",
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "S7seN1jW0hv5Ou6cR",
+					"name": "Vehicle",
+					"children": [
+						{
+							"id": "SSx3QTMn9NlU-5Sc8",
+							"name": "Skills"
+						},
+						{
+							"id": "ShISOcwbqgCpKlj9f",
+							"name": "Techniques"
+						}
+					]
+				}
+			]
+		}
+	],
+	"notes": [
+		{
+			"id": "nqgEimNkPpGgvsWlX",
+			"markdown": "Sorcery is a deeply personal method of spellcasting that relies on the mage's soul, rather than their knowledge. Sorcerers use a wellspring of power within their soul, which they call their *sorcerous font*, to stitch the Threadweave together into new magical expressions.\n\nMost sorcerers are born with at least some talent, but many others cultivate over long lives of harsh training and self-perfection. It still requires an intimate understanding of both Potential and the Threadweave, and still relies on Spelltongue and Spellsign to stitch magic together."
+		}
+	],
+	"body_type": {
+		"name": "Humanoid",
+		"roll": "3d",
+		"locations": [
+			{
+				"id": "eye",
+				"choice_name": "Eyes",
+				"table_name": "Eyes",
+				"hit_penalty": -9,
+				"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
+				"calc": {
+					"roll_range": "-"
+				}
+			},
+			{
+				"id": "skull",
+				"choice_name": "Skull",
+				"table_name": "Skull",
+				"slots": 2,
+				"hit_penalty": -7,
+				"dr_bonus": 2,
+				"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
+				"calc": {
+					"roll_range": "3-4"
+				}
+			},
+			{
+				"id": "face",
+				"choice_name": "Face",
+				"table_name": "Face",
+				"slots": 1,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
+				"calc": {
+					"roll_range": "5"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Right Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "6-7"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Right Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "8"
+				}
+			},
+			{
+				"id": "torso",
+				"choice_name": "Torso",
+				"table_name": "Torso",
+				"slots": 2,
+				"calc": {
+					"roll_range": "9-10"
+				}
+			},
+			{
+				"id": "groin",
+				"choice_name": "Groin",
+				"table_name": "Groin",
+				"slots": 1,
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
+				"calc": {
+					"roll_range": "11"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Left Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "12"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Left Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "13-14"
+				}
+			},
+			{
+				"id": "hand",
+				"choice_name": "Hand",
+				"table_name": "Hand",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
+				"calc": {
+					"roll_range": "15"
+				}
+			},
+			{
+				"id": "foot",
+				"choice_name": "Foot",
+				"table_name": "Foot",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "16"
+				}
+			},
+			{
+				"id": "neck",
+				"choice_name": "Neck",
+				"table_name": "Neck",
+				"slots": 2,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
+				"calc": {
+					"roll_range": "17-18"
+				}
+			},
+			{
+				"id": "vitals",
+				"choice_name": "Vitals",
+				"table_name": "Vitals",
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
+				"calc": {
+					"roll_range": "-"
+				}
+			}
+		]
+	}
+}

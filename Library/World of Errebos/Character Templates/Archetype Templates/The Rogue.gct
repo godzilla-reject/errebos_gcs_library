@@ -2334,6 +2334,7 @@
 					"base_weight": "1 lb",
 					"max_uses": 6,
 					"quantity": 1,
+					"uses": 6,
 					"equipped": true,
 					"calc": {
 						"value": 10,
