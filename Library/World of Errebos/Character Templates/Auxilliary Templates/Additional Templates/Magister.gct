@@ -395,6 +395,12 @@
 			]
 		}
 	],
+	"notes": [
+		{
+			"id": "nz8fFHvF81YVGZjYk",
+			"markdown": "Magisters are *licensed* spellcasters that enjoy special permission to cast freely and openly. They are registered to special registry that catalogs who they are, how long they have practiced, and how powerful they are. \n\nThis came about after the First Grand Summit shortly after Lord God Emperor Aetros rose to power. Nations in Resonia agreed to register and catalog their magic users in order to avoid another Erolith incident, and despite the negative pushback, many nations have done their dilligence and now keep robust registries of magic users.\n\n***Note***: A character *does not* have to have this template to *cast* spells, but doing so in public (and especially within cities) is committing the crime of **hedge magic**, and is punishable by extreme measure if the spells being cast are powerful enough. It is, therefore, highly recommened for a spellcasting character to take this template."
+		}
+	],
 	"body_type": {
 		"name": "Humanoid",
 		"roll": "3d",

@@ -555,6 +555,16 @@
 			]
 		}
 	],
+	"notes": [
+		{
+			"id": "nT63VjaPnkOk778Mk",
+			"markdown": "Dancers are known as many things across Ymir, but they share one commonality: magic expressed as erotic dance. Most commonly, dancer is a euphamism for prostitute or whore; it is a way to call someone such in polite society. \n\nNot all Dancers are sex workers, though. Some are practicians of an erotic artform for the sake of doing so, and others are devotees of gods that demand sensuality and sexual expression from their followers, like Ephri. \n\nRegardless, all Dancers share the common trait that their Magery is aspected; all Dancers must dance to cast spells, regardless of how or why they learned magic. This is commonly thought to be an innate aspect of their being, but recent scholarly debate suggests it might be a subconscious limitation that is almost impossible to overcome."
+		},
+		{
+			"id": "n7UCOma0-5v5oc2sP",
+			"markdown": "### Design Credit\n*A special \"Holy-shit-YES!!!\" to Kayla Ramage for the ideas that would push me to come up with my own interpretation of my favorite JRPG job. Without you, Ymir would be a little less cunty.*"
+		}
+	],
 	"body_type": {
 		"name": "Humanoid",
 		"roll": "3d",

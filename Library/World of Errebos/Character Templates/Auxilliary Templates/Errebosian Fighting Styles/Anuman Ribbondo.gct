@@ -2,7 +2,7 @@
 	"file_type": "template",
 	"version": 5,
 	"id": "By1BlGdNwAF5VtL92",
-	"name": "Anuman Ribbon Dancing",
+	"name": "Anuman Ribbondo",
 	"local_notes": "Prerequisite: Anuman",
 	"traits": [
 		{
@@ -715,6 +715,16 @@
 					]
 				}
 			]
+		}
+	],
+	"notes": [
+		{
+			"id": "nHuhV7_gG_TldMAuq",
+			"markdown": "Characterized by the fighter tying ribbons to their wrist, Anuman Ribbondo is a rather ornate style that emphasizes throwing and binding opponents with a combination of powerful arm movements and tight wrapping with the ribbons."
+		},
+		{
+			"id": "nBJe6Za8ZE_Gdi4he",
+			"markdown": "### Design Credit\n*A special \"Holy-shit-YES!!!\" to Kayla Ramage for the idea of fighting fabulously with ribbons. Without you, Anuma would be a little less cuntier.*"
 		}
 	]
 }

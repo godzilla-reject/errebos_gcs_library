@@ -466,6 +466,12 @@
 			]
 		}
 	],
+	"notes": [
+		{
+			"id": "nyRVU8_CYgQuZ6rho",
+			"markdown": "Morphlings are individuals who have been augmented with biomancy to allow them to change their faces at will, allowing them to blend in with nearly any group or race. This act, commonly called \"face-dancing,\" is oftentimes heavily taboo, but it is still quite common. \n\nMorphlings are *not* their own ancestry, despite what many people believe. Anyone can become one with enough magic and training, and there are even rumors of schools within the Anuman Empire that teach such abilities. \n\nAs they are meant to blend in with nearly anyone, Morphlings are also trained in acting, body language and even mimicry, allowing them to impersonate nearly anyone at a moment's notice.\n\n***Note***: Additional points can be spent on **Morph**, either at character creation or in play, to augment what it is capable of."
+		}
+	],
 	"body_type": {
 		"name": "Humanoid",
 		"roll": "3d",

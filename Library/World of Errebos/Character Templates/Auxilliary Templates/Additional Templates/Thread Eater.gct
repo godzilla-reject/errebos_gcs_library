@@ -1,0 +1,541 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BolcObiTZMw1b0Er5",
+	"name": "Thread Eater",
+	"local_notes": "Prerequisite: Magery 1",
+	"target_points": {
+		"min": 0,
+		"max": 75
+	},
+	"traits": [
+		{
+			"id": "Tt2tUiSBTi0NdukrB",
+			"name": "Thread Eater",
+			"children": [
+				{
+					"id": "Te4VvaIreQQNCM9WC",
+					"name": "Advantages",
+					"children": [
+						{
+							"id": "t-I8B8wzQk_eiZahl",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tzd5CbgeNR-p3gtUS"
+							},
+							"name": "Universal Digestion",
+							"reference": "B95,P86",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Physical"
+							],
+							"modifiers": [
+								{
+									"id": "mjcyUGmDS0DSxI9TJ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mKCSqsx_Pzutpl6N5"
+									},
+									"name": "Matter Eater",
+									"reference": "P86",
+									"cost_adj": "300%",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"calc": {
+								"points": 5
+							}
+						},
+						{
+							"id": "th-F6-BvS_EbbWWn1",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tg6F-Wf29f6BFE1oD"
+							},
+							"name": "Wild Talent",
+							"reference": "B99,P89,MA49",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"replacements": {
+								"Type: Mental, Physical, Magical or Chi": "Magical"
+							},
+							"modifiers": [
+								{
+									"id": "m_x2uBYSM6qYx9iZV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+										"id": "m2IwCpU9KwYmjiSSA"
+									},
+									"name": "Accessibility (Only after consuming a monster part)",
+									"reference": "B110,P99",
+									"local_notes": "1 point per level",
+									"cost_adj": "-1%",
+									"hide_notes": true,
+									"levels": 10
+								},
+								{
+									"id": "mhzazX2tMYRueB4rE",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m_YHXotgeOwpQ6eZG"
+									},
+									"name": "Emergencies Only",
+									"reference": "B100",
+									"cost_adj": "-30%",
+									"disabled": true
+								},
+								{
+									"id": "m3a0OeNsLGEOxnVTh",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mApA8Dn3nfG0SInjb"
+									},
+									"name": "External",
+									"reference": "P90",
+									"local_notes": "Monsters",
+									"cost_adj": "-20%",
+									"disabled": true
+								},
+								{
+									"id": "m8Vp1fy_qvVr4c6gu",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mIOGuJjnYvfd8DM1Q"
+									},
+									"name": "Focused",
+									"reference": "B99",
+									"local_notes": "@Type: Mental, Physical, Magical or Chi@",
+									"cost_adj": "-20%",
+									"calc": {
+										"resolved_notes": "Magical"
+									}
+								},
+								{
+									"id": "mxd-_qqgHVdaHgnsX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mlTDPKZ4sC-AeKIzM"
+									},
+									"name": "Game Time",
+									"reference": "P108",
+									"local_notes": "Uses per game week equal to its maximum possible uses per session",
+									"disabled": true
+								},
+								{
+									"id": "mHXc7ONAM13ZzpVS3",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mk_SjIYolDnEeoL4u"
+									},
+									"name": "No Advantage Requirements",
+									"reference": "DF4:8",
+									"cost_adj": "50%",
+									"disabled": true
+								},
+								{
+									"id": "m_e-y_iZ9aT3FrsZU",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwze6s6yXdUzqurre"
+									},
+									"name": "Retention",
+									"reference": "B99",
+									"cost_adj": "25%"
+								},
+								{
+									"id": "mg4oUveXg8qEHlz5n",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mIuMy_a5MFRMSDT9S"
+									},
+									"name": "Wild Ability",
+									"reference": "P90",
+									"cost_adj": "50%"
+								}
+							],
+							"points_per_level": 20,
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 49,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
+					"calc": {
+						"points": 54
+					}
+				},
+				{
+					"id": "ThP39_zK9n5ojyQA0",
+					"name": "Disadvantages",
+					"children": [
+						{
+							"id": "tOaSmwCUmABw4YOGl",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t8duh7FJvBdSs4NOb"
+							},
+							"name": "Restricted Diet (@Food@)",
+							"reference": "B151",
+							"tags": [
+								"Disadvantage",
+								"Physical"
+							],
+							"replacements": {
+								"Food": "Anything with Potential"
+							},
+							"modifiers": [
+								{
+									"id": "m4828GPSt_FsZ9tUy",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m1rQQn-Ee3q85NxX1"
+									},
+									"name": "Substitution",
+									"reference": "B151",
+									"cost_adj": "-50%",
+									"disabled": true
+								},
+								{
+									"id": "m9JsN0kunLnEbRC4G",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mUL-mKYN6IOOtSWim"
+									},
+									"name": "Very Common",
+									"reference": "B151",
+									"cost_adj": "-10"
+								},
+								{
+									"id": "m-QNqn3trombiZf2S",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwKwNT2VL5bh8F46v"
+									},
+									"name": "Common",
+									"reference": "B151",
+									"cost_adj": "-20",
+									"disabled": true
+								},
+								{
+									"id": "mNJQ3Ttsa897FV6-p",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZqvHLguHOehCjZVL"
+									},
+									"name": "Occasional",
+									"reference": "B151",
+									"cost_adj": "-30",
+									"disabled": true
+								},
+								{
+									"id": "m5Fy0cMdYoSh_eNKn",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mpY5KtqEk2Qk-80mm"
+									},
+									"name": "Rare",
+									"reference": "B151",
+									"cost_adj": "-40",
+									"disabled": true
+								}
+							],
+							"calc": {
+								"points": -10
+							}
+						},
+						{
+							"id": "t6YY34FTGRJQrxLVh",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tSSmnBdJ1f7mFMRL5"
+							},
+							"name": "Social Stigma (@Stigma@)",
+							"reference": "B155",
+							"tags": [
+								"Disadvantage",
+								"Social"
+							],
+							"replacements": {
+								"Stigma": "Thread Eater"
+							},
+							"modifiers": [
+								{
+									"id": "m3N9Y1YFShzu6n66o",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m1qBM9x_PEavPrf98"
+									},
+									"name": "Obvious from your appearance, dress or manner",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "from anyone who sees you",
+											"amount": -1,
+											"per_level": true
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mYdPpCusCfn9y-LWY",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m4DMhOwPUTjfeu5J_"
+									},
+									"name": "Obvious from your speech",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "from anyone who hears you speak",
+											"amount": -1,
+											"per_level": true
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "m1UBFT-oYlAwf2NSi",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mGWOQXKSuMPA_MG9Q"
+									},
+									"name": "Easily learned by anyone who cares to check up on you",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "from anyone who cares to check up on you",
+											"amount": -1,
+											"per_level": true
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "m_kGiAjNeCyuSUW6u",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m6rvmjGelet0oWvKO"
+									},
+									"name": "Public Denouncement",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "from everryone you meet",
+											"amount": -1,
+											"per_level": true
+										}
+									],
+									"disabled": true
+								}
+							],
+							"points_per_level": -5,
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": -10,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
+					"calc": {
+						"points": -20
+					}
+				}
+			],
+			"calc": {
+				"points": 34
+			}
+		}
+	],
+	"notes": [
+		{
+			"id": "neZBB4F_ol0GT-YF_",
+			"markdown": "Thread Eaters are mages who were either born with or infected with an arcane illness that causes their body to only be able to consume Potential. This presents them with a unique issue: consume the magic of other beings or die. \n\nMost things do not have enough Potential to retain magical ability after Thread Eating, and some things don't have enough to even *survive* it. This earns Thread Eaters a rather robust stigma for being annihilators of magical prowess.\n\nThread Eating does afford the eater a rather powerful boon, however: they can use the arcane abilities of the things they eat. Many Thread Eaters thus work as monster hunters, taking trinkets from their marks to have as potent snacks."
+		},
+		{
+			"id": "nHsiGsPhVMRiypHoI",
+			"markdown": "### Design Credits\n*A special \"Thank You!\" to Matthew Blackwelder for the idea that eventually became the Thread Eater. Without you, Errebos would not have its Blue Mage...*"
+		}
+	],
+	"body_type": {
+		"name": "Humanoid",
+		"roll": "3d",
+		"locations": [
+			{
+				"id": "eye",
+				"choice_name": "Eyes",
+				"table_name": "Eyes",
+				"hit_penalty": -9,
+				"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
+				"calc": {
+					"roll_range": "-"
+				}
+			},
+			{
+				"id": "skull",
+				"choice_name": "Skull",
+				"table_name": "Skull",
+				"slots": 2,
+				"hit_penalty": -7,
+				"dr_bonus": 2,
+				"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
+				"calc": {
+					"roll_range": "3-4"
+				}
+			},
+			{
+				"id": "face",
+				"choice_name": "Face",
+				"table_name": "Face",
+				"slots": 1,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
+				"calc": {
+					"roll_range": "5"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Right Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "6-7"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Right Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "8"
+				}
+			},
+			{
+				"id": "torso",
+				"choice_name": "Torso",
+				"table_name": "Torso",
+				"slots": 2,
+				"calc": {
+					"roll_range": "9-10"
+				}
+			},
+			{
+				"id": "groin",
+				"choice_name": "Groin",
+				"table_name": "Groin",
+				"slots": 1,
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
+				"calc": {
+					"roll_range": "11"
+				}
+			},
+			{
+				"id": "arm",
+				"choice_name": "Arm",
+				"table_name": "Left Arm",
+				"slots": 1,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+				"calc": {
+					"roll_range": "12"
+				}
+			},
+			{
+				"id": "leg",
+				"choice_name": "Leg",
+				"table_name": "Left Leg",
+				"slots": 2,
+				"hit_penalty": -2,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "13-14"
+				}
+			},
+			{
+				"id": "hand",
+				"choice_name": "Hand",
+				"table_name": "Hand",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
+				"calc": {
+					"roll_range": "15"
+				}
+			},
+			{
+				"id": "foot",
+				"choice_name": "Foot",
+				"table_name": "Foot",
+				"slots": 1,
+				"hit_penalty": -4,
+				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
+				"calc": {
+					"roll_range": "16"
+				}
+			},
+			{
+				"id": "neck",
+				"choice_name": "Neck",
+				"table_name": "Neck",
+				"slots": 2,
+				"hit_penalty": -5,
+				"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
+				"calc": {
+					"roll_range": "17-18"
+				}
+			},
+			{
+				"id": "vitals",
+				"choice_name": "Vitals",
+				"table_name": "Vitals",
+				"hit_penalty": -3,
+				"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
+				"calc": {
+					"roll_range": "-"
+				}
+			}
+		]
+	}
+}
