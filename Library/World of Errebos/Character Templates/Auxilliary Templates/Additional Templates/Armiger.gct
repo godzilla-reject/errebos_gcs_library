@@ -10,33 +10,211 @@
 	"traits": [
 		{
 			"id": "Tt2tUiSBTi0NdukrB",
-			"name": "General",
+			"name": "Armiger",
 			"children": [
 				{
 					"id": "Te4VvaIreQQNCM9WC",
 					"name": "Advantages",
+					"children": [
+						{
+							"id": "tMwIp-UrBiZkVJx2-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tpnv8EEpAS6Er2pwK"
+							},
+							"name": "Magery",
+							"reference": "B66",
+							"tags": [
+								"Advantage",
+								"Mental",
+								"Supernatural"
+							],
+							"modifiers": [
+								{
+									"id": "mE8dNdY9fhfKj5zRH",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mtwqU3fcOaem8bFIH"
+									},
+									"name": "Dance",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "myX3tE45H3K2t35C8",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mG_rA5DrXWcLN8dZF"
+									},
+									"name": "Dark-Aspected",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mO_L2coHmku3RAykA",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "meoXcTrcKPP1HMolT"
+									},
+									"name": "Day-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mGbmuMDwctM6CX-Do",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJoCDS10Dkj6fKZT-"
+									},
+									"name": "Musical",
+									"cost_adj": "-50%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mdCrAu-Rmu583JdbY",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwfZ4hw25U-iVWCdM"
+									},
+									"name": "Night-Aspected",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "mjqr73VgMU7bxJXUo",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mN8R9OfbWfzCzuG3Z"
+									},
+									"name": "One College",
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m5yLtNJe3sxkOR7nx",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mPWIeUq0LCgtchmGn"
+									},
+									"name": "Solitary",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								},
+								{
+									"id": "m8qLbLqKVdnYZ-6Ht",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m9blqDrTqxaidYCW2"
+									},
+									"name": "Song",
+									"cost_adj": "-40%",
+									"affects": "levels_only",
+									"disabled": true
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "spell_bonus",
+									"match": "all_colleges",
+									"amount": 1,
+									"per_level": true
+								},
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"name": {
+										"compare": "is",
+										"qualifier": "thaumatology"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 15,
+								"level": 1,
+								"current_level": 1
+							}
+						}
+					],
 					"calc": {
-						"points": 0
+						"points": 15
 					}
 				},
 				{
 					"id": "TNpQtfEhjpg4hE6mV",
 					"name": "Attributes",
 					"container_type": "attributes",
+					"children": [
+						{
+							"id": "twFt4G__R7ZRgZbjf",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Errebos Traits.adq",
+								"id": "tZZP5e6kA82V0GfPS"
+							},
+							"name": "Increased Potential",
+							"tags": [
+								"Advantage",
+								"Attribute",
+								"Metaphysical"
+							],
+							"points_per_level": 10,
+							"features": [
+								{
+									"type": "attribute_bonus",
+									"attribute": "pt",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 2,
+							"calc": {
+								"points": 20,
+								"level": 2,
+								"current_level": 2
+							}
+						}
+					],
 					"calc": {
-						"points": 0
-					}
-				},
-				{
-					"id": "ThP39_zK9n5ojyQA0",
-					"name": "Disadvantages",
-					"calc": {
-						"points": 0
+						"points": 20
 					}
 				},
 				{
 					"id": "T79jFkONDO4hosEVz",
 					"name": "Features",
+					"children": [
+						{
+							"id": "tM2YyhV9S_pc42Ub6",
+							"name": "Armiger Tattoos",
+							"local_notes": "A series of Nodic tattoos are placed at key points along the body, with a resonanting array on the hands to faciliate weapon summoning.",
+							"calc": {
+								"points": 0
+							}
+						}
+					],
 					"calc": {
 						"points": 0
 					}
@@ -44,39 +222,1218 @@
 				{
 					"id": "TK_xl6fxB086aOT-I",
 					"name": "Languages and Culture",
+					"children": [
+						{
+							"id": "tq9hN2cDBjnIRbuPB",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tw1Ad0oSMw2ATM4X1"
+							},
+							"name": "Language: @Language@",
+							"reference": "B24",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										},
+										"level": {
+											"compare": "at_least"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Language": "Spelltongue"
+							},
+							"modifiers": [
+								{
+									"id": "me_PHl6eMV5HmgeUa",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m90gyWfoFCwhuguRP"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-6",
+									"disabled": true
+								},
+								{
+									"id": "mCCOcFkJhePHDW3Xk",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mV0rSv1Gy7ewmWN9R"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mlwY1InkFI5Qqw7wl",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mug1KQtWB_7W1tX4Y"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mcOEyO2ElpHBhW0TM",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgrc2vgOzAxWOZZkh"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mMMjssxOJ11QZxUpi",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwuNCQGVTYqtk7HoN"
+									},
+									"name": "Spoken",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								},
+								{
+									"id": "mn0aZ_WepdAPDJkOx",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "ms1sy-pok847luQ-Z"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "None",
+									"disabled": true
+								},
+								{
+									"id": "mhMhvl112bfgSRZ_z",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mvnaY2g__eAf4A1Nq"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mHKGlL2PITeZ40zsK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mqRs0mpk9UnRqT6OY"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mW1nLnAdbNkE0Pgrj",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mHNFSyWAL4HOlu5DK"
+									},
+									"name": "Written",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 6
+							}
+						},
+						{
+							"id": "tjO-LVzNpKs7Hb8d2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tIVg_lDwVVBMBIa1F"
+							},
+							"name": "Sign Language: @Language@",
+							"reference": "B25",
+							"tags": [
+								"Advantage",
+								"Language",
+								"Mental",
+								"Physical"
+							],
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "trait_prereq",
+										"has": false,
+										"name": {
+											"compare": "is",
+											"qualifier": "Language Talent"
+										}
+									}
+								]
+							},
+							"replacements": {
+								"Language": "Spellsign"
+							},
+							"modifiers": [
+								{
+									"id": "mMfqvx1NgJwTnk5Fe",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mjZ5oxNfYe-3hj0iW"
+									},
+									"name": "Native",
+									"reference": "B23",
+									"cost_adj": "-3",
+									"disabled": true
+								},
+								{
+									"id": "mWqKQFX-r4k4lDAbI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mHK3e3fIPlIvwiF6U"
+									},
+									"name": "Signed",
+									"reference": "B24",
+									"local_notes": "Broken",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "mHc6DzvmwxNeDBjSX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mVRbwalBT-9UuNeD7"
+									},
+									"name": "Signed",
+									"reference": "B24",
+									"local_notes": "Accented",
+									"cost_adj": "2",
+									"disabled": true
+								},
+								{
+									"id": "mnPdPCu-bu21CQC-j",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mm9zw5_lP97O_o2bb"
+									},
+									"name": "Signed",
+									"reference": "B24",
+									"local_notes": "Native",
+									"cost_adj": "3"
+								}
+							],
+							"calc": {
+								"points": 3
+							}
+						}
+					],
 					"calc": {
-						"points": 0
-					}
-				},
-				{
-					"id": "T7YL-agfO-TRvOMDZ",
-					"name": "Perks",
-					"calc": {
-						"points": 0
-					}
-				},
-				{
-					"id": "ToIFvncStMpUqI7xg",
-					"name": "Quirks",
-					"calc": {
-						"points": 0
+						"points": 9
 					}
 				}
 			],
 			"calc": {
-				"points": 0
+				"points": 44
+			}
+		},
+		{
+			"id": "TX9qPYNxj6VCk0l8D",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+				"id": "T1L8Wvine1ghkZOwr"
+			},
+			"name": "Armigais",
+			"container_type": "alternative_abilities",
+			"alternative_slots": 1,
+			"children": [
+				{
+					"id": "t6hhhBbCqkHuNzsFM",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+						"id": "t7ua9r_tAVyY63u0x"
+					},
+					"name": "Sorcerous Empowerment",
+					"reference": "TSOR4",
+					"tags": [
+						"Mental",
+						"Supernatural"
+					],
+					"modifiers": [
+						{
+							"id": "mnvKAIaLHNQJkrePF",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mBj6iKb8ztzX7lv_l"
+							},
+							"name": "Limited Colleges (1 College) (@College@)",
+							"reference": "TSOR4",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mW9IK6rWp26_OOhgS",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mEjxs7-UQ3HSfBtNM"
+							},
+							"name": "Limited Colleges (2 Colleges) (@Colleges@)",
+							"reference": "TSOR4",
+							"cost_adj": "-30%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mBfSZ1zhma7S5WJyX",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mQF-RQUUxIILOlHc3"
+							},
+							"name": "Limited Colleges (3 Colleges) (@Colleges@)",
+							"reference": "TSOR4",
+							"cost_adj": "-20%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "muYi-rKWdJKTM_9tZ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mh91YUIGkb4PfzEaM"
+							},
+							"name": "Limited Colleges (4 Colleges) (@Colleges@)",
+							"reference": "TSOR4",
+							"cost_adj": "-10%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mVmso2Z9HjQar6Fzo",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
+								"id": "mt0n8Jf9l8NWdGtir"
+							},
+							"name": "Limited Scope (Threadwoven Armament Spells Only)",
+							"reference": "TSOR4",
+							"cost_adj": "-20%"
+						}
+					],
+					"base_points": 10,
+					"points_per_level": 10,
+					"can_level": true,
+					"levels": 2,
+					"calc": {
+						"points": 24,
+						"level": 2,
+						"current_level": 2
+					}
+				},
+				{
+					"id": "tk_wxOzqAgBlClOKm",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tPn0MAB9RgKaGCCBe"
+					},
+					"name": "Handwraps of Raevus",
+					"local_notes": "**Innate Attack (Crush)**",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"replacements": {
+						"Attack Type": "Handwraps"
+					},
+					"modifiers": [
+						{
+							"id": "mL5wN5nSqkj5M8qpj",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mUndwDparCNoxa9nN"
+							},
+							"name": "Explosion",
+							"reference": "B104",
+							"cost_adj": "50%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "m8bvrvK7co7GKsAxJ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m4Lkn_iRRUHTlEuAe"
+							},
+							"name": "Fragmentation",
+							"reference": "B104",
+							"cost_adj": "15%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "mnfiNWEJJfxPoo_y8",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mhWvagWEAO8LWYqm0"
+							},
+							"name": "Fragmentation",
+							"reference": "B104",
+							"local_notes": "Hot",
+							"cost_adj": "15%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "mdvWHMbf1QDA9WBuc",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mjX8HlyJzs3xJOSlC"
+							},
+							"name": "Surge",
+							"reference": "B104",
+							"cost_adj": "20%",
+							"disabled": true
+						},
+						{
+							"id": "muhfdKgpLtE_SQ6Ic",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+								"id": "mA3P30XALk8RFhXPu"
+							},
+							"name": "Armor Divisor (2)",
+							"reference": "B102",
+							"cost_adj": "50%",
+							"features": [
+								{
+									"type": "selector_override",
+									"field": "weapon_armor_divisor",
+									"value": "2",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									}
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mkDJcytXQhKVRXdhQ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+								"id": "mQfaGES8eczw5tTm8"
+							},
+							"name": "Armor Divisor (3)",
+							"reference": "B102",
+							"cost_adj": "100%",
+							"features": [
+								{
+									"type": "selector_override",
+									"field": "weapon_armor_divisor",
+									"value": "3",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									}
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mZsgeGeAVcdk_eqNg",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+								"id": "mPgo9nVLD1zpboOGa"
+							},
+							"name": "Armor Divisor (5)",
+							"reference": "B102",
+							"cost_adj": "150%",
+							"features": [
+								{
+									"type": "selector_override",
+									"field": "weapon_armor_divisor",
+									"value": "5",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									}
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "m2i5JACqqz7STlImB",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+								"id": "mvK1VHqf6irw2gc9u"
+							},
+							"name": "Armor Divisor (10)",
+							"reference": "B102",
+							"cost_adj": "200%",
+							"features": [
+								{
+									"type": "selector_override",
+									"field": "weapon_armor_divisor",
+									"value": "10",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									}
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mIWrDlTBx0RgEEpUz",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mDtE2va-9Yq9B4vpE"
+							},
+							"name": "Side Effect",
+							"reference": "B109",
+							"local_notes": "@Effect@",
+							"disabled": true
+						},
+						{
+							"id": "mya4t_56c4ymoBOFG",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mxmzb7ick0d4kJK7O"
+							},
+							"name": "Symptoms",
+							"reference": "B109",
+							"local_notes": "@Effect@",
+							"disabled": true
+						},
+						{
+							"id": "mBvkQd9fe4hHWJKRV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+								"id": "mMxeLBDhFxzj_SAXu"
+							},
+							"name": "Armor Divisor (0.5)",
+							"reference": "B110",
+							"cost_adj": "-30%",
+							"features": [
+								{
+									"type": "selector_override",
+									"field": "weapon_armor_divisor",
+									"value": "0.5",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									}
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mNADtH0M0YYvCoPXN",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+								"id": "miemwwFj1CggW6Wbg"
+							},
+							"name": "Armor Divisor (0.2)",
+							"reference": "B110",
+							"cost_adj": "-50%",
+							"features": [
+								{
+									"type": "selector_override",
+									"field": "weapon_armor_divisor",
+									"value": "0.2",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									}
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "miTe0SQkbftjT-fvi",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+								"id": "mamiwClCwXH9ZrOKV"
+							},
+							"name": "Armor Divisor (0.1)",
+							"reference": "B110",
+							"cost_adj": "-70%",
+							"features": [
+								{
+									"type": "selector_override",
+									"field": "weapon_armor_divisor",
+									"value": "0.1",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									}
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mZCSZRkQbXLMdZt_d",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mjcbv6Ckylqn0duaL"
+							},
+							"name": "No Blunt Trauma",
+							"reference": "B111",
+							"cost_adj": "-20%",
+							"disabled": true
+						},
+						{
+							"id": "m6Bbrr3Fv7QLktKUO",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m3D5NG3GlNuRgAXV0"
+							},
+							"name": "No Knockback",
+							"reference": "B111",
+							"cost_adj": "-10%",
+							"disabled": true
+						},
+						{
+							"id": "maa5HyyFsbTy0WGsM",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mMeqaOmwYKHytmC77"
+							},
+							"name": "No Wounding",
+							"reference": "B111",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "mAhOWllo6dOSCSoHI",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m1jVErD-Qc045L_y7"
+							},
+							"name": "Double Knockback",
+							"reference": "B104",
+							"cost_adj": "20%",
+							"disabled": true
+						},
+						{
+							"id": "mzB9g-L1g8rIhkQdB",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mhwF4pWq9Pgc_BhIQ"
+							},
+							"name": "Incendiary",
+							"reference": "B104",
+							"cost_adj": "10%",
+							"disabled": true
+						},
+						{
+							"id": "M3cgZRj2WroA6lF4V",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "McvqdzPh1eHEkNp_1"
+							},
+							"name": "Melee Attack modifiers",
+							"local_notes": "unhide the melee weapon usage and hide the ranged weapon usage",
+							"children": [
+								{
+									"id": "mfmmSuSi7kNLztLAc",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mzTCG61zirdRQGe23"
+									},
+									"name": "Melee Attack, Reach C",
+									"reference": "B112",
+									"reference_highlight": "Melee Attack",
+									"cost_adj": "-30%"
+								},
+								{
+									"id": "mt4Esss-1UiRQOdcX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mh2hxLFcqwUYnap1W"
+									},
+									"name": "Melee Attack, Reach 1",
+									"reference": "B112",
+									"reference_highlight": "Melee Attack",
+									"cost_adj": "-25%",
+									"features": [
+										{
+											"type": "weapon_max_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										},
+										{
+											"type": "weapon_min_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										},
+										{
+											"type": "weapon_switch",
+											"selection_type": "this_weapon",
+											"switch_type": "close_combat",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "muixLt52ZiMHU9MRV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwTi4FiAvxNtE-FGF"
+									},
+									"name": "Melee Attack, Reach 2",
+									"reference": "B112",
+									"reference_highlight": "Melee Attack",
+									"cost_adj": "-25%",
+									"features": [
+										{
+											"type": "weapon_max_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 2
+										},
+										{
+											"type": "weapon_min_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 2
+										},
+										{
+											"type": "weapon_switch",
+											"selection_type": "this_weapon",
+											"switch_type": "close_combat",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mv64cswpqNNAW07xi",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mz98gOcS-iRg3EteC"
+									},
+									"name": "Melee Attack, Reach C,1",
+									"reference": "B112",
+									"reference_highlight": "Melee Attack",
+									"cost_adj": "-20%",
+									"features": [
+										{
+											"type": "weapon_max_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										},
+										{
+											"type": "weapon_min_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mDS4nxYBGPQjGNdDt",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mjepoUNlzuKSmTV9e"
+									},
+									"name": "Melee Attack, Reach 1,2",
+									"reference": "B112",
+									"reference_highlight": "Melee Attack",
+									"cost_adj": "-20%",
+									"features": [
+										{
+											"type": "weapon_max_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 2
+										},
+										{
+											"type": "weapon_min_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										},
+										{
+											"type": "weapon_switch",
+											"selection_type": "this_weapon",
+											"switch_type": "close_combat",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mO5gLqDRg_JA2D4jG",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mu681jtTkkxta2XvE"
+									},
+									"name": "Melee Attack, Reach 2,3",
+									"reference": "B112",
+									"reference_highlight": "Melee Attack",
+									"cost_adj": "-20%",
+									"features": [
+										{
+											"type": "weapon_max_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 3
+										},
+										{
+											"type": "weapon_min_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 2
+										},
+										{
+											"type": "weapon_switch",
+											"selection_type": "this_weapon",
+											"switch_type": "close_combat",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "miuQXvCvDjekmCy4o",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mCNdweAERgF73QqZi"
+									},
+									"name": "Melee Attack, Reach 1-4",
+									"reference": "B112",
+									"reference_highlight": "Melee Attack",
+									"cost_adj": "-15%",
+									"features": [
+										{
+											"type": "weapon_max_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 4
+										},
+										{
+											"type": "weapon_min_reach_bonus",
+											"selection_type": "this_weapon",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										},
+										{
+											"type": "weapon_switch",
+											"selection_type": "this_weapon",
+											"switch_type": "close_combat",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mmEd1mRvKvL84Qahn",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mKDPd9V12YWXIZk9R"
+									},
+									"name": "Cannot Parry",
+									"reference": "B112",
+									"reference_highlight": "If your attack cannot parry",
+									"cost_adj": "-5%",
+									"features": [
+										{
+											"type": "weapon_switch",
+											"selection_type": "this_weapon",
+											"switch_type": "can_parry",
+											"name": {
+												"compare": "is"
+											},
+											"level": {
+												"compare": "at_least"
+											},
+											"amount": 1
+										}
+									],
+									"disabled": true
+								}
+							]
+						},
+						{
+							"id": "m2uBx2YoonmRYPwJ3",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups 4 Enhancements Enhancement Modifiers.adm",
+								"id": "mecBp8gCCrS2Ekv6E"
+							},
+							"name": "Dual",
+							"reference": "PU4:18",
+							"cost_adj": "10%"
+						},
+						{
+							"id": "mOamwkb0GrNk7_7c0",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Power Ups/Power Ups 4 Enhancements Enhancement Modifiers.adm",
+								"id": "mqINdzHXCI4hNWle6"
+							},
+							"name": "ST Based",
+							"reference": "PU4:20",
+							"cost_adj": "100%"
+						},
+						{
+							"id": "mznlFw6oN3GEGrTFm",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Errebos Limitation Modifiers.adm",
+								"id": "mBEv76Pvc5JdooGRz"
+							},
+							"name": "Sorcery",
+							"cost_adj": "-15%"
+						},
+						{
+							"id": "MhumPY0rg77-DWglM",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Errebos Limitation Modifiers.adm",
+								"id": "MmdqNmDUVbO7A7Yiu"
+							},
+							"name": "Sorcery Keywords",
+							"children": [
+								{
+									"id": "mSYnY34STrk7YdtBc",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Errebos Limitation Modifiers.adm",
+										"id": "msz-slEzUjl5HzQae"
+									},
+									"name": "Obvious",
+									"tags": [
+										"Keyword",
+										"Sorcery"
+									],
+									"cost_adj": "+0%"
+								}
+							]
+						}
+					],
+					"points_per_level": 5,
+					"weapons": [
+						{
+							"id": "w5fYcgcQ_JCSL2ZMn",
+							"sv": 1,
+							"damage": {
+								"type": "cr",
+								"st": "sw",
+								"base_leveled": "1d"
+							},
+							"usage": "Punch",
+							"reach": "C",
+							"parry": "0",
+							"defaults": [
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
+								},
+								{
+									"type": "dx",
+									"modifier": -5
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									}
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Boxing"
+									}
+								}
+							],
+							"calc": {
+								"damage": "sw+1d per level  cr"
+							}
+						},
+						{
+							"id": "WhiIR_dGxT_Ynq-nD",
+							"sv": 1,
+							"damage": {
+								"type": "cr",
+								"base_leveled": "1d"
+							},
+							"accuracy": "3",
+							"range": "10/100",
+							"rate_of_fire": "1",
+							"recoil": "1",
+							"defaults": [
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Attack Type@"
+									}
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"modifier": -2
+								},
+								{
+									"type": "dx",
+									"modifier": -4
+								}
+							],
+							"hide": true,
+							"calc": {
+								"damage": "1d per level  cr"
+							}
+						}
+					],
+					"can_level": true,
+					"levels": 1,
+					"calc": {
+						"points": 6,
+						"level": 1,
+						"current_level": 1
+					}
+				}
+			],
+			"calc": {
+				"points": 26
 			}
 		}
 	],
 	"skills": [
 		{
 			"id": "S601jInUWjBKSbCuw",
-			"name": "General",
+			"name": "Armiger Skills",
 			"children": [
 				{
 					"id": "SNJ8LprEw7Z-eymL-",
 					"name": "Combat",
 					"children": [
+						{
+							"id": "s0yC4xNOvZ34_ip-m",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Skills.skl",
+								"id": "sU4bjpp9TsvnRavPN"
+							},
+							"name": "Karate",
+							"reference": "B203,MA57",
+							"tags": [
+								"Combat",
+								"Melee Combat",
+								"Weapon"
+							],
+							"difficulty": "dx/h",
+							"encumbrance_penalty_multiplier": 1,
+							"features": [
+								{
+									"type": "weapon_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1,
+									"per_die": true
+								},
+								{
+									"type": "weapon_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									},
+									"level": {
+										"compare": "at_least",
+										"qualifier": 1
+									},
+									"amount": 1,
+									"per_die": true
+								}
+							],
+							"points": 5
+						},
 						{
 							"id": "SXy3RWeWXR5QsLcR2",
 							"name": "Skills"
@@ -86,266 +1443,14 @@
 							"name": "Techniques"
 						}
 					]
-				},
-				{
-					"id": "SfWXvLgyIEqqUiM8F",
-					"name": "Exploration",
-					"children": [
-						{
-							"id": "Sx4OgtN4ohrzQbu-m",
-							"name": "Skills"
-						},
-						{
-							"id": "S4sKk663V91q5vGkn",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SraXOuhTqLsuEAYc7",
-					"name": "Knowledge",
-					"children": [
-						{
-							"id": "SqOOn1JtkgxItYO6v",
-							"name": "Skills"
-						},
-						{
-							"id": "SIf-R6oFeyZhxQTP0",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SOF7WqO96QN62YEWf",
-					"name": "Medical",
-					"children": [
-						{
-							"id": "S66NjYbl6c2Qr5161",
-							"name": "Skills"
-						},
-						{
-							"id": "SRNQdczLgefRLCZGy",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SwX44IZDGJFfpbog3",
-					"name": "Professional",
-					"children": [
-						{
-							"id": "SpZwM4hCW3WRqhKX1",
-							"name": "Skills"
-						},
-						{
-							"id": "Sun5SCdV86JgWzCkl",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SO1p9IHoGrXvgeX64",
-					"name": "Social",
-					"children": [
-						{
-							"id": "SGv4y27BypJyifuwg",
-							"name": "Skills"
-						},
-						{
-							"id": "S34kk0uQEN_cp1B0W",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SFFUjfhYrc5BVBu2h",
-					"name": "Medical",
-					"children": [
-						{
-							"id": "SvboJ4uOrnJKNuCrk",
-							"name": "Skills"
-						},
-						{
-							"id": "SYk2uN2poVY4v37M1",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SXrEAUz88QSc6rlU4",
-					"name": "Utility",
-					"children": [
-						{
-							"id": "Sv9LEXt2ulOvd1eid",
-							"name": "Skills"
-						},
-						{
-							"id": "SruDWc2ADZXViN66q",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "S7seN1jW0hv5Ou6cR",
-					"name": "Vehicle",
-					"children": [
-						{
-							"id": "SSx3QTMn9NlU-5Sc8",
-							"name": "Skills"
-						},
-						{
-							"id": "ShISOcwbqgCpKlj9f",
-							"name": "Techniques"
-						}
-					]
 				}
 			]
 		}
 	],
-	"body_type": {
-		"name": "Humanoid",
-		"roll": "3d",
-		"locations": [
-			{
-				"id": "eye",
-				"choice_name": "Eyes",
-				"table_name": "Eyes",
-				"hit_penalty": -9,
-				"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
-				"calc": {
-					"roll_range": "-"
-				}
-			},
-			{
-				"id": "skull",
-				"choice_name": "Skull",
-				"table_name": "Skull",
-				"slots": 2,
-				"hit_penalty": -7,
-				"dr_bonus": 2,
-				"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
-				"calc": {
-					"roll_range": "3-4"
-				}
-			},
-			{
-				"id": "face",
-				"choice_name": "Face",
-				"table_name": "Face",
-				"slots": 1,
-				"hit_penalty": -5,
-				"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
-				"calc": {
-					"roll_range": "5"
-				}
-			},
-			{
-				"id": "leg",
-				"choice_name": "Leg",
-				"table_name": "Right Leg",
-				"slots": 2,
-				"hit_penalty": -2,
-				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
-				"calc": {
-					"roll_range": "6-7"
-				}
-			},
-			{
-				"id": "arm",
-				"choice_name": "Arm",
-				"table_name": "Right Arm",
-				"slots": 1,
-				"hit_penalty": -2,
-				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
-				"calc": {
-					"roll_range": "8"
-				}
-			},
-			{
-				"id": "torso",
-				"choice_name": "Torso",
-				"table_name": "Torso",
-				"slots": 2,
-				"calc": {
-					"roll_range": "9-10"
-				}
-			},
-			{
-				"id": "groin",
-				"choice_name": "Groin",
-				"table_name": "Groin",
-				"slots": 1,
-				"hit_penalty": -3,
-				"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
-				"calc": {
-					"roll_range": "11"
-				}
-			},
-			{
-				"id": "arm",
-				"choice_name": "Arm",
-				"table_name": "Left Arm",
-				"slots": 1,
-				"hit_penalty": -2,
-				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
-				"calc": {
-					"roll_range": "12"
-				}
-			},
-			{
-				"id": "leg",
-				"choice_name": "Leg",
-				"table_name": "Left Leg",
-				"slots": 2,
-				"hit_penalty": -2,
-				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
-				"calc": {
-					"roll_range": "13-14"
-				}
-			},
-			{
-				"id": "hand",
-				"choice_name": "Hand",
-				"table_name": "Hand",
-				"slots": 1,
-				"hit_penalty": -4,
-				"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
-				"calc": {
-					"roll_range": "15"
-				}
-			},
-			{
-				"id": "foot",
-				"choice_name": "Foot",
-				"table_name": "Foot",
-				"slots": 1,
-				"hit_penalty": -4,
-				"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
-				"calc": {
-					"roll_range": "16"
-				}
-			},
-			{
-				"id": "neck",
-				"choice_name": "Neck",
-				"table_name": "Neck",
-				"slots": 2,
-				"hit_penalty": -5,
-				"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
-				"calc": {
-					"roll_range": "17-18"
-				}
-			},
-			{
-				"id": "vitals",
-				"choice_name": "Vitals",
-				"table_name": "Vitals",
-				"hit_penalty": -3,
-				"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
-				"calc": {
-					"roll_range": "-"
-				}
-			}
-		]
-	}
+	"notes": [
+		{
+			"id": "ngHCh1-qctTBhlRoO",
+			"markdown": "Armigers practice *armigais*, or to put it in a modern tongue, *armoury magic*. Starting from the most fundamental weapon, the fist wrap, Armigers learn to manifest arcane weaponry known as *threadwoven armaments*, which they use to an absolute degree. \n\nSome armigers specialize, choosing only one or two weapons to learn, but others fight *myriarm*, meaning \"with a vast armoury.\" They can manifest their weaponry at-will, and nearly instantly, which affords astounding versatility in combat. This, alongside mastery of Arcane Reinforcement, makes unrivaled warriors.\n\nHistorically, armigers were a specialized unit of Uetonian military, and the knowledge of *armigais* was lost for centuries until the Great Houses rediscovered it. Since, it has been taught exclusively in the Empire of Erreb."
+		}
+	]
 }

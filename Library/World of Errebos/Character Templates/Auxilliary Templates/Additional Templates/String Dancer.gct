@@ -2,7 +2,7 @@
 	"file_type": "template",
 	"version": 5,
 	"id": "BolcObiTZMw1b0Er5",
-	"name": "Dancer",
+	"name": "String Dancer",
 	"target_points": {
 		"min": 0,
 		"max": 75
@@ -10,7 +10,7 @@
 	"traits": [
 		{
 			"id": "Tt2tUiSBTi0NdukrB",
-			"name": "Dancer",
+			"name": "String Dancer",
 			"children": [
 				{
 					"id": "Te4VvaIreQQNCM9WC",
@@ -266,8 +266,8 @@
 					"children": [
 						{
 							"id": "tUNGBvZ13QRg_XJA6",
-							"name": "Magery Restriction",
-							"local_notes": "A Dancer can never have Magery that is not Dance-aspected.",
+							"name": "Magery Aspect: Dance",
+							"local_notes": "A String Dancer can never have Magery that has an Aspect other than Dance.",
 							"calc": {
 								"points": 0
 							}
@@ -331,7 +331,7 @@
 	"skills": [
 		{
 			"id": "S601jInUWjBKSbCuw",
-			"name": "Dancer Skills",
+			"name": "String Dancer Skills",
 			"children": [
 				{
 					"id": "SNJ8LprEw7Z-eymL-",
@@ -557,8 +557,8 @@
 	],
 	"notes": [
 		{
-			"id": "nT63VjaPnkOk778Mk",
-			"markdown": "Dancers are known as many things across Ymir, but they share one commonality: magic expressed as erotic dance. Most commonly, dancer is a euphamism for prostitute or whore; it is a way to call someone such in polite society. \n\nNot all Dancers are sex workers, though. Some are practicians of an erotic artform for the sake of doing so, and others are devotees of gods that demand sensuality and sexual expression from their followers, like Ephri. \n\nRegardless, all Dancers share the common trait that their Magery is aspected; all Dancers must dance to cast spells, regardless of how or why they learned magic. This is commonly thought to be an innate aspect of their being, but recent scholarly debate suggests it might be a subconscious limitation that is almost impossible to overcome."
+			"id": "nUKs0doyNbnIuqsOO",
+			"markdown": "String Dancers take a unique approach to threadweaving: physically dancing across the Threadweave Arcanis itself. This act requires extreme movements and emotional expressions, which leads to their magical styles being almost always erotic. This, in turn, has lead to \"dancer\" being a common euphamism for sex workers in polite society.\n\nNot all String Dancers are sex workers, though. Some are practitioners of erotic dance merely for personal sake, and others are devotees and acolytes of Gods that demand sensuality and sexual expression from their followers, like **Ephri, Who Wages Love's Wars**.\n\nAll String Dancers do share one common trait, though, and its that their Magery is *always* Aspected; all String Dancers must dance to threadweave, regardless of how they learned magic. This is commonly thought to be an innate aspect of their being, but scholarly debate suggests that is might only be a subconscious limitation. "
 		},
 		{
 			"id": "n7UCOma0-5v5oc2sP",

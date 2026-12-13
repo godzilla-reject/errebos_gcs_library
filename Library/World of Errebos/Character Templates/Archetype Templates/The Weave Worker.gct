@@ -2,7 +2,7 @@
 	"file_type": "template",
 	"version": 5,
 	"id": "BFvL0iRB7Rh_qon5h",
-	"name": "The Mage",
+	"name": "The Weave Worker",
 	"target_points": {
 		"min": 60,
 		"max": 75
@@ -15,7 +15,7 @@
 				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
 				"id": "TqAkCPd12rV_FhiuN"
 			},
-			"name": "Mage Archetype",
+			"name": "Weave Worker Archetype",
 			"children": [
 				{
 					"id": "TSpPRfHtMih00ZJMZ",
@@ -544,18 +544,6 @@
 					"calc": {
 						"points": 1
 					}
-				},
-				{
-					"id": "TNS15xTp7tFzO4E7j",
-					"source": {
-						"library": "/test",
-						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
-						"id": "TuiNaNbsfUw7ChyMx"
-					},
-					"name": "Quirks",
-					"calc": {
-						"points": 0
-					}
 				}
 			],
 			"calc": {
@@ -571,7 +559,7 @@
 				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
 				"id": "SFIwCNzZ297bS-LQ7"
 			},
-			"name": "Mage Archetype Skills",
+			"name": "Weave Worker Archetype Skills",
 			"children": [
 				{
 					"id": "S1AL-PSquwkliKKj6",
@@ -2131,8 +2119,8 @@
 	],
 	"notes": [
 		{
-			"id": "nBTYTA1f2IMPc5rNO",
-			"markdown": "Learned magic, or *spellform*, is, in theory, so simple anyone could do it: through a set series of phrases (which are spoken in an esoteric language called *Spelltongue*) and an exact set of gestures (which are all actually signs in *another* equally esoteric sign language called *Spellsign*), one expresses their internal *mana* externally, creating a predetermined magical effect. This is commonly known as *casting a spell*. \n\nIn practice though, much like how not everyone can swing a sword well enough to kill someone, not everyone can just naturally intuit spellcasting. \n\nYou, however, are a *mage*, and it is your *job* to do so, and do it *correctly*. \n\n***Note***: In most places, it is **highly illegal** to practice magic openly (in civilized areas) without registration and certification. In order to be a *magister*, which is a licensed and practicing spellcaster, take the **Magister** template."
+			"id": "n-kXZOATThxBhR3vi",
+			"markdown": "Magic, in essence, is a natural process in which Observational Potential acts upon Mana, forcing it to collapse into either energy or matter. \n\nThis process, which sounds incredibly simple, is extremely difficult to control consciously. Unless you are trained to do so, of course. The most basic way is through a *thread pattern*, which is a formulaic set of instructions that explains which strands to weave, how many of them to include, how hard to stitch them, and any other direction one might need to reproduce an exact effect.\n\nWeave Workers, or mages to a layperson, are spellcasters who hold a practical, working knowledge of how to repeatly stitch together thread patterns; simply, they are people who know how to cast spells. \n\nYou are one such person. You might be self-taught or a fourth-generation worker, but you are one of them, and you are in turn privy to an aspect of the world that many are not. \n\n***Note***: In most places, it is **highly illegal** to threadweave openly without robust registration and certification. In order to be a practicing Stitcher, which is a licensed and certified spellcaster, take the **Stitcher** template."
 		}
 	]
 }

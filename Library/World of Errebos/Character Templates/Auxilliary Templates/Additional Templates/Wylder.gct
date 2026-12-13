@@ -2,7 +2,7 @@
 	"file_type": "template",
 	"version": 5,
 	"id": "BolcObiTZMw1b0Er5",
-	"name": "Sorcerer",
+	"name": "Weave Wylder",
 	"target_points": {
 		"min": 25,
 		"max": 75
@@ -10,7 +10,7 @@
 	"traits": [
 		{
 			"id": "Tt2tUiSBTi0NdukrB",
-			"name": "Sorcerer",
+			"name": "Wylder",
 			"children": [
 				{
 					"id": "Te4VvaIreQQNCM9WC",
@@ -450,7 +450,7 @@
 				"path": "Thaumatology/Thaumatology - Sorcery Traits.adq",
 				"id": "T1L8Wvine1ghkZOwr"
 			},
-			"name": "Sorcery",
+			"name": "Wyldery",
 			"container_type": "alternative_abilities",
 			"alternative_slots": 1,
 			"children": [
@@ -550,144 +550,10 @@
 			}
 		}
 	],
-	"skills": [
-		{
-			"id": "S601jInUWjBKSbCuw",
-			"name": "General",
-			"children": [
-				{
-					"id": "SNJ8LprEw7Z-eymL-",
-					"name": "Combat",
-					"children": [
-						{
-							"id": "SXy3RWeWXR5QsLcR2",
-							"name": "Skills"
-						},
-						{
-							"id": "Sul_uRCJE1NeV0lhD",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SfWXvLgyIEqqUiM8F",
-					"name": "Exploration",
-					"children": [
-						{
-							"id": "Sx4OgtN4ohrzQbu-m",
-							"name": "Skills"
-						},
-						{
-							"id": "S4sKk663V91q5vGkn",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SraXOuhTqLsuEAYc7",
-					"name": "Knowledge",
-					"children": [
-						{
-							"id": "SqOOn1JtkgxItYO6v",
-							"name": "Skills"
-						},
-						{
-							"id": "SIf-R6oFeyZhxQTP0",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SOF7WqO96QN62YEWf",
-					"name": "Medical",
-					"children": [
-						{
-							"id": "S66NjYbl6c2Qr5161",
-							"name": "Skills"
-						},
-						{
-							"id": "SRNQdczLgefRLCZGy",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SwX44IZDGJFfpbog3",
-					"name": "Professional",
-					"children": [
-						{
-							"id": "SpZwM4hCW3WRqhKX1",
-							"name": "Skills"
-						},
-						{
-							"id": "Sun5SCdV86JgWzCkl",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SO1p9IHoGrXvgeX64",
-					"name": "Social",
-					"children": [
-						{
-							"id": "SGv4y27BypJyifuwg",
-							"name": "Skills"
-						},
-						{
-							"id": "S34kk0uQEN_cp1B0W",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SFFUjfhYrc5BVBu2h",
-					"name": "Medical",
-					"children": [
-						{
-							"id": "SvboJ4uOrnJKNuCrk",
-							"name": "Skills"
-						},
-						{
-							"id": "SYk2uN2poVY4v37M1",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "SXrEAUz88QSc6rlU4",
-					"name": "Utility",
-					"children": [
-						{
-							"id": "Sv9LEXt2ulOvd1eid",
-							"name": "Skills"
-						},
-						{
-							"id": "SruDWc2ADZXViN66q",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
-					"id": "S7seN1jW0hv5Ou6cR",
-					"name": "Vehicle",
-					"children": [
-						{
-							"id": "SSx3QTMn9NlU-5Sc8",
-							"name": "Skills"
-						},
-						{
-							"id": "ShISOcwbqgCpKlj9f",
-							"name": "Techniques"
-						}
-					]
-				}
-			]
-		}
-	],
 	"notes": [
 		{
 			"id": "nqgEimNkPpGgvsWlX",
-			"markdown": "Sorcery is a deeply personal method of spellcasting that relies on the mage's soul, rather than their knowledge. Sorcerers use a wellspring of power within their soul, which they call their *sorcerous font*, to stitch the Threadweave together into new magical expressions.\n\nMost sorcerers are born with at least some talent, but many others cultivate over long lives of harsh training and self-perfection. It still requires an intimate understanding of both Potential and the Threadweave, and still relies on Spelltongue and Spellsign to stitch magic together."
+			"markdown": "Weave Wylders (pronounced \"wilder\"), typically just called Wylders, specialize in a type of magic known as *wyldery*.\n\nWyldery is a deeply personal method of spellcasting that relies on the user's soul, rather than their knowledge. Wylders call upon a wellspring of power within their soul, which they call their *coil*, to stitch the Threadweave together into new magical expressions.\n\nMost wylders are born with at least some talent, but many others cultivate over long lives of harsh training and self-perfection. It still requires an intimate understanding of both Potential and the Threadweave, and still relies on Spelltongue and Spellsign to stitch magic together, but otherwise is almost entirely unique to the individual."
 		}
 	],
 	"body_type": {

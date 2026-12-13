@@ -1,5 +1,115 @@
 {
 	"file_type": "trait_modifier_list",
 	"version": 5,
-	"rows": []
+	"rows": [
+		{
+			"id": "mk-aB9LZIcvH7V_0k",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+				"id": "mb8dKIbPtFmqDLYaM"
+			},
+			"name": "Costs Mana",
+			"cost_adj": "-5%",
+			"levels": 1
+		},
+		{
+			"id": "mpAmpqebZe_4uSYH5",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+				"id": "m3JXyTOmjIZwhY1_g"
+			},
+			"name": "Costs Mana",
+			"reference": "B111,P101",
+			"local_notes": "Has maintenance cost",
+			"cost_adj": "-10%",
+			"levels": 1
+		},
+		{
+			"id": "mBEv76Pvc5JdooGRz",
+			"name": "Sorcery",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "MmdqNmDUVbO7A7Yiu",
+			"name": "Sorcery Keywords",
+			"children": [
+				{
+					"id": "mBWsONIpAFdre_Q-t",
+					"name": "Area (@Type@)",
+					"tags": [
+						"Keyword",
+						"Sorcery"
+					],
+					"nameables": {
+						"Type": {
+							"label": "Type",
+							"options": [
+								"Fixed",
+								"Leveled",
+								"Special"
+							],
+							"free_form": true
+						}
+					},
+					"cost_adj": "+0%"
+				},
+				{
+					"id": "m0DxjBPwYfYNXAl2H",
+					"name": "Buff",
+					"tags": [
+						"Keyword",
+						"Sorcery"
+					],
+					"cost_adj": "+0%"
+				},
+				{
+					"id": "mTVwT3FB1rEXHKRHN",
+					"name": "Information",
+					"tags": [
+						"Keyword",
+						"Sorcery"
+					],
+					"cost_adj": "+0%"
+				},
+				{
+					"id": "mhboWx2gf8bj-YaJ0",
+					"name": "Missile",
+					"tags": [
+						"Keyword",
+						"Sorcery"
+					],
+					"cost_adj": "+0%"
+				},
+				{
+					"id": "msz-slEzUjl5HzQae",
+					"name": "Obvious",
+					"tags": [
+						"Keyword",
+						"Sorcery"
+					],
+					"cost_adj": "+0%"
+				},
+				{
+					"id": "mEgwZuy_3R96nh5in",
+					"name": "Resisted (@Attribute@)",
+					"tags": [
+						"Keyword",
+						"Sorcery"
+					],
+					"cost_adj": "+0%"
+				},
+				{
+					"id": "m-U8ofbCb_azMD760",
+					"name": "Weapon Buff",
+					"tags": [
+						"Keyword",
+						"Sorcery"
+					],
+					"cost_adj": "+0%"
+				}
+			]
+		}
+	]
 }

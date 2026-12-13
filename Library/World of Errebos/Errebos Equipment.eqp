@@ -463,6 +463,90 @@
 				"weight": "20 lb",
 				"extended_weight": "20 lb"
 			}
+		},
+		{
+			"id": "eMXp9wl1dNmZzNFJY",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Low Tech/Low Tech Equipment.eqp",
+				"id": "ethb_9uh_gX8DvHU6"
+			},
+			"description": "Greatbow",
+			"reference": "LT72",
+			"tech_level": "3",
+			"tags": [
+				"Missile Weapon",
+				"UsesAmmoType:Greatarrow"
+			],
+			"base_value": "2000",
+			"base_weight": "6 lb",
+			"weapons": [
+				{
+					"id": "WmKdBPINhCeFElJ4M",
+					"sv": 1,
+					"damage": {
+						"type": "imp",
+						"st": "thr",
+						"base": "5",
+						"armor_divisor": 2
+					},
+					"strength": "14†",
+					"usage": "Shoot",
+					"accuracy": "3",
+					"range": "x25/x30",
+					"rate_of_fire": "1",
+					"shots": "1(2)",
+					"bulk": "-12",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Bow"
+							}
+						}
+					],
+					"calc": {
+						"damage": "thr+5(2) imp"
+					}
+				}
+			],
+			"quantity": 1,
+			"calc": {
+				"value": 2000,
+				"extended_value": 2000,
+				"weight": "6 lb",
+				"extended_weight": "6 lb"
+			}
+		},
+		{
+			"id": "ec0Xgs412xsoNVT7H",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Equipment.eqp",
+				"id": "e63Ia0RA0wpWsFO7Y"
+			},
+			"description": "Greatarrow",
+			"reference": "B276",
+			"tech_level": "0",
+			"tags": [
+				"AmmoType:Greatarrow",
+				"Ammunition",
+				"Missile Weapon"
+			],
+			"base_value": "6",
+			"base_weight": "0.4 lb",
+			"quantity": 1,
+			"calc": {
+				"value": 6,
+				"extended_value": 6,
+				"weight": "0.4 lb",
+				"extended_weight": "0.4 lb"
+			}
 		}
 	]
 }

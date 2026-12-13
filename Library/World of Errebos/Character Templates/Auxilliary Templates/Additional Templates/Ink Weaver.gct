@@ -2,7 +2,7 @@
 	"file_type": "template",
 	"version": 5,
 	"id": "BolcObiTZMw1b0Er5",
-	"name": "Alchymster",
+	"name": "Ink Weaver",
 	"target_points": {
 		"min": 0,
 		"max": 75
@@ -200,11 +200,6 @@
 					]
 				}
 			]
-		}
-	],
-	"notes": [
-		{
-			"id": "nFMJeUOwq9tzGe3Te"
 		}
 	],
 	"body_type": {

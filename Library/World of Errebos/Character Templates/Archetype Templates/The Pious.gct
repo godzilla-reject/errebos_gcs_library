@@ -2,7 +2,7 @@
 	"file_type": "template",
 	"version": 5,
 	"id": "BFvL0iRB7Rh_qon5h",
-	"name": "The Cleric",
+	"name": "The Pious",
 	"target_points": {
 		"min": 65,
 		"max": 75
@@ -15,7 +15,7 @@
 				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
 				"id": "TqAkCPd12rV_FhiuN"
 			},
-			"name": "Cleric Archetype",
+			"name": "Pious Archetype",
 			"children": [
 				{
 					"id": "TSpPRfHtMih00ZJMZ",
@@ -862,6 +862,23 @@
 					"calc": {
 						"points": -20
 					}
+				},
+				{
+					"id": "TY4jGkd-FitVMc4A1",
+					"name": "Features",
+					"children": [
+						{
+							"id": "tvZXbBl915jfd2ZxM",
+							"name": "Magery Limitation: Pact",
+							"local_notes": "As a Pious, your very magic is beholden to the Gods. Any Magery you take must have the Pact limitation.",
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
 				}
 			],
 			"calc": {
@@ -877,7 +894,7 @@
 				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
 				"id": "SFIwCNzZ297bS-LQ7"
 			},
-			"name": "Cleric Archetype Skills",
+			"name": "Pious Archetype Skills",
 			"children": [
 				{
 					"id": "S1AL-PSquwkliKKj6",
@@ -2224,8 +2241,8 @@
 	],
 	"notes": [
 		{
-			"id": "n1D4ys2V8udK2Ooje",
-			"markdown": "Clerics, just like Mages, are spellcasters. Unlike Mages, however, they do *not* rely on Spelltongue and/or Spellsign to cast. Instead, they act as a conduit for their deity's divine influence, with the spell expressing through them naturally.\n\nDue to their body being a conduit, however, a Cleric's spellcasting capability is still bound by their Potential. Other such powers, such as their True Faith or their status as Blessed, are not, however.\n\nYou, as one such Cleric, are beholden to your deity's whims, and whatever that entails. "
+			"id": "nuK460kA7LimIa5pZ",
+			"markdown": "Those who are pious have many names: cleric, priest, shaman, seer and a dozen more. What matters, though, is that they channel the will and influence of the Gods. \n\nThey are Weaveworkers - spellcasters - just like mages, but they do not work through Spelltongue and Spellsign. Instead, they act as a conduit of divine influence, allowing the spell to be expressed naturally into the world. \n\nDue to their body being said conduit, however, their capacity to work the Weave is still bound by Potential. Pious do possess other powers that work outside of their Potential, however. These, such as True Faith or the status of Blessed, allow them to perform miracles regardless of magical ability.\n\nYou are one of the Pious, and you are beholden to (or begrudged by) the Gods of Ymir."
 		}
 	]
 }
