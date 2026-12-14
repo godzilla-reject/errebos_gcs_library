@@ -797,18 +797,6 @@
 					"calc": {
 						"points": 5
 					}
-				},
-				{
-					"id": "TNS15xTp7tFzO4E7j",
-					"source": {
-						"library": "/test",
-						"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
-						"id": "TuiNaNbsfUw7ChyMx"
-					},
-					"name": "Quirks",
-					"calc": {
-						"points": 0
-					}
 				}
 			],
 			"calc": {
@@ -5656,6 +5644,12 @@
 				"weight": "0 lb",
 				"extended_weight": "72 lb"
 			}
+		}
+	],
+	"notes": [
+		{
+			"id": "ngA4Zg8Kzwvt5BbEZ",
+			"markdown": "Warriors are simple. \n\nThey hold the line. They swing the blade. They bear the burden. They do not break. \n\nIt is simple, yet someone must do it. \n\nSo you do. You are a Warrior, and it is simple as that. You will hold. You bear the burden. You will not break."
 		}
 	]
 }

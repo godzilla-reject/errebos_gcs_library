@@ -1,0 +1,737 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BJYkf3GFvcPew8Uxz",
+	"name": "Rix of The Hierophants",
+	"target_points": {
+		"min": 0,
+		"max": 100
+	},
+	"traits": [
+		{
+			"id": "TDyk9xmay8XFI03wz",
+			"source": {
+				"library": "/local",
+				"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+				"id": "Tt2tUiSBTi0NdukrB"
+			},
+			"name": "General",
+			"local_notes": "These traits are given to all members of a faction, regardless of level. ",
+			"children": [
+				{
+					"id": "TeOFvY8B49GsFg50m",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "Te4VvaIreQQNCM9WC"
+					},
+					"name": "Advantages",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TAAMpalmaFN2p3Rl-",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "TNpQtfEhjpg4hE6mV"
+					},
+					"name": "Attributes",
+					"container_type": "attributes",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TOydFV0IdbDla9LAs",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "ThP39_zK9n5ojyQA0"
+					},
+					"name": "Disadvantages",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TLkC4lgkU0Wd8b6xv",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "T79jFkONDO4hosEVz"
+					},
+					"name": "Features",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TAVwkgYwgJabV7R1f",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "TK_xl6fxB086aOT-I"
+					},
+					"name": "Languages and Culture",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "TnIAugCMnWv7e9hEc",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "T7YL-agfO-TRvOMDZ"
+					},
+					"name": "Perks",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "T-F6rPYk5gV6e9idf",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "ToIFvncStMpUqI7xg"
+					},
+					"name": "Quirks",
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "TH3fMxGlpJVvuDh3U",
+			"name": "Select Desired Rank",
+			"local_notes": "Every faction has Ranks, which represent a place within its hierarchy. Each rank will have prerequisites that must be met to take it. ",
+			"template_picker": {
+				"type": "count",
+				"qualifier": {
+					"compare": "is",
+					"qualifier": 1
+				}
+			},
+			"children": [
+				{
+					"id": "TaTUq_DbEY71yPdkQ",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "Tt2tUiSBTi0NdukrB"
+					},
+					"name": "Rank 1",
+					"children": [
+						{
+							"id": "TVVlAmd9UnK1lO5L3",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "Te4VvaIreQQNCM9WC"
+							},
+							"name": "Advantages",
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "TciKi3w36lWBPY5TP",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "TNpQtfEhjpg4hE6mV"
+							},
+							"name": "Attributes",
+							"container_type": "attributes",
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "TYoQ6JyBXZTd0cUZ2",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "ThP39_zK9n5ojyQA0"
+							},
+							"name": "Disadvantages",
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "TTlMdfNXzjbIppSuk",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "T79jFkONDO4hosEVz"
+							},
+							"name": "Features",
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "Tcn4f5iez-jkwQana",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "TK_xl6fxB086aOT-I"
+							},
+							"name": "Languages and Culture",
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "TImhlHwazZShKtRXp",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "T7YL-agfO-TRvOMDZ"
+							},
+							"name": "Perks",
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "TKwaK7wO2X2ehZ3iZ",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "ToIFvncStMpUqI7xg"
+							},
+							"name": "Quirks",
+							"calc": {
+								"points": 0
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "S2kZZUkBS8KPk4w5s",
+			"source": {
+				"library": "/local",
+				"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+				"id": "S601jInUWjBKSbCuw"
+			},
+			"name": "General",
+			"local_notes": "These traits are given to all members of a faction, regardless of level. ",
+			"children": [
+				{
+					"id": "SiMCqCRvSzV4vGDHc",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "SNJ8LprEw7Z-eymL-"
+					},
+					"name": "Combat",
+					"children": [
+						{
+							"id": "S8lgkCUZ8haHcgoPz",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SXy3RWeWXR5QsLcR2"
+							},
+							"name": "Skills"
+						},
+						{
+							"id": "SUr2OGP3sH8lWnA5y",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "Sul_uRCJE1NeV0lhD"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "S_c5QwX815EdRvazi",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "SfWXvLgyIEqqUiM8F"
+					},
+					"name": "Exploration",
+					"children": [
+						{
+							"id": "SdZ3uVuQs9RWtlUF9",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "Sx4OgtN4ohrzQbu-m"
+							},
+							"name": "Skills"
+						},
+						{
+							"id": "SJtySS_hOr9K9KaLp",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "S4sKk663V91q5vGkn"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SGByYAoVGSMP3_68a",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "SraXOuhTqLsuEAYc7"
+					},
+					"name": "Knowledge",
+					"children": [
+						{
+							"id": "SseRlyGGAgIvh2jQk",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SqOOn1JtkgxItYO6v"
+							},
+							"name": "Skills"
+						},
+						{
+							"id": "S-6jUs8LgtPvvd1uH",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SIf-R6oFeyZhxQTP0"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "Se5ATalUCrssxXEyK",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "SOF7WqO96QN62YEWf"
+					},
+					"name": "Medical",
+					"children": [
+						{
+							"id": "SHzN4878eSahbd5ZI",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "S66NjYbl6c2Qr5161"
+							},
+							"name": "Skills"
+						},
+						{
+							"id": "SaijsK0ZkJwCdvtRO",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SRNQdczLgefRLCZGy"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "S7YF0eCXdvtjIsr_E",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "SwX44IZDGJFfpbog3"
+					},
+					"name": "Professional",
+					"children": [
+						{
+							"id": "SpDezckc2J3WTiBIz",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SpZwM4hCW3WRqhKX1"
+							},
+							"name": "Skills"
+						},
+						{
+							"id": "ScrWzUH7Q92a_HaYd",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "Sun5SCdV86JgWzCkl"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "S61sHEcSuII1cmLCw",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "SO1p9IHoGrXvgeX64"
+					},
+					"name": "Social",
+					"children": [
+						{
+							"id": "SqlNuCCYB9dLV8nFD",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SGv4y27BypJyifuwg"
+							},
+							"name": "Skills"
+						},
+						{
+							"id": "SJ3sP_TgCKIP3vdFc",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "S34kk0uQEN_cp1B0W"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SuenvT3bC5c81tH1n",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "SXrEAUz88QSc6rlU4"
+					},
+					"name": "Utility",
+					"children": [
+						{
+							"id": "SC1tNw3XycZRFmZRo",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "Sv9LEXt2ulOvd1eid"
+							},
+							"name": "Skills"
+						},
+						{
+							"id": "SKokNxTIrH0fUVmTH",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SruDWc2ADZXViN66q"
+							},
+							"name": "Techniques"
+						}
+					]
+				},
+				{
+					"id": "SqJi6lKWtmyK8yX_L",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "S7seN1jW0hv5Ou6cR"
+					},
+					"name": "Vehicle",
+					"children": [
+						{
+							"id": "SflONUtVfxTZOPStq",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SSx3QTMn9NlU-5Sc8"
+							},
+							"name": "Skills"
+						},
+						{
+							"id": "Sqayd1WS2S84o3Xr6",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "ShISOcwbqgCpKlj9f"
+							},
+							"name": "Techniques"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "SEj8ODHMKEldqdSQK",
+			"name": "Select Desired Rank",
+			"local_notes": "*Ensure that the choice here matches the option chosen under Traits*.",
+			"template_picker": {
+				"type": "count",
+				"qualifier": {
+					"compare": "is",
+					"qualifier": 1
+				}
+			},
+			"children": [
+				{
+					"id": "SHZBgoqLA50ZvaUlE",
+					"source": {
+						"library": "/local",
+						"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+						"id": "S601jInUWjBKSbCuw"
+					},
+					"name": "Rank 1",
+					"children": [
+						{
+							"id": "Ss5D1DTr05OjICLPd",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SNJ8LprEw7Z-eymL-"
+							},
+							"name": "Combat",
+							"children": [
+								{
+									"id": "SkOu0KVpFUO3aoSLB",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "SXy3RWeWXR5QsLcR2"
+									},
+									"name": "Skills"
+								},
+								{
+									"id": "Sb7OS1S_w6PgGm5Wi",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "Sul_uRCJE1NeV0lhD"
+									},
+									"name": "Techniques"
+								}
+							]
+						},
+						{
+							"id": "SkxLZP3H_z3BRR8QG",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SfWXvLgyIEqqUiM8F"
+							},
+							"name": "Exploration",
+							"children": [
+								{
+									"id": "S4WKeMATWijmQpCww",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "Sx4OgtN4ohrzQbu-m"
+									},
+									"name": "Skills"
+								},
+								{
+									"id": "SzUjnNkHeCnbvvmon",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "S4sKk663V91q5vGkn"
+									},
+									"name": "Techniques"
+								}
+							]
+						},
+						{
+							"id": "SyOP5EojGMVn6qPO3",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SraXOuhTqLsuEAYc7"
+							},
+							"name": "Knowledge",
+							"children": [
+								{
+									"id": "ScI6_UHt3dC319h_m",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "SqOOn1JtkgxItYO6v"
+									},
+									"name": "Skills"
+								},
+								{
+									"id": "Susg3kisb0nP8Ra7f",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "SIf-R6oFeyZhxQTP0"
+									},
+									"name": "Techniques"
+								}
+							]
+						},
+						{
+							"id": "S4q3GPIJJC3nzpkp7",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SOF7WqO96QN62YEWf"
+							},
+							"name": "Medical",
+							"children": [
+								{
+									"id": "STF7tu23mknz-T57G",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "S66NjYbl6c2Qr5161"
+									},
+									"name": "Skills"
+								},
+								{
+									"id": "S8DDowGZB5bqcSRBl",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "SRNQdczLgefRLCZGy"
+									},
+									"name": "Techniques"
+								}
+							]
+						},
+						{
+							"id": "SOtZLuQ50IHpvFgSY",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SwX44IZDGJFfpbog3"
+							},
+							"name": "Professional",
+							"children": [
+								{
+									"id": "SVlomSh9YRQ84E55-",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "SpZwM4hCW3WRqhKX1"
+									},
+									"name": "Skills"
+								},
+								{
+									"id": "Si1Ar15B17cSY0mua",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "Sun5SCdV86JgWzCkl"
+									},
+									"name": "Techniques"
+								}
+							]
+						},
+						{
+							"id": "SZNvXqRpPVK9a37yM",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SO1p9IHoGrXvgeX64"
+							},
+							"name": "Social",
+							"children": [
+								{
+									"id": "Sd1EpkDpOdFcRDtaX",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "SGv4y27BypJyifuwg"
+									},
+									"name": "Skills"
+								},
+								{
+									"id": "SB-lsVAaSJOlLNFY5",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "S34kk0uQEN_cp1B0W"
+									},
+									"name": "Techniques"
+								}
+							]
+						},
+						{
+							"id": "S7IKYDqoBoL_D5kpk",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "SXrEAUz88QSc6rlU4"
+							},
+							"name": "Utility",
+							"children": [
+								{
+									"id": "Sxe39woC4mRXweORm",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "Sv9LEXt2ulOvd1eid"
+									},
+									"name": "Skills"
+								},
+								{
+									"id": "SaoRPkjaNJdZgm3ne",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "SruDWc2ADZXViN66q"
+									},
+									"name": "Techniques"
+								}
+							]
+						},
+						{
+							"id": "StJ_i2CLMYijOMhvg",
+							"source": {
+								"library": "/local",
+								"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+								"id": "S7seN1jW0hv5Ou6cR"
+							},
+							"name": "Vehicle",
+							"children": [
+								{
+									"id": "SbCiJIXiX7sz4Tq80",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "SSx3QTMn9NlU-5Sc8"
+									},
+									"name": "Skills"
+								},
+								{
+									"id": "SAFNCb16lEoZJse40",
+									"source": {
+										"library": "/local",
+										"path": "World of Errebos/Character Templates/Ancestry Templates/Ancestry Template.gct",
+										"id": "ShISOcwbqgCpKlj9f"
+									},
+									"name": "Techniques"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	],
+	"notes": [
+		{
+			"id": "n4PtdliyFcHlBsQbh",
+			"markdown": "*This note details non-mechanical expectations and duties gained at each rank, as well as that rank's title*.\n\n**Rank 1**\n- Title:\n---"
+		}
+	]
+}

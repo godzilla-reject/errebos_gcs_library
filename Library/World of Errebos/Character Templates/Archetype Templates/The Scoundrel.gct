@@ -15,7 +15,7 @@
 				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
 				"id": "TqAkCPd12rV_FhiuN"
 			},
-			"name": "Rogue Archtype",
+			"name": "Scoundrel Archetype",
 			"children": [
 				{
 					"id": "TSpPRfHtMih00ZJMZ",
@@ -930,7 +930,7 @@
 				"path": "TTRPG GCS Content/World of Errebos/Character Templates/Errebos General Character Template.gct",
 				"id": "SFIwCNzZ297bS-LQ7"
 			},
-			"name": "Rogue Archetype Skills",
+			"name": "Scoundrel Archetype Skills",
 			"children": [
 				{
 					"id": "S1AL-PSquwkliKKj6",
@@ -3289,6 +3289,12 @@
 				"weight": "0 lb",
 				"extended_weight": "18 lb"
 			}
+		}
+	],
+	"notes": [
+		{
+			"id": "n_YVqdeBUWCqWnJOS",
+			"markdown": "Rogue. Swashbuckler. Thief. Rapscallion. The Scoundrel has many names, of course, but they really all mean one thing: someone who is willing to do whatever it takes to get what they want. \n\nScoundrels specialize in asset procurement, or in other words, stealing, bribing, breaking and entering, filching and any other skill that might help bring in some under-the-table income. They're a crafty bunch, and they typically have a wide range of skills that allow them to make the best (and most money) out of any situation. \n\nAs one such Scoundrel, you bring these skills to the table, alongside a wide variety of other talents that make you incredibly useful anytime, anywhere."
 		}
 	]
 }

@@ -350,20 +350,6 @@
 					]
 				},
 				{
-					"id": "SFFUjfhYrc5BVBu2h",
-					"name": "Medical",
-					"children": [
-						{
-							"id": "SvboJ4uOrnJKNuCrk",
-							"name": "Skills"
-						},
-						{
-							"id": "SYk2uN2poVY4v37M1",
-							"name": "Techniques"
-						}
-					]
-				},
-				{
 					"id": "SXrEAUz88QSc6rlU4",
 					"name": "Utility",
 					"children": [
